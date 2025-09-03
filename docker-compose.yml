@@ -1,0 +1,28 @@
+version: '3.9'
+
+services:
+  joomla:
+    image: joomla:5.1-php8.2-apache
+    ports:
+      - "8081:80"
+    volumes:
+      - ./public:/var/www/html
+    environment:
+      JOOMLA_DB_HOST: db
+      JOOMLA_DB_USER: joomla
+      JOOMLA_DB_PASSWORD: joomla
+      JOOMLA_DB_NAME: joomla
+
+  db:
+    image: mysql:8.0
+    command: --default-authentication-plugin=mysql_native_password
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: joomla
+      MYSQL_USER: joomla
+      MYSQL_PASSWORD: joomla
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:
