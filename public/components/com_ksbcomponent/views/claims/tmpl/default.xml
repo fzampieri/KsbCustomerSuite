@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="COM_KSBCOMPONENT_CLAIMS">
+        <message>
+            <![CDATA[COM_KSBCOMPONENT_CLAIMS_DESC_MENU]]>
+        </message>
+    </layout>
+    <fields name="request">
+        <fieldset name="request">
+            <field
+                    name="page"
+                    type="list"
+                    label="Item Type"
+                    description="Which inventory type to list stock of"
+                    default="KRT">
+                <option value="admin">Submission Page</option>
+                <option value="form">Claim Form</option>
+                <option value="ksbx-form">Claim Form (KSBX)</option>
+                <option value="ksbx-admin">Submission Page (KSBX)</option>
+            </field>
+            <field
+                name="embedurl"
+                type="text"
+                label="Embed URL"
+                description="Base URL of pricing website hosting claims form"
+                default="https://pricing-devel.ksbusa.com"
+                />
+        </fieldset>
+    </fields>
+</metadata>

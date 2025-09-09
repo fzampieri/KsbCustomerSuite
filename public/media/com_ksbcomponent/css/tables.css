@@ -1,0 +1,27 @@
+table { 
+  width: 100%;
+  background-color: #cfe2ff;
+  border: solid black 1px;
+  margin-bottom: 10px;
+}
+
+.small-header {
+  font-size: 14px;
+  height: 20px;
+  width:10%;
+  border: solid black;
+}
+
+.large-header {
+  font-size: 16px;
+  height: 30px;
+
+  border: solid black;
+}
+
+.medium-header {
+  font-size: 14px;
+  height:20px;
+  width:30%;
+  border: solid black;
+}

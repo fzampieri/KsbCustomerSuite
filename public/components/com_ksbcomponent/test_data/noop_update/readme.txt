@@ -1,0 +1,1 @@
+This test should call handleSpaixResponse with the 2_response.xml and make sure the items_before are not changed.

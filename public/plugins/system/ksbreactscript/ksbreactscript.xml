@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>KSB React Script</name>
+    <version>1.0.0</version>
+    <description>Injects KSB React JS file on all pages and passes certain values to frontend via AddScriptOptions</description>
+    <files>
+        <filename plugin="ksbreactscript">ksbreactscript.php</filename>
+    </files>
+</extension>

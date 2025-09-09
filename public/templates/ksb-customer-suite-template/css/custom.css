@@ -1,0 +1,503 @@
+@media (min-width: 1140px) {
+
+@font-face {
+    font-family: "Tw Cen MT";
+    src: url("//db.onlinewebfonts.com/t/9b62dc86f936227b3f7b367bd0b6c05e.eot");
+    src: url("//db.onlinewebfonts.com/t/9b62dc86f936227b3f7b367bd0b6c05e.eot?#iefix") format("embedded-opentype"),
+    url("//db.onlinewebfonts.com/t/9b62dc86f936227b3f7b367bd0b6c05e.woff2") format("woff2"),
+    url("//db.onlinewebfonts.com/t/9b62dc86f936227b3f7b367bd0b6c05e.woff") format("woff"),
+    url("//db.onlinewebfonts.com/t/9b62dc86f936227b3f7b367bd0b6c05e.ttf") format("truetype"),
+    url("//db.onlinewebfonts.com/t/9b62dc86f936227b3f7b367bd0b6c05e.svg#Tw Cen MT") format("svg");
+}
+
+.container {
+    width: 1140px;
+  }
+}
+
+.ksb-btn, .ksb-btn:active {
+    background: #f3d078;
+    background: -webkit-linear-gradient(top,#f7dfa5, #f0c14b52, #f0c14b);
+    background: linear-gradient(to bottom,#f7dfa5, #f0c14b52, #f0c14b);
+    color: black;
+}
+.ksb-btn:hover {
+    background-position: initial;
+}
+
+h1, h2, h3, h4, h5, h6, .site-title {
+    font-family: 'Open Sans', sans-serif;
+}
+
+html {
+    min-height: 100%;
+}
+
+h1 {
+    color: #f75c1e;
+    font-size: 17pt;
+ 	font-weight: bold;
+  	font-family: verdana;
+}
+
+h2 {
+    color: #175ac4;
+    font-size: 12pt;
+}
+
+h3 {
+    color: #575757;
+    font-size: 10pt;
+}
+
+h4, h5, h6 {
+    color: #175ac4;
+}
+
+p {
+    color: #575757;
+    font-size: 10pt;
+  	line-height:  1.4;
+}
+
+img {  /* hack for better image downscaling  https://stackoverflow.com/questions/37906602/blurry-downscaled-images-in-chrome */
+    transform: translateZ(0);
+}
+
+body.site {
+    padding: 0;
+    min-height: 100vh;
+    border-top: none !important;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#top.body {
+  flex-grow: 1;
+}
+
+main li {
+    line-height: 2;
+    color: #575757;
+    font-size: 10pt;
+}
+
+main a {
+    color: inherit;
+}
+
+.site-subtitle {
+    font-size: 16px;
+    color: #b9d8ee;
+    margin-top: 5px;
+}
+  
+#content ul {
+    color: #575757;
+    font-size: 12pt;
+}
+
+thead {
+  color: #575757;
+  font-weight: bold;
+  text-align: center;
+}
+
+.ksb-header {
+    margin-bottom: 0;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 1;
+}
+
+.container {
+  max-width: 1140px;
+}
+
+nav.navigation {
+    margin-top: 4px;
+    margin-bottom: 1px;
+}
+
+.header-container {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+@media (max-width: 979px) {
+    .header-logo {
+        display: none;
+    }
+    /* hide search if too narrow */
+    .header-position-0 {
+        display: none !important;
+    }
+}
+
+.header-logo {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    justify-content: center;
+}
+
+.header-logo img {
+    width: 150px;
+}
+
+.header-logo, .header-position-0 {
+    width: 150px; /* equal widths so center flex item is centered */
+}
+
+.header-position-0 {
+    text-align: right;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    direction: rtl; /* overflow to the left */
+}
+
+.header-position-0 .dropdown-menu {
+    color: black;
+    padding: 15px;
+}
+
+.header-position-0 .dropdown-toggle {
+    direction: ltr; /* undo rtr of position-0 */
+}
+.header-position-0 .dropdown-menu .logout-button {
+    margin-top: 10px;
+}
+
+.header-position-0 #mod-search-searchword93 {
+    direction: ltr; /* undo rtr of position-0 */
+}
+
+.header-inner {
+    background-image: url('/templates/protostar-ksb/img/KSB_Blue__Gradient_Spotlight.jpg');
+    background-size: 100% 100%;
+
+    display: flex;
+    align-content: center;
+    justify-content: center;
+
+    position: relative;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+}
+
+.title-img {
+    max-width: 2200px;
+    width: 32%;
+}
+
+
+.header-inner .brand .header-title {
+    color: white;
+    font-family: "Tw Cen MT", sans-serif;
+    text-align-last: justify;
+    text-transform: uppercase;
+    white-space: nowrap;
+    user-select: none;
+
+    font-size: 55px;
+    line-height: 55px;
+    letter-spacing: 5px;
+}
+
+.header-inner .brand .header-subtitle {
+    color: white;
+    font-family: "Tw Cen MT", sans-serif;
+    text-align-last: justify;
+    text-transform: uppercase;
+    user-select: none;
+
+    font-size: 15px;
+    line-height: 15px;
+    letter-spacing: 7px;
+}
+
+li .deeper::after {
+    content: '>';
+    position: absolute;
+    right: 8px;
+    top: 1%;
+}
+
+nav a {
+    color: #175ac4;
+}
+
+.navigation .nav-child a {
+    color: black;
+}
+
+body {
+    background-color: white !important;
+}
+
+.body .container {
+    border: none !important;
+    -webkit-box-shadow: none !important;
+    -box-shadow: none !important;
+}
+
+a.brand {
+    float: none !important;
+    display: inline-block;
+    position: relative;
+    z-index: 0;
+}
+
+.brand .maple-leaf {
+    position: absolute;
+    z-index: -1;
+    height: 100px;
+    right: -75px;
+    top: -14px;
+}
+
+.header-text-div {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.nav.menu {
+    max-width: 1140px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+
+/**
+ * login form overrides
+ */
+.login, .registration {
+    max-width: 400px;
+    margin: auto;
+}
+
+.login-bookmark-me, .login-footer-msg {
+    max-width: 400px;
+    font-size: 10pt;
+    padding: 5px;
+    box-sizing: border-box;
+    margin: auto;
+    color: rgb(69, 69, 69);
+}
+
+.login input[type="text"], .login input[type="password"], .login input[type="email"],
+.registration input[type="text"], .registration input[type="password"], .registration input[type="email"] {
+    width: 100%;
+    box-sizing: border-box;
+    height: 1.9rem;
+}
+
+.login .btn, .registration .btn {
+    width: 100%;
+    line-height: 1.5rem;
+    color: black;
+    box-sizing: border-box;
+
+}
+
+.login h1 {
+    color: black;
+}
+
+.login form p {
+  font-size: 9pt;
+}
+
+.login .btn-primary, .registration .btn-primary {
+    background: #f3d078;
+    background: -webkit-linear-gradient(top,#f7dfa5,#f0c14b);
+    background: linear-gradient(to bottom,#f7dfa5,#f0c14b);
+}
+
+.login .btn-primary:hover, .registration .btn-primary:hover {
+    background: #f1c860;
+    background: -webkit-linear-gradient(top,#f5d78e,#eeb933);
+    background: linear-gradient(to bottom,#f5d78e,#eeb933);
+}
+
+.login .well, .registration .well {
+    background-color: white;
+}
+
+.login label, .registration label {
+    font-weight: bold;
+}
+
+.registration span.optional {
+    display: none;
+}
+
+/* override RSForm styling to have full-width form inputs */
+#userForm input, #userForm select, #userForm textarea {
+  /* width: 100% !important; */
+}
+
+/* style RSForm headers as H1 */
+#userForm > h2 {
+    color: #f75c1e;
+    font-size: 17pt;
+    font-weight: bold;
+    font-family: verdana;
+}
+
+div[class*="rsform-block-qty-"]:nth-child(even) {
+    background-color: #efefef;
+}
+
+div[class*="rsform-block-qty-"] > div.formControls {
+    margin-top: 4px;
+}
+
+div[class*="rsform-block-qty-"] {
+    width: 500px;
+    margin-bottom: 0px !important;
+}
+
+div[class*="rsform-block-qty-"] > label.control-label {
+    width: 400px;
+    text-align: left;
+    margin-left: 4px;
+    margin-top: 4px;
+}
+
+div[class*="rsform-block-qty-"]:last-child {
+    margin-bottom: 18px !important;
+}
+
+div[class*="rsform-block-qty-"] > div > input.rsform-input-box {
+    width: 40px;
+}
+
+footer {
+  z-index: -999;
+  position: relative;
+  height: 350px;
+}
+
+footer .hof-footer-img {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    user-select: none;
+    z-index: -999;
+  
+}
+
+footer .www-ring {
+    position: absolute;
+    top: -30px;
+    height: 100%;
+    left: 50%;
+    -ms-transform: translate(-50%);
+    transform: translate(-50%);
+    margin-top: 30px;
+    object-fit: contain;
+    max-width: 70%;
+}
+
+footer .footer-banner {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    bottom: 20px;
+    left: 0;
+    padding: 12px 50px;
+    width: 100%;
+    height: 70px;
+    background-color: #707176;
+    color: white;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+footer .otys-img {
+    width: 270px;
+}
+
+.footer-banner .footer-tagline {
+  font-size: 20px;
+}
+
+.footer-banner .footer-tagline-subtitle {
+  margin-left: 23px;
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+.footer-banner .copyright {
+  font-size: 15px;
+  align-self: flex-end;
+}
+
+.registration-complete {
+    box-sizing: border-box;
+    margin: auto;
+    max-width: 730px;
+}
+
+.registration-complete h1 {
+    color: black;
+    font-weight: normal;
+    text-align: center;
+    font-size: 23pt;
+    margin-bottom: 25px;
+}
+
+#searchForm fieldset.phrases, #searchForm fieldset.only, .search-results .result-category {
+    display: none;
+}
+
+.search-results .result-title {
+    margin-top: 15px;
+}
+
+
+/* Since Joomla 4 upgrade, the "Edit" tooltips of modules are visually broken. Just hide them */
+[id^=tip-] {
+    display: none;
+}
+.jmodedit {
+    display: none;
+}
+.com-content-article button[aria-label="User tools"] {
+    display: none;
+}
+
+.header-position-0 input.js-finder-search-query {
+    border-radius: 15px;
+    text-align: left;
+    padding-left: 14px;
+    padding-right: 14px;
+    width: 185px;
+    direction: ltr;
+}
+
+.header-position-0 label {
+    display: none;
+}
+
+ul.pagination {
+    list-style: none;
+    display: flex;
+    gap: 11px;
+    border-bottom: solid aliceblue;
+    width: fit-content;
+}
+
+ul.pagination li.active {
+    font-weight: bold;
+}

@@ -1,0 +1,60 @@
+th, td{
+    border: 1px solid black;
+    text-align: center;
+    padding:.75%;
+}
+
+.inputbox
+{
+    width:90%;
+    text-align: center;
+}
+
+.inputbox80
+{
+    width:80%;
+    text-align: center;
+}
+
+table{
+    margin-bottom:1em;
+}
+
+
+input[type=checkbox]{
+    opacity: 0;
+    height: 1.5em;
+    width:1.5em;
+  }
+
+:checked + label{
+    background-color: #f75c1e;
+    opacity: 50%;
+  }
+
+input[type=checkbox].checkbox-visible{
+    opacity:100%;
+}
+
+#jform_is975job 
+{
+    opacity:100%;
+}
+
+ul{
+    list-style-type: none;
+    
+}
+
+button{
+    margin:5px;
+}
+
+.collapsible.collapsed li {
+    display:none;
+}
+
+#jform_postedTimesheetDate{
+    width:50%;
+    margin: 5px;
+}

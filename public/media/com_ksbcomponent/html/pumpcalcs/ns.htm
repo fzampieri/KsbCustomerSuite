@@ -1,0 +1,89 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>Walls&nbsp; Wall 1 Width</title>
+
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+ function calculate()
+{
+flow = window.document.form1.flow.value;
+head = window.document.form1.head.value;
+speed = window.document.form1.speed.value;
+stages = window.document.form1.stages.value;
+head1 = head / stages
+ns = speed * Math.pow(flow, 0.5) *  Math.pow(head1, -0.75)
+
+window.document.form1.ns.value = ns;
+}
+//  End -->
+</script>
+
+
+</head>
+
+<body>
+<p align="center"><b><font face="Arial" size="5">Specific Speed</font></b>
+<form name='form1'>
+<center>
+<table border="1" width="37%">
+  <tr>
+    <td width="65%">
+      <p align="left"><font face="Arial">
+Flow at BEP:&nbsp;</font></td>
+    <td width="22%">
+      <p align="center"><font face="Arial"> <input type='text' name='flow' style="width: 88; height: 23" size="20"> 
+      </font></td>
+    <td width="40%">
+      <p align="left"><font face="Arial"> 
+&nbsp;gpm</font></td>
+  </tr>
+  <tr>
+    <td width="65%">
+      <p align="left"><font face="Arial">
+Head at BEP:&nbsp;&nbsp;</font></td>
+    <td width="22%">
+      <p align="center"><font face="Arial">
+<input type='text' name='head' style="width: 88; height: 23" size="20">  </font></td>
+    <td width="40%">
+      <p align="left"><font face="Arial">&nbsp;ft.</font></td>
+  </tr>
+  <tr>
+    <td width="65%">
+      <p align="left"><font face="Arial">Speed:</font></td>
+    <td width="22%">
+      <p align="center"><font face="Arial"> <input type='text' name='speed' style="width: 90; height: 23" size="20"></font></td>
+    <td width="40%">
+      <p align="left"><font face="Arial">&nbsp;rpm</font></td>
+  </tr>
+  <tr>
+    <td width="65%">
+      <p align="left"><font face="Arial">No of Stages:</font></td>
+    <td width="22%">
+      <p align="center"><font face="Arial"> <input type='text' name='stages' style="width: 90; height: 23" size="20" value="1"></font></td>
+    <td width="40%">
+      <p align="left"><font face="Arial">&nbsp;-</font></td>
+  </tr>
+  <tr>
+    <td width="122%" colspan="3" align="center">
+
+<input type='button' value='Calculate' onClick='calculate();'></td>
+  </tr>
+  <tr>
+    <td width="65%"><font face="Arial">Specific Speed</font></td>
+    <td width="22%"><font face="Arial"> <input type='text' name='ns' style="width: 90; height: 23" size="20"></font></td>
+    <td width="40%"><font face="Arial">&nbsp;-</font></td>
+  </tr>
+</table>
+</center>
+
+</body>
+
+</html>

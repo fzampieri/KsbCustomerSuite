@@ -14,22 +14,18 @@
 
         onFilterClick: function(el) {
             $(el).toggleClass(csscls('excluded'));
-
-            var excludedLabels = [];
-            this.$toolbar.find(csscls('.filter') + csscls('.excluded')).each(function() {
-                excludedLabels.push(this.rel);
-            });
-
             this.$list.$el.find("li[connection=" + $(el).attr("rel") + "]").toggle();
-
-            this.set('exclude', excludedLabels);
         },
         onCopyToClipboard: function (el) {
             var code = $(el).parent('li').find('code').get(0);
             var copy = function () {
                 try {
-                    document.execCommand('copy');
-                    alert('Query copied to the clipboard');
+                    if (document.execCommand('copy')) {
+                        $(el).addClass(csscls('copy-clipboard-check'));
+                        setTimeout(function(){
+                            $(el).removeClass(csscls('copy-clipboard-check'));
+                        }, 2000)
+                    }
                 } catch (err) {
                     console.log('Oops, unable to copy');
                 }
@@ -61,7 +57,7 @@
                         .concat(value.namespace ? [value.namespace + '::'] : [])
                         .concat([value.name || value.file])
                         .concat(value.line ? [$span.clone().text(':' + value.line)] : [])
-                    : [$span.clone().text(key + ':'), '&nbsp;', value]
+                    : [$span.clone().text(key + ':'), '&nbsp;', $span.clone().text(value).html()]
                 ).appendTo($ul);
             }
             caption += icon ? ' <i class="phpdebugbar-fa phpdebugbar-fa-' + icon + ' phpdebugbar-text-muted"></i>' : '';
@@ -78,11 +74,6 @@
             var filters = [], self = this;
 
             this.$list = new PhpDebugBar.Widgets.ListWidget({ itemRenderer: function(li, stmt) {
-                if (stmt.type === 'transaction') {
-                    $('<strong />').addClass(csscls('sql')).addClass(csscls('name')).text(stmt.sql).appendTo(li);
-                } else {
-                    $('<code />').addClass(csscls('sql')).html(PhpDebugBar.Widgets.highlight(stmt.sql, 'sql')).appendTo(li);
-                }
                 if (stmt.width_percent) {
                     $('<div />').addClass(csscls('bg-measure')).append(
                         $('<div />').addClass(csscls('value')).css({
@@ -120,14 +111,11 @@
                         }
                     }
                 }
-                if (typeof(stmt.is_success) != 'undefined' && !stmt.is_success) {
-                    li.addClass(csscls('error'));
-                    li.append($('<span />').addClass(csscls('error')).text("[" + stmt.error_code + "] " + stmt.error_message));
-                }
-                if ((!stmt.type || stmt.type === 'query') && stmt.show_copy !== false) {
+                if ((!stmt.type || stmt.type === 'query')) {
                     $('<span title="Copy to clipboard" />')
                         .addClass(csscls('copy-clipboard'))
                         .css('cursor', 'pointer')
+                        .html("&#8203;")
                         .on('click', function (event) {
                             self.onCopyToClipboard(this);
                             event.stopPropagation();
@@ -136,14 +124,23 @@
                 }
                 if (typeof(stmt.xdebug_link) !== 'undefined' && stmt.xdebug_link) {
                     var header = $('<span title="Filename" />').addClass(csscls('filename')).text(stmt.xdebug_link.filename + ( stmt.xdebug_link.line ? "#" + stmt.xdebug_link.line : ''));
-                    if (stmt.xdebug_link.ajax) {
-                        $('<a title="' + stmt.xdebug_link.url + '"></a>').on('click', function () {
-                            $.ajax(stmt.xdebug_link.url);
-                        }).addClass(csscls('editor-link')).appendTo(header);
-                    } else {
-                        $('<a href="' + stmt.xdebug_link.url + '"></a>').addClass(csscls('editor-link')).appendTo(header);
-                    }
+                    $('<a href="' + stmt.xdebug_link.url + '"></a>').on('click', function () {
+                        event.stopPropagation();
+                        if (stmt.xdebug_link.ajax) {                            
+                            fetch(stmt.xdebug_link.url);
+                            event.preventDefault();
+                        }
+                    }).addClass(csscls('editor-link')).appendTo(header);
                     header.appendTo(li);
+                }
+                if (stmt.type === 'transaction') {
+                    $('<strong />').addClass(csscls('sql')).addClass(csscls('name')).text(stmt.sql).appendTo(li);
+                } else {
+                    $('<code />').addClass(csscls('sql')).html(PhpDebugBar.Widgets.highlight(stmt.sql, 'sql')).appendTo(li);
+                }
+                if (typeof(stmt.is_success) != 'undefined' && !stmt.is_success) {
+                    li.addClass(csscls('error'));
+                    li.append($('<span />').addClass(csscls('error')).text("[" + stmt.error_code + "] " + stmt.error_message));
                 }
                 var table = $('<table></table>').addClass(csscls('params'));
                 if (stmt.params && !$.isEmptyObject(stmt.params)) {
@@ -179,6 +176,8 @@
                 if (data.length <= 0 || !data.statements) {
                     return false;
                 }
+                filters = [];
+                this.$toolbar.hide().find(csscls('.filter')).remove();
                 this.$list.set('data', data.statements);
                 this.$status.empty();
 

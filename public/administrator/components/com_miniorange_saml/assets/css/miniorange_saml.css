@@ -1,0 +1,49 @@
+div.current input, div.current textarea, div.current select {
+    float: none !important;
+}
+
+div.current {
+    clear: both;
+}
+
+.collapse {
+    margin-bottom: 20px;
+    margin-top: 5px;
+}
+
+.mo_modal {
+    display: none;
+    position: fixed;
+    z-index: 1; 
+    left: auto!important;
+    right:0!important;
+    top: 0!important;
+    width: 100%!important;
+    height: 100%!important; 
+    overflow: auto; 
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4)!important; 
+  }
+  .mo_modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 25%;
+    height: auto;
+  }
+  .mo_close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .mo_close:hover,
+  .mo_close:focus 
+  {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+  }
+

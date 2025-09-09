@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <field
+            name="inquiry_no"
+            type="text"
+            label="Inquiry Number"
+            size="40"
+            class="inputbox"
+            required="true"
+            readonly="true"
+    />
+    <field name="date"
+           type="calendar"
+           label="Date"
+           required="true"/>
+    <field
+            name="company"
+            type="text"
+            label="Company"
+            size="50"
+            class="inputbox"
+            required="true"/>
+    <field
+            name="contact"
+            type="text"
+            label="Contact"
+            size="50"
+            class="inputbox"
+            required="true"/>
+    <field
+            name="email"
+            type="email"
+            label="Email"
+            size="50"
+            class="inputbox"
+            required="true"/>
+    <field name="phone"
+           type="tel"
+           label="Phone"
+           required="true"
+           size="40"
+           class="inputbox"
+           validate="tel"/>
+    <field
+            name="subject"
+            type="list"
+            label="Inquiry Subject"
+            class="inputbox"
+            required="true">
+        <option value="PUMPS">PUMPS</option>
+        <option value="PARTS">PARTS</option>
+        <option value="SERVICE">SERVICE</option>
+        <option value="MARKETING">MARKETING</option>
+        <option value="ORDER SUPPORT">ORDER SUPPORT</option>
+        <option value="GENERAL COMPLAINT">GENERAL COMPLAINT</option>
+        <option value="ACCOUNTING ISSUES">ACCOUNTING ISSUES</option>
+        <option value="WARRANTY">WARRANTY</option>
+    </field>
+    <field
+            name="ksb_group"
+            type="list"
+            label="Internal Group"
+            class="inputbox"
+            required="true">
+        <option value="SUPREME SERV">SUPREME SERV</option>
+        <option value="W/WW">W/WW</option>
+        <option value="ENERGY">ENERGY</option>
+        <option value="INDUSTRY">INDUSTRY</option>
+    </field>
+    <field
+            name="department"
+            type="list"
+            label="Department"
+            class="inputbox"
+            required="true">
+        <option value="ACCOUNTING">ACCOUNTING</option>
+        <option value="SHIP/REC">SHIP/REC</option>
+        <option value="MARKETING">MARKETING</option>
+        <option value="SHOP">SHOP</option>
+        <option value="ORDER MGR">ORDER MGR</option>.
+        <option value="SERVICE">SERVICE</option>
+        <option value="ENGINEERING">ENGINEERING</option>
+        <option value="PURCHASING">PURCHASING</option>
+        <option value="LOGISTICS">LOGISTICS</option>
+        <option value="IT">IT</option>
+        <option value="TECH SUPPORT">TECH SUPPORT</option>
+        <option value="SALES DEPT">SALES DEPT</option>
+        <option value="MANAGEMENT">MANAGEMENT</option>
+        <option value="ADMIN">ADMIN</option>
+        <option value="SUPPORT">SUPPORT</option>
+        <option value="OTHER">OTHER</option>
+    </field>
+    <field
+            name="notes"
+            type="textarea"
+            label="Notes"
+            rows="5"
+            class="inputbox"
+    />
+    <field
+            name="responsible_party"
+            type="list"
+            label="Responsible Party"
+            class="inputbox"
+            required="true">
+        <option value="Nick Abbatiello">Nick Abbatiello</option>
+        <option value="Tim Adams">Tim Adams</option>
+        <option value="Ross Avenoso">Ross Avenoso</option>
+        <option value="Julie Ballard">Julie Ballard</option>
+        <option value="Mark Batcha">Mark Batcha</option>
+        <option value="Adam Bates">Adam Bates</option>
+        <option value="Paul Boroughs">Paul Boroughs</option>
+        <option value="Susan Brooks">Susan Brooks</option>
+        <option value="Dennis Browand">Dennis Browand</option>
+        <option value="Brian Bucholz">Brian Bucholz</option>
+        <option value="Brandon Card">Brandon Card</option>
+        <option value="Angie Carey">Angie Carey</option>
+        <option value="Shay Chenault">Shay Chenault</option>
+        <option value="John Compton">John Compton</option>
+        <option value="Diana Cordle">Diana Cordle</option>
+        <option value="Armando Covarrubias">Armando Covarrubias</option>
+        <option value="Jeremy Coyne">Jeremy Coyne</option>
+        <option value="David Crossley">David Crossley</option>
+        <option value="Jennifer Crowder">Jennifer Crowder</option>
+        <option value="Jim Dawson">Jim Dawson</option>
+        <option value="Matt Erickson">Matt Erickson</option>
+        <option value="Sergio Evaristo">Sergio Evaristo</option>
+        <option value="Michele Ferrette">Michele Ferrette</option>
+        <option value="Adam Forbes">Adam Forbes</option>
+        <option value="Mary Frazier">Mary Frazier</option>
+        <option value="Ben Freedlander">Ben Freedlander</option>
+        <option value="Daniel Gee">Daniel Gee</option>
+        <option value="Ramin Ghasemi">Ramin Ghasemi</option>
+        <option value="Jessica Gonzalez">Jessica Gonzalez</option>
+        <option value="Bob Guiney">Bob Guiney</option>
+        <option value="Daniel Haddad">Daniel Haddad</option>
+        <option value="Stephon Harris">Stephon Harris</option>
+        <option value="Matt Hirsch">Matt Hirsch</option>
+        <option value="Andrea Jones">Andrea Jones</option>
+        <option value="TK Keeles">TK Keeles</option>
+        <option value="Arnold Kelley">Arnold Kelley</option>
+        <option value="Barbara Kelly">Barbara Kelly</option>
+        <option value="Daryl Kelsey">Daryl Kelsey</option>
+        <option value="Jenn Leonard">Jenn Leonard</option>
+        <option value="Steve Lindgren">Steve Lindgren</option>
+        <option value="Jamie Lund">Jamie Lund</option>
+        <option value="Jamie Martin">Jamie Martin</option>
+        <option value="Tim Matheny">Tim Matheny</option>
+        <option value="Luis Maturana">Luis Maturana</option>
+        <option value="Ann McGuire">Ann McGuire</option>
+        <option value="Elizabeth Nelson-Lyda">Elizabeth Nelson-Lyda</option>
+        <option value="Asby Neterer">Asby Neterer</option>
+        <option value="Alberic Nieves">Alberic Nieves</option>
+        <option value="David O'Neil">David O'Neil</option>
+        <option value="Raul Pena">Raul Pena</option>
+        <option value="Douglas Pereira">Douglas Pereira</option>
+        <option value="Leslie Philip">Leslie Philip</option>
+        <option value="Josh Pruett">Josh Pruett</option>
+        <option value="Shannon Reen">Shannon Reen</option>
+        <option value="Simon Roehling">Simon Roehling</option>
+        <option value="Bruce Saunders">Bruce Saunders</option>
+        <option value="Jennifer Smith">Jennifer Smith</option>
+        <option value="Tracy Snipes">Tracy Snipes</option>
+        <option value="Becky Swope">Becky Swope</option>
+        <option value="Marcus Taylor">Marcus Taylor</option>
+        <option value="Ritchie Taylor">Ritchie Taylor</option>
+        <option value="Israel Torres">Israel Torres</option>
+        <option value="Audrey Turner">Audrey Turner</option>
+        <option value="Shawn Warriner">Shawn Warriner</option>
+        <option value="Cheyenne Wheatley">Cheyenne Wheatley</option>
+        <option value="Lukas Widhalm">Lukas Widhalm</option>
+        <option value="Steve Worrell">Steve Worrell</option>
+        <option value="Redd Young">Redd Young</option>
+        <option value="Marcel Zuccheratto">Marcel Zuccheratto</option>
+        <option value="Aaron Alexander">Aaron Alexander</option>
+        <option value="Ramesh Anchan">Ramesh Anchan</option>
+        <option value="Michael Sheets">Michael Sheets</option>
+        <option value="Seth Sperry">Seth Sperry</option>
+        <option value="Carlo Apodaca">Carlo Apodaca</option>
+        <option value="Juan Barboza">Juan Barboza</option>
+        <option value="Chris Biehl">Chris Biehl</option>
+        <option value="Brooke Forthman">Brooke Forthman</option>
+        <option value="Robert Fox">Robert Fox</option>
+        <option value="Ed Gereke">Ed Gereke</option>
+        <option value="Kevin Harbin">Kevin Harbin</option>
+        <option value="Jim Hicks">Jim Hicks</option>
+        <option value="Matt Higginson">Matt Higginson</option>
+        <option value="Roy Leininger">Roy Leininger</option>
+        <option value="Isaac Pena">Isaac Pena</option>
+        <option value="George Pollack">George Pollack</option>
+        <option value="Romeo Salazar">Romeo Salazar</option>
+        <option value="Joey Westbrook">Joey Westbrook</option>
+        <option value="Lukas Widhalm">Lukas Widhalm</option>
+        <option value="Andy Worley">Andy Worley</option>
+    </field>
+    <field
+            name="followup_date"
+            type="calendar"
+            label="Followup Due Date"
+            size="50"
+            class="inputbox"
+    />
+    <field
+            name="status"
+            type="list"
+            label="Status"
+            class="inputbox"
+            required="true">
+        <option value="0%">0%</option>
+        <option value="25%">25%</option>
+        <option value="50%">50%</option>
+        <option value="100%">100%</option>
+    </field>
+    <field
+            name="resolution_date"
+            type="calendar"
+            label="Resolution Date"
+            size="50"
+            class="inputbox"
+    />
+    <field
+            name="cost"
+            type="text"
+            label="Cost"
+            size="50"
+            class="inputbox"
+    />
+</form>

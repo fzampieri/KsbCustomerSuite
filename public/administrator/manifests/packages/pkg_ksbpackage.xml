@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<extension type="package" version="1.6" method="upgrade">
+    <name>KSB Package</name>
+    <author>Grant Klich</author>
+    <creationDate>July 2025</creationDate>
+    <packagename>ksbpackage</packagename>
+    <version>1.1.0</version>
+    <url>http://www.yoururl.com/</url>
+    <packager>Grant Klich</packager>
+    <packagerurl>http://www.yoururl.com/</packagerurl>
+    <description>Package to combine modules/components/plugins that KSB uses</description>
+    <update>http://www.updateurl.com/update</update>
+    <scriptfile>pkg_script.php</scriptfile>
+    <files folder="packages">
+        <file type="component" id="COM_KSBCOMPONENT">com_ksbcomponent.zip</file>
+        <file type="module" id="MOD_NOTIFICATIONS" client="site">mod_notifications.zip</file>
+        <file type="plugin" id="ksbreactscript" group="system">plg_ksbreactscript.zip</file>
+    </files>
+</extension>

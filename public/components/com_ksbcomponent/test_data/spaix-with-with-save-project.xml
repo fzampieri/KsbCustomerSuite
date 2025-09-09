@@ -1,0 +1,50 @@
+<DataExchange>
+    <Schema>
+        <DataItem ItemTag="Data">
+            <DataList ListRef="{PKI}" ListItemRef="[AW]" ListTag="ArrayOfQuoteDetail">
+                <DataItem ItemTag="quotedetail">
+                    <DataValue ValueRef="{$Self.Name}" ValueTag="description"/>
+                    <DataValue ValueRef="{$Self.Price}" ValueTag="priceperunit"/>
+                    <DataValue ValueRef="{$Self.Quantity}" ValueTag="quantity"/>
+                    <DataValue ValueRef="{$Self.Discount}" ValueTag="manualdiscountamount"/>
+                    <DataValue ValueRef="{$Self.PosNo}" ValueTag="vsx_posno"/>
+                </DataItem>
+            </DataList>
+        </DataItem>
+    </Schema>
+    <Data>
+        <Data>
+            <Data>
+                <ArrayOfQuoteDetail>
+                    <quotedetail>
+                        <description>AmaCan DA3 600-390</description>
+                        <priceperunit>0.00</priceperunit>
+                        <manualdiscountamount>0</manualdiscountamount>
+                    </quotedetail>
+                    <quotedetail>
+                        <description>Amacan S 650-364</description>
+                        <priceperunit>0.00</priceperunit>
+                        <manualdiscountamount>0</manualdiscountamount>
+                    </quotedetail>
+                </ArrayOfQuoteDetail>
+            </Data>
+        </Data>
+    </Data>
+    <ProcessingParameter>
+        <id>{D34D44AD-36D0-DC11-AA32-0003FF33509E}</id>
+        <orglcid>1033</orglcid>
+        <orgname>MicrosoftCRM</orgname>
+        <type>1</type>
+        <typename>account</typename>
+        <userlcid>1031</userlcid>
+        <Startoption>S4P_StartMain</Startoption>
+        <CrmReDirUrl>https://customer-suite-dev.ksbusa.com/index.php?option=com_ksbcomponent&amp;task=Projects.handleSpaixRedirect&amp;format=json&amp;id=8&amp;xml=</CrmReDirUrl>
+        <CrmCancelUrl>https://customer-suite-dev.ksbusa.com/index.php?option=com_ksbcomponent&amp;task=Projects.handleSpaixCancel&amp;format=json&amp;id=8</CrmCancelUrl>
+        <WRITECEF>2</WRITECEF>
+        <WRITEPDF>2</WRITEPDF>
+        <WRITEXML>true</WRITEXML>
+        <GetPdfUrl>https%3A%2F%2Fksbx.spaix.net%2FCrmDocumentDataHandler.vhd%3Faction%3DGETPDF%26ProjectFileName%3D%7Ba846a5ca-9bcd-4e24-835b-87632492cb3a%7D</GetPdfUrl>
+        <GetCefUrl>https%3A%2F%2Fksbx.spaix.net%2FCrmDocumentDataHandler.vhd%3Faction%3DGETCEF%26CrmIdentifier%3D%7Ba846a5ca-9bcd-4e24-835b-87632492cb3a%7D</GetCefUrl>
+        <GetXmlUrl>https%3A%2F%2Fksbx.spaix.net%2FCrmDocumentDataHandler.vhd%3Faction%3DGETXML%26CrmIdentifier%3D%7Ba846a5ca-9bcd-4e24-835b-87632492cb3a%7D</GetXmlUrl>
+    </ProcessingParameter>
+</DataExchange>

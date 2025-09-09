@@ -1,0 +1,1261 @@
+<?xml version="1.0" encoding="UTF-8"?><html>
+
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Flow and Head Conversions</title>
+
+<meta name="GENERATOR" content="Microsoft FrontPage 6.0" />
+
+<!-- ExcelEverywhere Header start -->
+
+<!-- Parts of this page Copyright (C) 2002-2004 Framtidsforum I&M AB, Sweden -->
+
+<style>
+
+/* Styles needed by ExcelEverywhere */
+*.ee128 { background : white; border-bottom : 0.50pt solid windowtext; 
+border-right : 0.50pt solid windowtext; color : windowtext; 
+font-family : Arial; font-size : 10.00pt; font-style : normal; 
+font-weight : 400; padding-left : 1px; padding-right : 1px; 
+padding-top : 1px; text-align : left; vertical-align : bottom }
+*.ee127 { background : white; border-bottom : 0.50pt solid windowtext; 
+color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; padding-left : 1px; 
+padding-right : 1px; padding-top : 1px; text-align : center; 
+vertical-align : bottom }
+*.ee126 { background : white; border-bottom : 0.50pt solid windowtext; 
+color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; padding-left : 1px; 
+padding-right : 1px; padding-top : 1px; text-align : left; 
+vertical-align : bottom }
+*.ee125 { background : white; border-bottom : 0.50pt solid windowtext; 
+border-left : 0.50pt solid windowtext; color : windowtext; 
+font-family : Arial; font-size : 10.00pt; font-style : normal; 
+font-weight : 400; padding-left : 1px; padding-right : 1px; 
+padding-top : 1px; text-align : left; vertical-align : bottom }
+*.ee124 { background : white; color : windowtext; font-family : Arial; 
+font-size : 10.00pt; font-style : normal; font-weight : 400; 
+text-align : right; vertical-align : bottom }
+*.ee123 { background : white; color : windowtext; font-family : Arial; 
+font-size : 10.00pt; font-style : normal; font-weight : 400; 
+padding-left : 0px; padding-right : 1px; padding-top : 0px; 
+text-align : right; vertical-align : bottom }
+*.ee122 { color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; text-align : right; 
+vertical-align : bottom }
+*.ee121 { color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; padding-left : 0px; 
+padding-right : 1px; padding-top : 0px; text-align : right; 
+vertical-align : bottom }
+*.ee120 { background : white; color : windowtext; font-family : Arial; 
+font-size : 10.00pt; font-style : normal; font-weight : 400 }
+*.ee119 { background : white; color : windowtext; font-family : Arial; 
+font-size : 10.00pt; font-style : normal; font-weight : 400; 
+padding-left : 0px; padding-right : 1px; padding-top : 0px; 
+text-align : center; vertical-align : bottom }
+*.ee118 { background : white; border-right : 0.50pt solid windowtext; 
+color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; padding-left : 1px; 
+padding-right : 1px; padding-top : 1px; text-align : left; 
+vertical-align : bottom }
+*.ee117 { background : white; color : windowtext; font-family : Arial; 
+font-size : 10.00pt; font-style : normal; font-weight : 400; 
+text-align : center; vertical-align : bottom }
+*.ee116 { background : white; color : windowtext; font-family : Arial; 
+font-size : 10.00pt; font-style : normal; font-weight : 400; 
+padding-left : 1px; padding-right : 1px; padding-top : 1px; 
+text-align : center; vertical-align : bottom }
+*.ee115 { background : white; color : windowtext; font-family : Arial; 
+font-size : 10.00pt; font-style : normal; font-weight : 400; 
+padding-left : 1px; padding-right : 1px; padding-top : 1px; 
+text-align : left; vertical-align : bottom }
+*.ee114 { background : white; color : windowtext; font-family : Arial; 
+font-size : 10.00pt; font-style : normal; font-weight : 400; 
+text-align : left; vertical-align : bottom }
+*.ee113 { background : white; border-left : 0.50pt solid windowtext; 
+color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; padding-left : 1px; 
+padding-right : 1px; padding-top : 1px; text-align : left; 
+vertical-align : bottom }
+*.ee112 { background : gray; border-bottom : 0.50pt solid windowtext; 
+border-right : 0.50pt solid black; border-top : 0.50pt solid windowtext; 
+color : white; font-family : Arial , sans-serif; font-size : 10.00pt; 
+font-style : normal; font-weight : 700; padding-left : 1px; 
+padding-right : 1px; padding-top : 1px; text-align : center; 
+vertical-align : bottom }
+*.ee111 { background : gray; color : white; 
+font-family : Arial , sans-serif; font-size : 10.00pt; font-style : normal; 
+font-weight : 700; text-align : center; vertical-align : bottom }
+*.ee110 { background : gray; border-bottom : 0.50pt solid windowtext; 
+border-left : 0.50pt solid windowtext; border-right : 0.50pt solid black; 
+border-top : 0.50pt solid windowtext; color : white; 
+font-family : Arial , sans-serif; font-size : 10.00pt; font-style : normal; 
+font-weight : 700; padding-left : 1px; padding-right : 1px; 
+padding-top : 1px; text-align : center; vertical-align : bottom }
+*.ee109 { color : navy; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; text-align : center; 
+vertical-align : bottom }
+*.ee108 { border-bottom : 0.50pt solid windowtext; color : navy; 
+font-family : Arial; font-size : 10.00pt; font-style : normal; 
+font-weight : 400; padding-left : 1px; padding-right : 1px; 
+padding-top : 1px; text-align : center; vertical-align : bottom }
+*.ee107 { color : navy; font-family : Arial , sans-serif; 
+font-size : 14.00pt; font-style : normal; font-weight : 700; 
+text-align : center; vertical-align : bottom }
+*.ee106 { color : navy; font-family : Arial , sans-serif; 
+font-size : 14.00pt; font-style : normal; font-weight : 700; 
+padding-left : 1px; padding-right : 1px; padding-top : 1px; 
+text-align : center; vertical-align : bottom }
+*.ee105 {  }
+*.ee104 { padding-left : 1px; padding-right : 1px; padding-top : 1px }
+*.ee103 { color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; text-align : center; 
+vertical-align : bottom }
+*.ee102 { color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; padding-left : 1px; 
+padding-right : 1px; padding-top : 1px; text-align : center; 
+vertical-align : bottom }
+*.ee101 { color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; text-align : left; 
+vertical-align : bottom }
+*.ee100 { color : windowtext; font-family : Arial; font-size : 10.00pt; 
+font-style : normal; font-weight : 400; padding-left : 1px; 
+padding-right : 1px; padding-top : 1px; text-align : left; 
+vertical-align : bottom }
+
+
+</style>
+
+<script language="javascript">
+
+
+
+var co = new Object;
+
+function recalc_onclick(ctl) {
+
+  if (true) {
+
+
+
+
+co.p1C9=eeparseFloat(document.formc.p1C9.value);co.p1C17=eeparseFloat(document.formc.p1C17.value);co.p1A23=eeparseFloat(document.formc.p1A23[document.formc.p1A23.selectedIndex].value);co.p1C23=eeparseFloat(document.formc.p1C23[document.formc.p1C23.selectedIndex].value);co.p1A36=eeparseFloat(document.formc.p1A36[document.formc.p1A36.selectedIndex].value);co.p1C36=eeparseFloat(document.formc.p1C36[document.formc.p1C36.selectedIndex].value);calc(co);document.formc.p1F9.value=eeisnumber(co.p1F9)?eedisplayFloatND(co.p1F9,4):co.p1F9;document.formc.p1H9.value=eedisplayFloatND(co.p1H9,4);document.formc.p1F17.value=eeisnumber(co.p1F17)?eedisplayFloatND(co.p1F17,4):co.p1F17;document.formc.p1H17.value=eedisplayFloatND(co.p1H17,4);
+
+};};
+
+
+
+
+
+var eeisus=1;var eetrue="TRUE";var eefalse="FALSE";var eedec=".";var eeth=",";var eedecreg=new RegExp("[.]","g");var eethreg=new RegExp(",","g");
+
+
+var col1xD23K23=new Array(8);for(var jj=0;jj<8;jj++){col1xD23K23[jj]=0};var arr1xD24K32=new Array(9);for(var ii=0;ii<9;ii++){arr1xD24K32[ii]=new Array(8);for(var jj=0;jj<8;jj++){arr1xD24K32[ii][jj]=""}};var row1xA25A32=new Array(8);for(var jj=0;jj<8;jj++){row1xA25A32[jj]=0};var row1xC25C32=new Array(8);for(var jj=0;jj<8;jj++){row1xC25C32[jj]=""};var col1xD36E36=new Array(2);for(var jj=0;jj<2;jj++){col1xD36E36[jj]=0};var arr1xD37E39=new Array(3);for(var ii=0;ii<3;ii++){arr1xD37E39[ii]=new Array(2);for(var jj=0;jj<2;jj++){arr1xD37E39[ii][jj]=""}};var row1xA38A39=new Array(2);for(var jj=0;jj<2;jj++){row1xA38A39[jj]=0};var row1xC38C39=new Array(2);for(var jj=0;jj<2;jj++){row1xC38C39[jj]=""};function calc(data){var c1C9=data.p1C9;var c1C17=data.p1C17;var c1A23=data.p1A23;var c1C23=data.p1C23;var c1A36=data.p1A36;var c1C36=data.p1C36;col1xD23K23[0]=(1);col1xD23K23[1]=(2);col1xD23K23[2]=(3);col1xD23K23[3]=(4);col1xD23K23[4]=(5);col1xD23K23[5]=(6);col1xD23K23[6]=(7);col1xD23K23[7]=(8);arr1xD24K32[0][0]=("m3/hr");arr1xD24K32[0][1]=("m3/s");arr1xD24K32[0][2]=("l/s");arr1xD24K32[0][3]=("US gpm");arr1xD24K32[0][4]=("UK gpm");arr1xD24K32[0][5]=("ft3/s");arr1xD24K32[0][6]=("ft3/min");arr1xD24K32[0][7]=("mgd");row1xA25A32[0]=(1);arr1xD24K32[1][0]=(1);arr1xD24K32[1][1]=(((1)/(3600)));arr1xD24K32[1][2]=(((1)/(3.6)));arr1xD24K32[1][3]=(4.4028679999999998);arr1xD24K32[1][4]=(3.666153);arr1xD24K32[1][5]=(9.8096299999999997E-3);arr1xD24K32[1][6]=(0.58857780000000004);row1xA25A32[1]=(2);arr1xD24K32[2][0]=(3600);arr1xD24K32[2][1]=(1);arr1xD24K32[2][2]=(1000);arr1xD24K32[2][3]=(15850.32);arr1xD24K32[2][4]=(13198.15);arr1xD24K32[2][5]=(35.31467);arr1xD24K32[2][6]=(2118.88);row1xA25A32[2]=(3);arr1xD24K32[3][0]=(3.6);arr1xD24K32[3][1]=(1E-3);arr1xD24K32[3][2]=(1);arr1xD24K32[3][3]=(15.85032);arr1xD24K32[3][4]=(13.19815);arr1xD24K32[3][5]=(3.5314669999999999E-2);arr1xD24K32[3][6]=(2.1188799999999999);row1xA25A32[3]=(4);arr1xD24K32[4][0]=(0.22712470000000001);arr1xD24K32[4][1]=(6.3090199999999994E-5);arr1xD24K32[4][2]=(6.3090199999999999E-2);arr1xD24K32[4][3]=(1);arr1xD24K32[4][4]=(0.83267380000000002);arr1xD24K32[4][5]=(2.228009E-3);arr1xD24K32[4][6]=(0.13368060000000001);row1xA25A32[4]=(5);arr1xD24K32[5][0]=(0.27276549999999999);arr1xD24K32[5][1]=(7.5768199999999997E-5);arr1xD24K32[5][2]=(7.5768199999999994E-2);arr1xD24K32[5][3]=(1.20095);arr1xD24K32[5][4]=(1);arr1xD24K32[5][5]=(2.675729E-3);arr1xD24K32[5][6]=(0.16054370000000001);row1xA25A32[5]=(6);arr1xD24K32[6][0]=(101.9406);arr1xD24K32[6][1]=(2.8316850000000001E-2);arr1xD24K32[6][2]=(28.316849999999999);arr1xD24K32[6][3]=(448.83120000000002);arr1xD24K32[6][4]=(373.73);arr1xD24K32[6][5]=(1);arr1xD24K32[6][6]=(60);row1xA25A32[6]=(7);arr1xD24K32[7][0]=(1.699011);arr1xD24K32[7][1]=(4.7194739999999999E-4);arr1xD24K32[7][2]=(0.47194740000000002);arr1xD24K32[7][3]=(7.4805190000000001);arr1xD24K32[7][4]=(6.2288329999999998);arr1xD24K32[7][5]=(1.6666670000000001E-2);arr1xD24K32[7][6]=(1);row1xA25A32[7]=(8);arr1xD24K32[8][7]=(1);col1xD36E36[0]=(1);col1xD36E36[1]=(2);arr1xD37E39[0][0]=("m");arr1xD37E39[0][1]=("ft");row1xA38A39[0]=(1);arr1xD37E39[1][0]=(1);arr1xD37E39[1][1]=(3.2808299999999999);row1xA38A39[1]=(2);arr1xD37E39[2][0]=(0.30480000000000002);arr1xD37E39[2][1]=(1);arr1xD24K32[1][7]=(((((((v2n(arr1xD24K32[1][3]))*(60)))*(24)))/(1000000)));arr1xD24K32[2][7]=(((((((v2n(arr1xD24K32[2][3]))*(60)))*(24)))/(1000000)));arr1xD24K32[3][7]=(((((((v2n(arr1xD24K32[3][3]))*(60)))*(24)))/(1000000)));arr1xD24K32[4][7]=(((((((v2n(arr1xD24K32[4][3]))*(60)))*(24)))/(1000000)));arr1xD24K32[5][7]=(((((((v2n(arr1xD24K32[5][3]))*(60)))*(24)))/(1000000)));arr1xD24K32[6][7]=(((((((v2n(arr1xD24K32[6][3]))*(60)))*(24)))/(1000000)));arr1xD24K32[7][7]=(((((((v2n(arr1xD24K32[7][3]))*(60)))*(24)))/(1000000)));row1xC38C39[0]=(hlookuparr((c1C36),col1xD36E36,0,1,arr1xD37E39,0,0,2,1,(((2)+(row1xA38A39[0]))),(true),(false)));row1xC38C39[1]=(hlookuparr((c1C36),col1xD36E36,0,1,arr1xD37E39,0,0,2,1,(((2)+(row1xA38A39[1]))),(true),(false)));var c1F17=(lookup3vv((c1A36),row1xA38A39,0,1,row1xC38C39,0,1));var c1H17=(((c1C17)*(v2n(c1F17))));arr1xD24K32[8][0]=(((1)/(v2n(arr1xD24K32[1][7]))));arr1xD24K32[8][1]=(((1)/(v2n(arr1xD24K32[2][7]))));arr1xD24K32[8][2]=(((1)/(v2n(arr1xD24K32[3][7]))));arr1xD24K32[8][3]=(((1)/(v2n(arr1xD24K32[4][7]))));arr1xD24K32[8][4]=(((1)/(v2n(arr1xD24K32[5][7]))));arr1xD24K32[8][5]=(((1)/(v2n(arr1xD24K32[6][7]))));arr1xD24K32[8][6]=(((1)/(v2n(arr1xD24K32[7][7]))));row1xC25C32[0]=(hlookuparr((c1C23),col1xD23K23,0,7,arr1xD24K32,0,0,8,7,(((2)+(row1xA25A32[0]))),(true),(false)));row1xC25C32[1]=(hlookuparr((c1C23),col1xD23K23,0,7,arr1xD24K32,0,0,8,7,(((2)+(row1xA25A32[1]))),(true),(false)));row1xC25C32[2]=(hlookuparr((c1C23),col1xD23K23,0,7,arr1xD24K32,0,0,8,7,(((2)+(row1xA25A32[2]))),(true),(false)));row1xC25C32[3]=(hlookuparr((c1C23),col1xD23K23,0,7,arr1xD24K32,0,0,8,7,(((2)+(row1xA25A32[3]))),(true),(false)));row1xC25C32[4]=(hlookuparr((c1C23),col1xD23K23,0,7,arr1xD24K32,0,0,8,7,(((2)+(row1xA25A32[4]))),(true),(false)));row1xC25C32[5]=(hlookuparr((c1C23),col1xD23K23,0,7,arr1xD24K32,0,0,8,7,(((2)+(row1xA25A32[5]))),(true),(false)));row1xC25C32[6]=(hlookuparr((c1C23),col1xD23K23,0,7,arr1xD24K32,0,0,8,7,(((2)+(row1xA25A32[6]))),(true),(false)));row1xC25C32[7]=(hlookuparr((c1C23),col1xD23K23,0,7,arr1xD24K32,0,0,8,7,(((2)+(row1xA25A32[7]))),(true),(false)));var c1F9=(lookup3vv((c1A23),row1xA25A32,0,7,row1xC25C32,0,7));var c1H9=(((c1C9)*(v2n(c1F9))));data.p1F9=c1F9;data.p1H9=c1H9;data.p1F17=c1F17;data.p1H17=c1H17;};
+
+
+function str_eq(x,y){return(x.toLowerCase()==y.toLowerCase())};function str_ls(x,y){return(x.toLowerCase()<y.toLowerCase())};function myIsNaN(x){return(isNaN(x)||(typeof x=='number'&&!isFinite(x)));};function round(n,nd){if(isFinite(n)&&isFinite(nd)){var sign_n=(n<0)?-1:1;var abs_n=Math.abs(n);var factor=Math.pow(10,nd);return sign_n*Math.round(abs_n*factor)/factor;}else{return NaN;}};function s2n(str){str=String(str).replace(eedecreg,".");return parseFloat(str);}function v2n(v){switch(typeof v){case "number":return v;case "string":return s2n(v);case "boolean":return v?1:0;case "object":if(v.constructor==Number){return v;};if(v.constructor==String){return s2n(v);};if(v.constructor==Boolean){return v?1:0;};return Number.NaN;default:return Number.NaN;}};function eeparseFloat(str){str=String(str).replace(eedecreg,".");var res=parseFloat(str);if(isNaN(res)){return 0;}else{return res;}};function eedisplayFloat(x){if(myIsNaN(x)){return Number.NaN;}else{return String(x).replace(/\./g,eedec);}};function eedisplayFloatND(x,nd){if(myIsNaN(x)){return Number.NaN;}else{var res=round(x,nd);if(nd>0){var str=String(res);if(str.indexOf('e')!=-1)return str;if(str.indexOf('E')!=-1)return str;var parts=str.split('.');if(parts.length<2){var decimals=('00000000000000').substring(0,nd);return(parts[0]).toString()+eedec+decimals;}else{var decimals=((parts[1]).toString()+'00000000000000').substring(0,nd);return(parts[0]).toString()+eedec+decimals;}}else{return res;}}};function eeisnumber(v){if(isNaN(v)||v==Number.NEGATIVE_INFINITY||v==Number.POSITIVE_INFINITY){return false;}else{switch(typeof v){case "number":return true;case "object":return v.constructor==Number;default:return false;}}};function lookup3vv_hl(key,kvect,kfrom_start,kto_start,arr,rt,ct,rb,cb,row_index,xtra){if(!isFinite(row_index))return Number.NaN;var current=0;var from_=kfrom_start;var to_=kto_start+1;while(true){current=(from_+to_)>>1;if(kvect[current]==key)break;if(from_==to_-1)break;if(kvect[current]<key){from_=current;}else{to_=current;}};while(current<kto_start){if(kvect[current]==kvect[current+1]){current++;}else{break;};};if(key<kvect[current])return Number.NaN;if(xtra){return arr[rt+current-kfrom_start][row_index-2];}else{return arr[row_index-2][ct+current-kfrom_start]}};function hlookuparr(key,kvect,kfrom_start,kto_start,arr,rt,ct,rb,cb,row_index,range_lookup,xtra){if(!isFinite(row_index))return Number.NaN;if(xtra){if(row_index<2||row_index>cb-ct+2){return Number.NaN;};}else{if(row_index<2||row_index>rb-rt+2){return Number.NaN;};}if(range_lookup){return lookup3vv_hl(key,kvect,kfrom_start,kto_start,arr,rt,ct,rb,cb,row_index,xtra);}else{for(var ii=kfrom_start;ii<=kto_start;ii++){if(kvect[ii]==key){if(xtra){return arr[rt+ii-kfrom_start][row_index-2];}else{return arr[row_index-2][ct+ii-kfrom_start]}}};return Number.NaN;}};function lookup3vv(key,kvect,kfrom_start,kto_start,vvect,vfrom_,vto_){var current=0;var from_=kfrom_start;var to_=kto_start+1;while(true){current=(from_+to_)>>1;if(kvect[current]==key)break;if(from_==to_-1)break;if(kvect[current]<key){from_=current;}else{to_=current;}};while(current<kto_start){if(kvect[current]==kvect[current+1]){current++;}else{break;};};if(key<kvect[current])return Number.NaN;return vvect[vfrom_+current-kfrom_start]};
+
+</script>
+
+ <style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+
+
+
+<!-- ExcelEverywhere Header end -->
+
+</head><body onload="initial_update();document.formc.p1C9.focus();">
+<center>
+<a href="remote-control.html"><b><font face="Arial" size="2">Open Menu</font></b></a>
+
+
+<!-- ExcelEverywhere Body start -->
+
+
+
+   <form id="formc" name="formc" method="post" action="">
+
+	
+
+	
+
+
+
+
+
+
+
+<style type="text/css" media="all">
+
+.buttons {width:120px}
+
+</style>
+
+
+
+<style type="text/css" media="screen">
+
+.buttonbar_top {margin-bottom:6px;padding-bottom:6px;border-bottom: 2px solid blue}
+
+.buttonbar_bottom {margin-top:6px;padding-top:6px;border-top: 2px solid blue}
+
+</style>
+
+
+
+<style type="text/css" media="print">
+
+.buttonbar_top {display:none;}
+
+.buttonbar_bottom {display:none;}
+
+</style>
+
+
+
+
+
+<div class="buttonbar_top">
+
+
+
+<input class="buttons" type="button" value="Update" name="xl_update_top" onclick="recalc_onclick('')">
+
+<input class="buttons" type="button" value="Reset" name="xl_reset_top" onclick="reset_onclick('')">
+
+
+
+<input class="buttons" type="button" value="Print" name="xl_print_top" onclick="window.print();">
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<style type="text/css" media="screen">
+
+.tabs {display:block;}
+
+</style>
+
+<style type="text/css" media="print">
+
+.tabs {display:none;}
+
+</style>
+
+<div id="panel1" style='display:block'>
+
+     <table  style='border-collapse:collapse;width:523pt'  border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF" >
+
+       <col width="13.00">
+
+       <col width="48.00">
+
+       <col width="55.00">
+
+       <col width="69.00">
+
+       <col width="24.00">
+
+       <col width="65.00">
+
+       <col width="26.00">
+
+       <col width="69.00">
+
+       <col width="48.00">
+
+       <col width="58.00">
+
+       <col width="48.00">
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee102"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"   colspan="6" >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee102"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"   colspan="4" >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"   colspan="6" >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee102"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"   colspan="4" >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"   colspan="6" >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee102"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"   colspan="4" >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:18pt'> 
+
+			   <td    class="ee100"   colspan="3" >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee106"   colspan="5" >
+
+			Flow Conversions
+
+			   </td>
+
+			   <td    class="ee100"   colspan="3" >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee108"   colspan="9" >
+
+			Enter value and select Input and Output Units
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee110"   colspan="3" >
+
+			Input
+
+			   </td>
+
+			   <td    class="ee112"   colspan="3" >
+
+			Multiplier
+
+			   </td>
+
+			   <td    class="ee112"   colspan="3" >
+
+			Output
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee113"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee116"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee118"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee113"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee119"    >
+
+			     <input value="1" name="p1C9" id="p1C9" type="text" 
+
+			      onblur="this.value=eedisplayFloat(eeparseFloat(this.value));recalc_onclick('p1C9')" tabindex="1"
+
+			      style=' width:100% '"
+
+	    class="ee117" >
+
+			   </td>
+
+			   <td    align="left" valign="top" class="ee120"    >
+
+			<span style="
+  position:absolute;z-index:1;margin-left:2px;margin-top:0px;width:88px;
+  height:25px">
+
+    <select name="p1A23" id="p1A23" size="1" onchange="recalc_onclick('p1A23')" tabindex="2"  class="ee122"  style=' width:88px '>
+
+       <option value="1" selected>m3/hr</option>
+
+       <option value="2" >m3/s</option>
+
+       <option value="3" >l/s</option>
+
+       <option value="4" >US gpm</option>
+
+       <option value="5" >UK gpm</option>
+
+       <option value="6" >ft3/s</option>
+
+       <option value="7" >ft3/min</option>
+
+       <option value="8" >mgd</option>
+
+    </select>
+
+</span>&nbsp;
+
+			   </td>
+
+			   <td    class="ee116"    >
+
+			X
+
+			   </td>
+
+			   <td    class="ee119"    >
+
+			     <input value="" name="p1F9" id="p1F9" type="text" 
+
+			      tabindex="-1" readonly="true"
+
+			      style='border:0px solid #000000; width:100% '"
+
+	    class="ee117" >
+
+			   </td>
+
+			   <td    class="ee116"    >
+
+			=
+
+			   </td>
+
+			   <td    class="ee123"    >
+
+			     <input value="0" name="p1H9" id="p1H9" type="text" 
+
+			      tabindex="-1" readonly="true"
+
+			      style='border:0px solid #000000; width:100% '"
+
+	    class="ee124" >
+
+			   </td>
+
+			   <td    align="left" valign="top" class="ee120"    >
+
+			<span style="
+  position:absolute;z-index:2;margin-left:4px;margin-top:0px;width:86px;
+  height:27px">
+
+    <select name="p1C23" id="p1C23" size="1" onchange="recalc_onclick('p1C23')" tabindex="3"  class="ee122"  style=' width:86px '>
+
+       <option value="1" >m3/hr</option>
+
+       <option value="2" >m3/s</option>
+
+       <option value="3" >l/s</option>
+
+       <option value="4" selected>US gpm</option>
+
+       <option value="5" >UK gpm</option>
+
+       <option value="6" >ft3/s</option>
+
+       <option value="7" >ft3/min</option>
+
+       <option value="8" >mgd</option>
+
+    </select>
+
+</span>&nbsp;
+
+			   </td>
+
+			   <td    class="ee118"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee125"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee127"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee128"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"   colspan="6" >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee102"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"   colspan="4" >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"   colspan="6" >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee102"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"   colspan="4" >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:18pt'> 
+
+			   <td    class="ee100"   colspan="3" >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee106"   colspan="5" >
+
+			Head Conversions
+
+			   </td>
+
+			   <td    class="ee100"   colspan="3" >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee108"   colspan="9" >
+
+			Enter value and select Input and Output Units
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee110"   colspan="3" >
+
+			Input
+
+			   </td>
+
+			   <td    class="ee112"   colspan="3" >
+
+			Multiplier
+
+			   </td>
+
+			   <td    class="ee112"   colspan="3" >
+
+			Output
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee113"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee116"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee115"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee118"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee113"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee119"    >
+
+			     <input value="1" name="p1C17" id="p1C17" type="text" 
+
+			      onblur="this.value=eedisplayFloat(eeparseFloat(this.value));recalc_onclick('p1C17')" tabindex="4"
+
+			      style=' width:100% '"
+
+	    class="ee117" >
+
+			   </td>
+
+			   <td    align="left" valign="top" class="ee120"    >
+
+			<span style="
+  position:absolute;z-index:3;margin-left:2px;margin-top:0px;width:88px;
+  height:25px">
+
+    <select name="p1A36" id="p1A36" size="1" onchange="recalc_onclick('p1A36')" tabindex="5"  class="ee122"  style=' width:88px '>
+
+       <option value="1" selected>m</option>
+
+       <option value="2" >ft</option>
+
+    </select>
+
+</span>&nbsp;
+
+			   </td>
+
+			   <td    class="ee116"    >
+
+			X
+
+			   </td>
+
+			   <td    class="ee119"    >
+
+			     <input value="" name="p1F17" id="p1F17" type="text" 
+
+			      tabindex="-1" readonly="true"
+
+			      style='border:0px solid #000000; width:100% '"
+
+	    class="ee117" >
+
+			   </td>
+
+			   <td    class="ee116"    >
+
+			=
+
+			   </td>
+
+			   <td    class="ee123"    >
+
+			     <input value="0" name="p1H17" id="p1H17" type="text" 
+
+			      tabindex="-1" readonly="true"
+
+			      style='border:0px solid #000000; width:100% '"
+
+	    class="ee124" >
+
+			   </td>
+
+			   <td    align="left" valign="top" class="ee120"    >
+
+			<span style="
+  position:absolute;z-index:4;margin-left:4px;margin-top:0px;width:86px;
+  height:27px">
+
+    <select name="p1C36" id="p1C36" size="1" onchange="recalc_onclick('p1C36')" tabindex="6"  class="ee122"  style=' width:86px '>
+
+       <option value="1" >m</option>
+
+       <option value="2" selected>ft</option>
+
+    </select>
+
+</span>&nbsp;
+
+			   </td>
+
+			   <td    class="ee118"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee125"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee127"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee126"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee128"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"    >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	       <tr style='height:13pt'> 
+
+			   <td    class="ee100"   colspan="6" >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee102"    >
+
+			&nbsp;
+
+			   </td>
+
+			   <td    class="ee100"   colspan="4" >
+
+			&nbsp;
+
+			   </td>
+
+	       </tr>
+
+	 </table>
+
+	 <p>
+
+         </div>
+
+ 
+
+<div class="buttonbar_bottom">
+
+
+
+<input class="buttons" type="button" value="Update" name="xl_update_bottom" onclick="recalc_onclick('')">
+
+<input class="buttons" type="button" value="Reset" name="xl_reset_bottom" onclick="reset_onclick('')">
+
+
+
+<input class="buttons" type="button" value="Print" name="xl_print_bottom" onclick="window.print();">
+
+
+
+
+
+
+
+<a href="http://www.exceleverywhere.com" target="_blank" style="margin-left:60px;">
+
+<!-- img style="vertical-align: bottom;" border="0" src="powered_by_exceleverywhere.png" width="73" height="26" alt="Powered By ExcelEverywhere"></a -->
+
+</div>
+
+
+
+ 
+
+</form>
+
+<script language="javascript">
+
+
+
+  function reset_onclick(x) {
+
+     document.formc.reset();
+
+     postcode();
+
+     recalc_onclick('');
+
+  };
+
+
+
+function postcode() {
+
+
+
+};
+
+function initial_update() {
+
+postcode('');
+
+recalc_onclick('');
+
+}
+
+</script>
+
+
+
+<!-- ExcelEverywhere Body end -->
+
+
+
+
+
+<noscript>The browser does not support JavaScript. The calculations created using <a  href="http://www.exceleverywhere.com">ExcelEverywhere</a> will not work. Please access the web page using another browser.<p></noscript>
+
+</body>
+
+</html>
+

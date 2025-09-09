@@ -1,0 +1,337 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Electrical HP</title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+
+<style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+
+<!-- Link script file to the HTML document in the header -->
+<script language=JavaScript src="calculator.js"></script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+<style>
+#example1 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+#example2 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+</style>
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Donnie Brewer (brewsky@home.com) -->
+<!-- Web Site:  http://www.brewskynet.com/javatest/popup.html -->
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+function ViewData(user,ValueShow) {
+var mousex = window.event.x;        // mouse location capture event
+var mousey = window.event.y;        // mouse location capture event
+user.style.visibility = ValueShow;  // show or hide respective Example
+user.style.left = mousex + 5;       // place popup at the mouse X (left) location
+user.style.top = mousey;            // place popup at the mouse Y (top) location
+}
+//  End -->
+</script>
+
+<SCRIPT LANGUAGE="JavaScript">
+
+
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- Evaldo Nunes (woodstock@globo.com)  -->
+<!-- Begin
+function Check(x,y) {
+i = 0
+for(i=1;i<=4;i++) {
+
+z = "option" + i ;
+
+document.all[z].src = "off.gif" ;
+
+}
+
+document.all[x].src = "on.gif"
+
+document.all.action2.value = y
+
+}
+
+//  End -->
+
+</script>
+
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+ function calculate()
+{
+y = window.document.form1.action2.value
+v = window.document.form1.v.value;
+a = window.document.form1.a.value;
+eff = window.document.form1.eff.value;
+pf = window.document.form1.pf.value;
+
+dc = v * a * eff / 746 / 100
+singlephase = dc * pf
+threephase = singlephase * 1.732051
+dcshow = Math.round( dc * Math.pow(10, y))/Math.pow(10, y);
+singlephaseshow = Math.round( singlephase * Math.pow(10, y))/Math.pow(10, y);
+threephaseshow = Math.round( threephase * Math.pow(10, y))/Math.pow(10, y);
+
+window.document.form1.singlephase.value = singlephaseshow;
+window.document.form1.threephase.value = threephaseshow;
+window.document.form1.dc.value = dcshow;
+}
+//  End -->
+</script>
+
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+
+</head>
+<Body>
+<a href="remote-control.html"><b><font face="Arial" size="2">Open Menu</font></b></a>
+<Center>
+
+<table width="545">
+    <td width="1074" valign="top" align="center">
+<p align="center"><b><font face="Arial" size="5" color="#000080">Power Calculation
+(HP)</font></b><BR>
+<font face="Arial" size="1" color="#000080">
+Copyright 2002 - Peter R. Stech</font><br>
+<font face="Arial" size="2"><font color="#800000"><a onmouseover="ViewData(example1,'visible')" onmouseout="ViewData(example1,'hidden')">The brake horsepower is based on the common
+electrical&nbsp; power
+equation. Move cursor&nbsp;<br>
+over text to view Equation</a>s. </font><font color="Green"> <!-- All tables must have there own style sheet assigned to it -->
+<!-- Example1 Popup Data -->
+<div id="example1">
+<table border="yes" bordercolor="#FFA07A" width="148">
+<tr valign="middle">
+<td height="98" align="center">
+<img border="0" src="img/motorhp.gif" width="500" height="200">
+</td></tr></table>
+</div>
+
+
+
+</font><font color="#000080" face="Arial" size="1">
+Enter Voltage, Current, Power Factor and Efficiency. Then click on &quot;Calculate&quot; button.</font>
+<form name='form1'>
+<table border="1" width="500" cellspacing="0">
+  <tr>
+    <td width="244" colspan="3" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="3" color="#0000FF"><b>Data Input</b></font></td>
+    <td width="240" colspan="3" bgcolor="#CCFFCC" align="center">
+      <font face="Arial" size="3" color="#0000FF"><b>
+        Results</b></font></td>
+  </tr>
+</font>
+</center>
+  <tr>
+    <td width="244" colspan="3" bgcolor="#FFFFCC">			
+                  <p align="right"><font face="Arial" size="1">Project:<font face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </font><input  size="23" name="project">
+      <br>
+      Prepared by:</font><font face="Arial" size="2">&nbsp; <input  size="23" name="project">
+      </p>
+    </td>
+<Center>
+
+    <td width="240" colspan="3" bgcolor="#CCFFCC" align="center">
+    <font size="2">Date Prepared:</font>
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+Stamp = new Date();
+year = Stamp.getYear();
+if (year < 2000) year = 1900 + year;
+document.write('<font size="2" face="Arial">' + (Stamp.getMonth() + 1) +"/"+Stamp.getDate()+ "/"+Stamp.getYear() + '</font>&nbsp;-&nbsp;'); var Hours; var Mins; var Time; Hours = Stamp.getHours(); if (Hours >= 12) { Time = " P.M."; } else { Time = " A.M."; } if (Hours > 12) { Hours -= 12; } if (Hours == 0) { Hours = 12; } Mins = Stamp.getMinutes(); if (Mins < 10) { Mins = "0" + Mins;
+}	
+document.write('<font size="2" face="Arial">' + Hours + ":" + Mins + Time + '</font>'); // End --> </SCRIPT> 
+    </td>
+  </tr>
+  <tr>
+    <td width="244" colspan="3" bgcolor="#FFFFCC" align="center">			
+    		<!-- Add input box to the form -->
+			<input type="Text"  size="24" name="calc1">
+			<!--
+				Put icon by the input control.
+				Make it the link calling calculator popup.
+				Specify input object reference as parameter to the function.
+			-->
+			<a href="javascript:TCR.TCRPopup(document.forms['form1'].elements['calc1'])"><img width="15" height="13" border="0" alt="Click here to see the calculator" src="calc.gif"></a>
+
+            &nbsp;</td>
+    <td width="240" colspan="3" bgcolor="#CCFFCC" align="center">
+      <font color="#800080">
+      Need a Calculator to determine input? Click on&nbsp;<br>
+      Calculator Icon in the Box to the left. Calculate the&nbsp;<br>
+      new Value, copy and paste into the desired cells!</font><br>
+    </td>
+  </tr>
+</font>
+  <tr>
+    <td width="83" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">Voltage:</font><font face="Arial" size="2"><font face="Arial" size="1">&nbsp;</font></td>
+    <td width="96" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='v' style="width: 88; height: 23" size="20"> 
+      </font></td>
+    <td width="53" bgcolor="#FFFFCC" align="center">
+      <font face="Arial" size="1">V</font></td>
+    <font face="Arial" size="2">
+    <td width="93" bgcolor="#CCFFCC">Single Phase Motor</td>
+    <td width="92" align="right" bgcolor="#CCFFCC">
+      <font face="Arial" size="1"><input type='text' name='singlephase' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="43" bgcolor="#CCFFCC">Hp</td>
+  </tr>
+</font>
+  <tr>
+    <td width="83" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">Current: </font><font face="Arial" size="2"><font face="Arial" size="1">&nbsp;</font></td>
+    <td width="96" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1">
+<input type='text' name='a' style="width: 88; height: 23" size="20">  </font></td>
+    <td width="53" bgcolor="#FFFFCC" align="center">
+      <font face="Arial" size="1">A</font></td>
+    <font face="Arial" size="2">
+    <td width="93" bgcolor="#CCFFCC">3-Pase Motor</td>
+    <td width="92" align="right" bgcolor="#CCFFCC">
+      <font face="Arial" size="1"><input type='text' name='threephase' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="43" bgcolor="#CCFFCC"><font face="Arial" size="2">Hp</font></td>
+  </tr>
+</font>
+  <tr>
+    <td width="83" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">Efficiency:</font></td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='eff' style="width: 90; height: 23" size="20"></font></td>
+    </font>
+    <td width="53" bgcolor="#FFFFCC" align="center">
+      <font face="Arial" size="1">%</font></td>
+    <font face="Arial" size="2">
+    <td width="93" bgcolor="#CCFFCC">D-C Motor</td>
+    <td width="92" align="right" bgcolor="#CCFFCC"><font face="Arial" size="1"><input type='text' name='dc' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="43" bgcolor="#CCFFCC"><font face="Arial" size="2">Hp</font></td>
+  </tr>
+</font>
+  <tr>
+    <td width="83" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">Power Factor:</font></td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='pf' style="width: 90; height: 23" size="20"></font></td>
+    </font>
+</center>
+    <td width="281" bgcolor="#FFFFCC" align="center" colspan="4">
+    <font face="Arial" size="2">
+    <p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp; No Entry
+    required for DC Motors&nbsp;</font></td>
+
+<Center>
+
+    <font face="Arial" size="2">
+  </tr>
+  <tr>
+    <td width="472" colspan="6" align="center" bgcolor="#FFFFFF">
+<font face="Arial" size="3" color="#0000FF"><b>Set Significant Digits for BHP</b></font>
+</td>
+  </tr>
+  <tr>
+    <td width="472" colspan="6" align="center" bgcolor="#FFFFFF">
+<font face="Arial" size="1">Select Digits after Decimal Point</font> <input type=text name=action2 value="0" size="2">
+<a href="#"><font color="#000080" size="2" face="Arial"><BR><img border="0" src="on.gif" width="11" height="11" name=option1 onclick=Check(this.name,"0")></font></a>
+ <font size="1">
+<font color="#000080"> XXX&nbsp;&nbsp;&nbsp; </font><a href="#">
+<font color="#000080" size="2" face="Arial">
+<img border="0" src="off.gif" width="11" height="11" name=option2 onclick=Check(this.name,"1")></font></a>
+ <font color="#000080" face="Arial">XX</font><font color="#000080" size="2" face="Arial">.</font><font color="#FF0000">x</font><font color="#000080" size="2" face="Arial">&nbsp;&nbsp;&nbsp;
+ <a href="#"><img border="0" src="off.gif" width="11" height="11" name=option3 onclick=Check(this.name,"2")></a>
+   </font>
+<font color="#000080" face="Arial">X</font><font color="#000080" size="2" face="Arial">.</font><font color="#FF0000">xx</font><font color="#000080" size="2" face="Arial">&nbsp;&nbsp;
+ </font><a href="#"><font color="#000080" size="2" face="Arial"><img border="0" src="off.gif" width="11" height="11" name=option4 onclick=Check(this.name,"3")></font></a>
+<font color="#000080"> X.</font><font color="#FF0000">xxx</font></font>
+</td>
+  </tr>
+  		<form name="tc_test">
+
+  <tr>
+    <td width="490" colspan="6" align="center" bgcolor="#FFCC66">
+<font face="Arial" size="2"><input type='button' value='   Reset   ' onClick='reset();'></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font size="1"><input type='button' value='Calculate' onClick='calculate();'></font></font><font size="1" face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </font><font face="Arial" size="2"><a href="#top"><input type=button value="Close Window" onClick="javascript:window.close();">
+</a>
+    </font>
+    </td>
+  </tr>
+</table>
+<div align="center" style="width: 539; height: 202">
+<p><b><a href="motor-kw.htm">Motor Power Calculation in kW</a></b><BR>
+<a href="remote-control.html"><b><font face="Arial" size="1">Open Menu</font></b></a>
+
+
+
+</p>
+<p align="right"><a href="#top">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</a>
+</div>
+</center>
+</td>
+</table>
+<Center>
+    <p align="center">&nbsp;
+    <p align="center"><a href="#top">
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+
+    </center>
+</body>
+</html>
+

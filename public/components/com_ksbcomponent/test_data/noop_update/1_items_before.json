@@ -1,0 +1,21 @@
+[
+  {
+    "id": "6830f2343f62b",
+    "source": "xSelect",
+    "netEach": null,
+    "quantity": 1,
+    "description": "Amarex F 050-220",
+    "spaixItemId": "{A74E6E75-0BEC-40CD-BC7E-EDAD857AF0BC}",
+    "lastRefreshed": "2025-05-23T22:09:56+00:00"
+  },
+  {
+    "id": "6830f2343f63f",
+    "source": "xSelect",
+    "netEach": null,
+    "parentId": "6830f2343f62b",
+    "quantity": 1,
+    "description": "Balancing test, additional, without test participation",
+    "spaixItemId": "{8C819B0D-8C0C-4673-ACEC-325ED1D3B5C6}",
+    "lastRefreshed": "2025-05-23T22:09:56+00:00"
+  }
+]

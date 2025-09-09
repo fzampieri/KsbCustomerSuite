@@ -1,0 +1,1 @@
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `enable_do_not_auto_create_users` BOOLEAN DEFAULT FALSE;

@@ -5,6 +5,7 @@ import JoomlaDialog from 'joomla.dialog';
  * @license    GNU General Public License version 2 or later; see LICENSE.txt
  */
 
+
 /**
  * Auto create a popup dynamically on click, eg:
  *
@@ -71,7 +72,7 @@ document.addEventListener('click', event => {
     const {
       checkinUrl
     } = triggerEl.dataset;
-    const reloadOnClose = ('reloadOnClose' in triggerEl.dataset);
+    const reloadOnClose = 'reloadOnClose' in triggerEl.dataset;
     if (checkinUrl) {
       Joomla.request({
         url: checkinUrl,

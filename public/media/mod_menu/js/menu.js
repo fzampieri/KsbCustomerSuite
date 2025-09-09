@@ -21,9 +21,7 @@
   }
   function setupNavigation(nav) {
     const settings = {
-      menuHoverClass: 'show-menu',
-      dir: 'ltr'
-    };
+      menuHoverClass: 'show-menu'};
 
     // Set tabIndex to -1 so that top_level_childs can't receive focus until menu is open
     nav.querySelectorAll(':scope > li').forEach(topLevelEl => {
@@ -42,36 +40,36 @@
         spanEl.addEventListener('mouseout', topLevelMouseOut(topLevelEl, settings));
       }
       topLevelEl.addEventListener('mouseover', ({
-        target
+        currentTarget
       }) => {
-        const ulChild = target.querySelector('ul');
+        const ulChild = currentTarget.querySelector('ul');
         if (ulChild) {
           ulChild.setAttribute('aria-hidden', 'false');
           ulChild.classList.add(settings.menuHoverClass);
         }
       });
       topLevelEl.addEventListener('mouseout', ({
-        target
+        currentTarget
       }) => {
-        const ulChild = target.querySelector('ul');
+        const ulChild = currentTarget.querySelector('ul');
         if (ulChild) {
           ulChild.setAttribute('aria-hidden', 'true');
           ulChild.classList.remove(settings.menuHoverClass);
         }
       });
       topLevelEl.addEventListener('focus', ({
-        target
+        currentTarget
       }) => {
-        const ulChild = target.querySelector('ul');
+        const ulChild = currentTarget.querySelector('ul');
         if (ulChild) {
           ulChild.setAttribute('aria-hidden', 'true');
           ulChild.classList.add(settings.menuHoverClass);
         }
       });
       topLevelEl.addEventListener('blur', ({
-        target
+        currentTarget
       }) => {
-        const ulChild = target.querySelector('ul');
+        const ulChild = currentTarget.querySelector('ul');
         if (ulChild) {
           ulChild.setAttribute('aria-hidden', 'false');
           ulChild.classList.remove(settings.menuHoverClass);
@@ -93,17 +91,13 @@
         switch (keyName) {
           case 'ArrowLeft':
             event.preventDefault();
-            if (settings.dir === 'rtl') {
-              nextLiEl.children[0].focus();
-            } else {
+            {
               prevLiEl.children[0].focus();
             }
             break;
           case 'ArrowRight':
             event.preventDefault();
-            if (settings.dir === 'rtl') {
-              prevLiEl.children[0].focus();
-            } else {
+            {
               nextLiEl.children[0].focus();
             }
             break;

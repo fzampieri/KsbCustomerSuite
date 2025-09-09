@@ -1,0 +1,15 @@
+ALTER TABLE `#__ksb_project`
+    ADD `win_probability` varchar(64),
+    ADD `is_test_project`       BOOLEAN,
+    ADD `bid_date`              DATE,
+    ADD `engineer_name`         varchar(128),
+    ADD `basis_of_design`       BOOLEAN,
+    ADD `industry_type`         varchar(128),
+    ADD `sales_person`          varchar(128),
+    ADD `shipping_address`      varchar(128),
+    ADD `shipping_city`         varchar(128),
+    ADD `shipping_state`        varchar(64),
+    ADD `shipping_zip`          varchar(20),
+    ADD `shipping_contact_name` varchar(128),
+    ADD `shipping_phone`        varchar(32),
+    ADD `notes`                 varchar(8000);

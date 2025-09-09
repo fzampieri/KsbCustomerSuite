@@ -1,0 +1,2 @@
+ALTER TABLE `#__ksb_api_token`
+    MODIFY `id` INT(11) NOT NULL AUTO_INCREMENT;

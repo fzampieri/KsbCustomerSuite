@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="Service Quote Estimate">
+        <message>
+            Create Service Quote Estimate
+        </message>
+    </layout>
+
+    <fields name="request">
+        <fieldset name="request">
+            <field 
+                name="functype"
+                type="list"
+                label="Type"
+                default = "default">
+            <option value="default">SQE Landing</option>
+            <option value="sqelog">SQE Log</option>
+            <option value="rates">Rates Update</option>
+            </field>
+        </fieldset>
+    </fields>
+                
+</metadata>

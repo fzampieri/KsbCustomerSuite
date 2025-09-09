@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="COM_KSBCOMPONENT_ORDERSTATUS">
+        <message>
+            <![CDATA[COM_KSBCOMPONENT_ORDERSTATUS_DESC_MENU]]>
+        </message>
+    </layout>
+    <fields name="request">
+        <fieldset name="request">
+            <field
+                    name="ordertype"
+                    type="list"
+                    label="Item Type"
+                    description="Which version of the Order Status Page to display"
+                    default="KRT">
+                <option value="supremeserv">SupremeServ</option>
+                <option value="default">Default</option>
+            </field>
+            <field
+                    name="contactemail"
+                    type="text"
+                    label="Contact Email"
+                    description="Support Email to show on parts of the UI"
+                    default="ksbinc.marketing@ksb.com">
+            </field>
+        </fieldset>
+    </fields>
+</metadata>

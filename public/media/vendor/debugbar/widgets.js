@@ -53,7 +53,7 @@ if (typeof(PhpDebugBar) == 'undefined') {
             if (typeof(hljs) === 'undefined') {
                 return htmlize(code);
             }
-            if (lang) {
+            if (lang && hljs.getLanguage(lang)) {
                 return hljs.highlight(code, {language: lang}).value;
             }
             return hljs.highlightAuto(code).value;
@@ -104,6 +104,17 @@ if (typeof(PhpDebugBar) == 'undefined') {
 
         return pre;
     };
+
+    var getDictValue = PhpDebugBar.utils.getDictValue = function(dict, key, default_value) {
+        var d = dict, parts = key.split('.');
+        for (var i = 0; i < parts.length; i++) {
+            if (!d[parts[i]]) {
+                return default_value;
+            }
+            d = d[parts[i]];
+        }
+        return d;
+    }
 
     // ------------------------------------------------------------------
     // Generic widgets
@@ -495,13 +506,15 @@ if (typeof(PhpDebugBar) == 'undefined') {
 
                     for (var i = 0; i < data.measures.length; i++) {
                         var measure = data.measures[i];
+                        var group = measure.group || measure.label;
 
-                        if(!aggregate[measure.label])
-                            aggregate[measure.label] = { count: 0, duration: 0, memory : 0 };
+                        if(!aggregate[group]) {
+                            aggregate[group] = { count: 0, duration: 0, memory : 0 };
+                        }
 
-                        aggregate[measure.label]['count'] += 1;
-                        aggregate[measure.label]['duration'] += measure.duration;
-                        aggregate[measure.label]['memory'] += (measure.memory || 0);
+                        aggregate[group]['count'] += 1;
+                        aggregate[group]['duration'] += measure.duration;
+                        aggregate[group]['memory'] += (measure.memory || 0);
 
                         var m = $('<div />').addClass(csscls('measure')),
                             li = $('<li />'),
@@ -513,7 +526,7 @@ if (typeof(PhpDebugBar) == 'undefined') {
                             width: width + "%"
                         }));
                         m.append($('<span />').addClass(csscls('label'))
-                            .text(measure.label + " (" + measure.duration_str +(measure.memory ? '/' + measure.memory_str: '') + ")"));
+                            .text(measure.label.replace(/\s+/g, ' ') + ( measure.duration ? " (" + measure.duration_str +(measure.memory ? '/' + measure.memory_str: '') + ")" : "")));
 
                         if (measure.collector) {
                             $('<span />').addClass(csscls('collector')).text(measure.collector).appendTo(m);
@@ -560,7 +573,7 @@ if (typeof(PhpDebugBar) == 'undefined') {
                         width = Math.min((aggregate.data.duration * 100 / data.duration).toFixed(2), 100);
 
                         aggregateTable.append('<tr><td class="' + csscls('name') + '">' +
-                            aggregate.data.count + ' x ' + $('<i />').text(aggregate.label).html() + ' (' + width + '%)</td><td class="' + csscls('value') + '">' +
+                            aggregate.data.count + ' x ' + $('<i />').text(aggregate.label.replace(/\s+/g, ' ')).html() + ' (' + width + '%)</td><td class="' + csscls('value') + '">' +
                             '<div class="' + csscls('measure') +'">' +
                                 '<span class="' + csscls('value') + '"></span>' +
                                 '<span class="' + csscls('label') + '">' + formatDuration(aggregate.data.duration) + (aggregate.data.memory ? '/' + formatBytes(aggregate.data.memory) : '') + '</span>' +
@@ -595,7 +608,7 @@ if (typeof(PhpDebugBar) == 'undefined') {
                     if (e.xdebug_link) {
                         if (e.xdebug_link.ajax) {
                             $('<a title="' + e.xdebug_link.url + '"></a>').on('click', function () {
-                                $.ajax(e.xdebug_link.url);
+                                fetch(e.xdebug_link.url);
                             }).addClass(csscls('editor-link')).appendTo(header);
                         } else {
                             $('<a href="' + e.xdebug_link.url + '"></a>').addClass(csscls('editor-link')).appendTo(header);
@@ -643,6 +656,207 @@ if (typeof(PhpDebugBar) == 'undefined') {
         }
 
     });
+
+    /**
+     * Displays datasets in a table
+     *
+     */
+    var DatasetWidget = PhpDebugBar.Widgets.DatasetWidget = PhpDebugBar.Widget.extend({
+
+        initialize: function(options) {
+            if (!options['itemRenderer']) {
+                options['itemRenderer'] = this.itemRenderer;
+            }
+            this.set(options);
+            this.set('autoshow', null);
+            this.set('id', null);
+            this.set('sort', localStorage.getItem('debugbar-history-sort') || 'asc');
+            this.$el.addClass(csscls('dataset-history'))
+
+            this.renderHead();
+        },
+
+        renderHead: function() {
+            this.$el.empty();
+            this.$actions = $('<div />').addClass(csscls('dataset-actions')).appendTo(this.$el);
+
+            var self = this;
+            var debugbar = self.get('debugbar');
+
+            this.$autoshow = $('<input type=checkbox>')
+                .on('click', function() {
+                    if (debugbar.ajaxHandler) {
+                        debugbar.ajaxHandler.setAutoShow($(this).is(':checked'));
+                    }
+                    if (debugbar.controls['__settings']) {
+                        debugbar.controls['__settings'].get('widget').set('autoshow', this.autoShow);
+                    }
+                });
+
+            $('<label>Autoshow</label>')
+                .append(this.$autoshow)
+                .appendTo(this.$actions)
+
+
+            this.$clearbtn = $('<a>Clear</a>')
+                .appendTo(this.$actions)
+                .on('click', function() {
+                    self.$table.empty();
+                });
+
+            this.$showBtn = $('<a>Show all</a>')
+                .appendTo(this.$actions)
+                .on('click', function() {
+                    self.searchInput.val(null);
+                    self.methodInput.val(null);
+                    self.set('search', null);
+                    self.set('method', null);
+                });
+
+            this.methodInput = $('<select name="method" style="width:100px"><option>(method)</option><option>GET</option><option>POST</option><option>PUT</option><option>DELETE</option></select>')
+                .on('change', function() { self.set('method', this.value)})
+                .appendTo(this.$actions)
+
+            this.searchInput = $('<input type="text" name="search" aria-label="Search" placeholder="Search" />')
+                .on('input', function() { self.set('search', this.value); })
+                .appendTo(this.$actions);
+
+
+            this.$table = $('<tbody />');
+
+            $('<table/>')
+                .append($('<thead/>')
+                    .append($('<tr/>')
+                        .append($('<th></th>').css('width', '30px'))
+                        .append($('<th>Date ↕</th>').css('width', '175px').click(function() {
+                            self.set('sort', self.get('sort') === 'asc' ? 'desc' : 'asc')
+                            localStorage.setItem('debugbar-history-sort', self.get('sort'))
+                        }))
+                        .append($('<th>Method</th>').css('width', '80px'))
+                        .append($('<th>URL</th>'))
+                        .append($('<th width="40%">Data</th>')))
+                )
+                .append(this.$table)
+                .appendTo(this.$el);
+
+
+        },
+
+        renderDatasets: function() {
+            this.$table.empty();
+            var self = this;
+            $.each(this.get('data'), function(key, data) {
+                if (!data.__meta) {
+                    return;
+                }
+
+                self.get('itemRenderer')(self, data);
+            });
+        },
+
+        render: function() {
+            this.bindAttr('data', function() {
+                if (this.get('autoshow') === null && this.get('debugbar').ajaxHandler) {
+                    this.set('autoshow', this.get('debugbar').ajaxHandler.autoShow);
+                }
+
+                if (!this.has('data')) {
+                    return;
+                }
+
+                // Render the latest item
+                var datasets = this.get('data');
+                var data = datasets[Object.keys(datasets)[Object.keys(datasets).length - 1]]
+                if (!data.__meta) {
+                    return;
+                }
+
+                this.get('itemRenderer')(this, data);
+           });
+            this.bindAttr(['itemRenderer', 'search', 'method', 'sort'], function() {
+                this.renderDatasets();
+            })
+            this.bindAttr('autoshow', function() {
+                var autoshow = this.get('autoshow');
+                this.$autoshow.prop('checked', autoshow);
+            })
+            this.bindAttr('id', function() {
+                var id = this.get('id');
+                this.$table.find('.' + csscls('active')).removeClass(csscls('active'));
+                this.$table.find('tr[data-id=' + id+']').addClass(csscls('active'));
+            })
+        },
+
+        /**
+         * Renders the content of a dataset item
+         *
+         * @param {Object} value An item from the data array
+         */
+        itemRenderer: function(widget, data) {
+            var meta = data.__meta;
+
+            var $badges = $('<td />');
+            var tr = $('<tr />');
+            if (widget.get('sort') === 'asc') {
+                tr.appendTo(widget.$table);
+            } else {
+                tr.prependTo(widget.$table);
+            }
+
+            var clickHandler = function() {
+                var debugbar = widget.get('debugbar');
+                debugbar.showDataSet(meta.id, debugbar.datesetTitleFormater.format('', data, meta.suffix, meta.nb));
+                widget.$table.find('.' + csscls('active')).removeClass(csscls('active'));
+                tr.addClass(csscls('active'));
+
+                if ($(this).data('tab')) {
+                    debugbar.showTab($(this).data('tab'));
+                }
+            }
+
+            tr.attr('data-id', meta['id'])
+                .append($('<td>#' + meta['nb'] + '</td>').click(clickHandler))
+                .append($('<td>' + meta['datetime'] + '</td>').click(clickHandler))
+                .append($('<td>' + meta['method'] + '</td>').click(clickHandler))
+                .append($('<td />').append(meta['uri'] + (meta['suffix'] ? ' ' + meta['suffix'] : '')).click(clickHandler))
+                .css('cursor', 'pointer')
+                .addClass(csscls('table-row'))
+
+            var debugbar = widget.get('debugbar');
+            $.each(debugbar.dataMap, function(key, def) {
+                var d = getDictValue(data, def[0], def[1]);
+                if (key.indexOf(':') != -1) {
+                    key = key.split(':');
+                    if (key[1] === 'badge' && d > 0) {
+                        var control = debugbar.getControl(key[0]);
+                        var $a = $('<a>').attr('title', control.get('title')).data('tab', key[0]);
+                        if (control.$icon) {
+                            $a.append(debugbar.getControl(key[0]).$icon.clone());
+                        }
+                        if (control.$badge) {
+                            $a.append(debugbar.getControl(key[0]).$badge.clone().css('display', 'inline-block').text(d));
+                        }
+                        $a.appendTo($badges).click(clickHandler);
+                    } else if (key[1] === 'tooltip') {
+                        debugbar.getControl(key[0]).set('tooltip', d);
+                    }
+                }
+            });
+            tr.append($badges);
+
+            if (debugbar.activeDatasetId === meta['id']) {
+                tr.addClass(csscls('active'));
+            }
+
+            var search = widget.get('search');
+            var method = widget.get('method');
+            if ((search && meta['uri'].indexOf(search) == -1) || (method && meta['method'] !== method)) {
+                tr.hide();
+            }
+        }
+
+    });
+
 
 
 })(PhpDebugBar.$);

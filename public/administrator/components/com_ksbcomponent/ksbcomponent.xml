@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension type="component" version="3.8" method="upgrade">
+    <name>COM_KSBCOMPONENT</name>
+    <creationDate>5/9/2021</creationDate>
+    <author>grant</author>
+    <authorEmail>grant.klich@gmail.com</authorEmail>
+    <authorUrl>http://your.url.com</authorUrl>
+    <copyright>A copyright</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <version>1.7</version>
+    <description>Custom Component for KSB RCS specific features</description>
+
+    <!-- Scripts to run on installation -->
+    <scriptfile>script.php</scriptfile>
+
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install/mysql/install.mysql.utf8.sql</file>
+        </sql>
+    </install>
+
+    <!-- Runs on update -->
+    <update>
+        <schemas>
+            <schemapath type="mysql">sql/updates/mysql</schemapath>
+        </schemas>
+    </update>
+
+    <uninstall>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/mysql/uninstall.mysql.utf8.sql</file>
+        </sql>
+    </uninstall>
+
+    <!-- Media files -->
+    <media folder="media/com_ksbcomponent" destination="com_ksbcomponent">
+        <folder>css</folder>
+        <folder>images</folder>
+        <folder>js</folder>
+        <folder>html</folder>
+    </media>
+
+    <!-- Front-end files -->
+    <files folder="components/com_ksbcomponent">
+        <filename>ksbcomponent.php</filename>
+        <filename>controller.php</filename>
+        <folder>controllers</folder>
+        <folder>data</folder>
+        <folder>utils</folder>
+        <folder>language</folder>
+        <folder>layouts</folder>
+        <folder>test_data</folder>
+        <folder>models</folder>
+        <folder>views</folder>
+        <folder>vendor</folder>
+        <folder>KsbSqlTemplates</folder>
+        <folder>templates</folder>
+    </files>
+
+    <!-- Back-end files -->
+    <administration>
+        <!-- Menu entries -->
+        <menu view="KsbComponent">KSB Tools</menu>
+        <submenu>
+            <!--
+                Note that all & must be escaped to &amp; for the file to be valid
+                XML and be parsed by the installer
+            -->
+            <menu link="option=com_ksbcomponent&amp;view=inquiries">Inquiries</menu>
+            <menu link="option=com_ksbcomponent&amp;view=regionalmanagers">Regional Managers</menu>
+        </submenu>
+
+        <!-- Core files -->
+        <files folder="administrator/components/com_ksbcomponent">
+            <filename>ksbcomponent.php</filename>
+            <filename>access.xml</filename>
+            <filename>config.xml</filename>
+            <filename>controller.php</filename>
+            <filename>LICENSE.txt</filename>
+            <folder>controllers</folder>
+            <folder>helpers</folder>
+            <folder>language</folder>
+            <folder>models</folder>
+            <folder>sql</folder>
+            <folder>tables</folder>
+            <folder>views</folder>
+        </files>
+    </administration>
+
+    <!-- Update servers -->
+    <updateservers>
+        <server type="extension" priority="1" name="KsbComponent">https://www.example.com/KsbComponent.xml</server>
+    </updateservers>
+</extension>

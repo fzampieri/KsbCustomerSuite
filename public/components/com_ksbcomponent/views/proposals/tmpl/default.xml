@@ -1,0 +1,21 @@
+<?xml version ="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="Proposals">
+        <message>Use a proposal form</message>
+    </layout>
+
+    <fields name="request">
+        <fieldset name="request">
+            <field 
+                name = "functype"
+                type = "list"
+                label = "Func Type"
+                default = "">
+            <option value="create">Create</option>
+            <option value="edit">Edit</option>
+            <option value="default">Default</option>
+          
+            </field>
+        </fieldset>
+    </fields>
+</metadata>

@@ -1,0 +1,312 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Free Doming</title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+
+<style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+
+<!-- Link script file to the HTML document in the header -->
+<script language=JavaScript src="calculator.js"></script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+<style>
+#example1 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+#example2 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+</style>
+
+
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Donnie Brewer (brewsky@home.com) -->
+<!-- Web Site:  http://www.brewskynet.com/javatest/popup.html -->
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+function ViewData(user,ValueShow) {
+var mousex = window.event.x;        // mouse location capture event
+var mousey = window.event.y;        // mouse location capture event
+user.style.visibility = ValueShow;  // show or hide respective Example
+user.style.left = mousex + 5;       // place popup at the mouse X (left) location
+user.style.top = mousey;            // place popup at the mouse Y (top) location
+}
+//  End -->
+</script>
+
+
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- tdhpsi = Math.round(head / 2.31 * specgr * 10) / 10; -->
+
+<!-- Begin
+ function calculate()
+{
+
+flow = window.document.form1.flow.value;
+d = window.document.form1.diameter.value;
+
+vm = flow / 15850.32 / (d * d * 3.141592654 / 4 * 0.0254 * 0.0254);
+vheadm = Math.pow (vm , 2) / ( 2 * 9.80665 );
+area = Math.round (100 *(d * d * 3.141592654 / 4 * 0.0254 * 0.0254) * 3.28083 * 3.28083 * 144) /100;
+overflow = 0.0168429956811334 * Math.pow ( flow , 2/3) / Math.pow ( d , 0.643766444454261);
+vshow = Math.round ( 1000 * vm * 3.28083) /1000;
+vheadshow = Math.round ( 1000 * vheadm * 3.28083) /1000;
+overflowshow = Math.round ( 10 * overflow ) /10;
+
+
+
+window.document.form1.velocity.value = vshow;
+window.document.form1.head.value = vheadshow;
+window.document.form1.area.value = area;
+window.document.form1.overflow.value = overflowshow;
+
+}
+//  End -->
+</script>
+
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+
+</head>
+
+<Body>
+<a href="remote-control.html"><b>Open Menu</b></a>
+<Center>
+
+<table width="545">
+    <td width="1074" valign="top" align="center">
+<p align="center"><b><font face="Arial" color="#000080" size="4">Free Doming Head
+- Tube Discharge (US Units)</font></b><BR>
+<font face="Arial" size="1" color="#000080">
+Copyright 2002 - Peter R. Stech</font><br>
+
+<font face="Arial" size="2"><font color="#800000"><a onmouseover="ViewData(example1,'visible')" onmouseout="ViewData(example1,'hidden')">
+Move cursor&nbsp;over text to view sketch of Doming Head</a>. </font><font color="Green"> <!-- All tables must have there own style sheet assigned to it -->
+<!-- Example1 Popup Data -->
+<div id="example1">
+<table border="yes" bordercolor="#FFA07A" width="148">
+<tr valign="middle">
+<td height="98" align="center"><font color=Blue>
+<img border="0" src="img/overflowhead.gif" width="249" height="281"></font>
+</td></tr></table>
+</div>
+
+
+<font color="#000080" face="Arial" size="1">
+Enter Data and</font><font face="Arial" size="2"><font color="#000080" face="Arial" size="1">
+click on &quot;Calculate&quot; button.</font><font face="Arial" size="1" color="#800000"><BR>
+ </font>
+<form name='form1'>
+<table border="1" width="650" cellspacing="0">
+  <tr>
+    <td width="296" colspan="3" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="3" color="#0000FF"><b>Data Input</b></font></td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+      <font face="Arial" size="3" color="#0000FF"><b>Result</b></font></td>
+  </tr>
+
+    </center>
+  <tr>
+    <td width="296" colspan="3" bgcolor="#CCFFCC">			
+            <p align="right"><font face="Arial" size="2">Project:<font face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </font><input  size="28" name="project">
+      <br>
+            Prepared by:&nbsp; <input  size="28" name="project">
+
+            </p>
+            </font>
+    </td>
+<Center>
+
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+          <font size="2">Date Prepared:</font>
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+Stamp = new Date();
+year = Stamp.getYear();
+if (year < 2000) year = 1900 + year;
+document.write('<font size="2" face="Arial">' + (Stamp.getMonth() + 1) +"/"+Stamp.getDate()+ "/"+Stamp.getYear() + '</font>&nbsp;-&nbsp;'); var Hours; var Mins; var Time; Hours = Stamp.getHours(); if (Hours >= 12) { Time = " P.M."; } else { Time = " A.M."; } if (Hours > 12) { Hours -= 12; } if (Hours == 0) { Hours = 12; } Mins = Stamp.getMinutes(); if (Mins < 10) { Mins = "0" + Mins;
+}	
+document.write('<font size="2" face="Arial">' + Hours + ":" + Mins + Time + '</font>'); // End --> </SCRIPT> 
+    </td>
+  </tr>
+  <tr>
+    <td width="296" colspan="3" bgcolor="#CCFFCC">			
+            <p align="center">			
+    		<!-- Add input box to the form -->Calculator Result <input type="Text"  size="24" name="calc1">
+			<!--
+				Put icon by the input control.
+				Make it the link calling calculator popup.
+				Specify input object reference as parameter to the function.
+			-->
+			<a href="javascript:TCR.TCRPopup(document.forms['form1'].elements['calc1'])"><img width="15" height="13" border="0" alt="Click here to see the calculator" src="calc.gif"></a>
+
+            &nbsp;</p>
+    </td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+      <font color="#800080">
+      Need a Calculator to determine input? Click on&nbsp;<br>
+      Calculator Icon in the Box to the left. Calculate the&nbsp;<br>
+      new Value, copy and paste into the desired cells!</font><br>
+    </td>
+  </tr>
+</font>
+  <tr>
+    <td width="80" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial">Flow&nbsp;</font></td>
+    <td width="103" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='flow' style="width: 88; height: 23" size="20"> 
+      </font></td>
+    <td width="101" bgcolor="#FFFFCC">
+      <font face="Arial">gpm</font></td>
+
+</font></font>
+
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial" size="2">Fluid Velocity</font></td>
+
+<font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='velocity' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="63" bgcolor="#CCFFCC">ft/s</td>
+  </tr>
+  <tr>
+    <td width="80" bgcolor="#FFFFCC">
+      Pipe I.D&nbsp; (Da)</td>
+    <td width="103" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1">
+<input type='text' name='diameter' style="width: 88; height: 23" size="20">  </font></p>
+    </td>
+    <td width="101" bgcolor="#FFFFCC">
+      <font face="Arial">Inches (decimal)</font></td>
+</font>
+
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial" size="2">Area Cross
+      Section</font></td>
+
+<font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center">
+      <font face="Arial" size="1"> <input type='text' name='area' style="width: 90; height: 23" size="20"></font>
+      </p>
+    </td>
+    <td width="63" bgcolor="#CCFFCC">inch<sup>2</sup></td>
+  </tr>
+  <tr>
+    <td width="284" bgcolor="#FFFFCC" colspan="3" rowspan="2">
+      <p align="left">The overflow head is based on KSB data per&nbsp;<br>
+ OW 384 282-00 and valid for unobstructed flow. Valid for flows between 1,600 and 100,000 gpm and diameters from 15 to 87 inches.
+      <p align="center">&nbsp;</td>
+</font>
+
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial" size="2">Velocity Head</font></td>
+
+<font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='head' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="63" bgcolor="#CCFFCC"><font face="Arial">ft</font></td>
+  </tr>
+  		<form name="tc_test">
+
+</font>
+
+    </center>
+
+  <tr>
+
+    <td width="99" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial" size="2">Doming Head Ho</font>
+    </td>
+
+<Center>
+
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"> <input type='text' name='overflow' style="width: 90; height: 23" size="20"></font>
+    </td>
+
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">ft</font>
+    </td>
+  </tr>
+
+<Center>
+
+  <tr>
+    <td width="590" colspan="6" align="center" bgcolor="#FFCC66">
+<font face="Arial" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type='button' value='   Reset   ' onClick='reset();'></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font size="1"><input type='button' value='Calculate' onClick='calculate();'></font><font size="1" face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </font><font face="Arial" size="2"><a href="#top"><input type=button value="Close Window" onClick="javascript:window.close();">
+</a>
+</font>
+    </td>
+  </tr>
+</table>
+<div align="center" style="width: 647; height: 202">
+<BR><font color="#000080"><a href="dome-us-ace.htm"><b>Chambered&nbsp; Overflow<BR>
+</a>
+<a href="remote-control.html">Open Menu</a></font>
+<p align="right"><a href="#top">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</a>
+</div>
+
+    </center>
+</b>
+</td>
+</table>
+<Center>
+    <p align="center">&nbsp;
+    <p align="center"><a href="#top">
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+
+    </center>
+</body>
+</html>
+

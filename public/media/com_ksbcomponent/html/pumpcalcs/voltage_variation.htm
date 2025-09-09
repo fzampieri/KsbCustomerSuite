@@ -1,0 +1,433 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Voltage</title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+
+<style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+
+<!-- Link script file to the HTML document in the header -->
+<script language=JavaScript src="calculator.js"></script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+ function calculate()
+{
+v1 = window.document.form1.v1.value;
+v2 = window.document.form1.v2.value;
+pf = window.document.form1.pf.value;
+eff = window.document.form1.eff.value; 
+fla = window.document.form1.fla.value;
+lra  = window.document.form1.lra.value;
+mt = window.document.form1.mt.value;
+lrt  = window.document.form1.lrt.value;
+
+dv = (v2 - v1) / v1 *100;
+
+pf1 = Math.round ( 100 *(- 0.00000000571478597777286 -0.000000666666666510052 * Math.pow(dv, 6) - 0.00000185185185824777 * Math.pow(dv, 5) +  0.000268518517848565 * Math.pow(dv, 4) + 0.000601851851073198 * Math.pow(dv, 3) - 0.0507407407862599 * Math.pow(dv, 2) - 0.791666671962288 * Math.pow(dv, 1)))/100;
+eff1 = Math.round ( 100 *( - 0.000000000146950118740108 -0.0000000617283950725411 * Math.pow(dv, 6) - 0.000000925925926868743 * Math.pow(dv, 5) + 0.0000354938270907372 * Math.pow(dv, 4) + 0.000208333334197772 * Math.pow(dv, 3) - 0.0202932098595846 * Math.pow(dv, 2) + 0.0648148143287057 * Math.pow(dv, 1)))/100;
+fla1 = Math.round ( 100 *(- 0.00000000456226523226633 + 0.000000604938271267508 * Math.pow(dv, 6) - 0.00000314814814580955 * Math.pow(dv, 5) - 0.000242283950392622 * Math.pow(dv, 4) + 0.000949074065489774 * Math.pow(dv, 3) + 0.083456789932983 * Math.pow(dv, 2)- 0.410648147912093 * Math.pow(dv, 1)))/100;
+lra1 = Math.round ( 100 *(dv))/100;
+lrt1 = Math.round ( 100 *( -0.000277777777777821 * Math.pow(dv, 3) + 0.00330687830688436 * Math.pow(dv, 2) + 2.01686507936521 * Math.pow(dv, 1)))/100;
+mt1 = Math.round ( 100 *(0.20502645502649 -0.000277777777777821 * Math.pow(dv, 3) + 0.00330687830688436 * Math.pow(dv, 2) + 2.01686507936521 * Math.pow(dv, 1)))/100;
+
+
+
+
+
+
+
+rpf = pf * (1 + pf1/100);
+reff = eff * (1 + eff1/100);
+rfla = fla * (1 + fla1/100);
+rlra = lra * (1 + lra1/100);
+rlrt = lrt * (1 + lrt1/100);
+rmt = mt * (1 + mt1/100);
+
+
+
+window.document.form1.pf1.value = pf1;
+window.document.form1.eff1.value = eff1;
+window.document.form1.fla1.value = fla1;
+window.document.form1.lra1.value = lra1;
+window.document.form1.lrt1.value = lrt1;
+window.document.form1.mt1.value = lrt1;
+
+
+window.document.form1.rpf.value = rpf;
+window.document.form1.reff.value = reff;
+window.document.form1.rfla.value = rfla;
+window.document.form1.rlra.value = rlra;
+window.document.form1.rlrt.value = rlrt;
+window.document.form1.rmt.value = rlrt;
+
+
+
+
+}
+//  End -->
+</script>
+
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+
+</head>
+
+<Body>
+<a href="remote-control.html"><b><font face="Arial" size="2">Open Menu</font></b></a>
+<Center>
+<table width="548">
+    <td width="1133" valign="top" align="center">
+<p align="center"><b><font face="Arial" color="#000080" size="4">Effect of Voltage
+Variation on &quot;T&quot; Frame Motors</font></b><BR>
+<font face="Arial" size="1" color="#000080">
+Copyright 2003 - Peter R. Stech</font><br>
+
+
+
+<font color="#000080" face="Arial" size="1">Enter Data for Rated Voltage. Then click on &quot;Calculate&quot; button.</font><font face="Arial" size="1" color="#800000"><BR>
+ </font>
+<form name='form1'>
+<table border="1" width="569" height="333" bgcolor="#FFFFCC" cellspacing="0">
+  <tr>
+    <td width="265" colspan="3" bgcolor="#FFFFCC" height="19">
+      <p align="center"><font face="Arial" size="3" color="#0000FF"><b>Data Input</b></font></td>
+    <td width="308" colspan="3" bgcolor="#CCFFCC" align="center" height="19">
+      <font face="Arial" size="3" color="#0000FF"><b>&nbsp;Result</b></font></td>
+  </tr>
+    </center>
+  <tr>
+    <td width="265" colspan="3" bgcolor="#FFFFCC" height="20">			
+       <p align="right"><font face="Arial" size="2">Project:<font face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <input  size="22" name="project">
+      <br>
+      Prepared by:&nbsp; <input  size="22" name="project"></font>
+      </p>
+
+            </font>
+    </td>
+<Center>
+    <td width="308" colspan="3" bgcolor="#CCFFCC" align="center" height="4">
+      <font color="#800080">                <font size="2">Date Prepared:</font>
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+Stamp = new Date();
+year = Stamp.getYear();
+if (year < 2000) year = 1900 + year;
+document.write('<font size="2" face="Arial">' + (Stamp.getMonth() + 1) +"/"+Stamp.getDate()+ "/"+Stamp.getYear() + '</font>&nbsp;-&nbsp;'); var Hours; var Mins; var Time; Hours = Stamp.getHours(); if (Hours >= 12) { Time = " P.M."; } else { Time = " A.M."; } if (Hours > 12) { Hours -= 12; } if (Hours == 0) { Hours = 12; } Mins = Stamp.getMinutes(); if (Mins < 10) { Mins = "0" + Mins;
+}	
+document.write('<font size="2" face="Arial">' + Hours + ":" + Mins + Time + '</font>'); // End --> </SCRIPT> 
+</font>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="265" colspan="3" bgcolor="#FFFFCC" height="52">			
+            <p align="center">			
+    		<!-- Add input box to the form -->
+			<input type="Text"  size="24" name="calc1">
+			<!--
+				Put icon by the input control.
+				Make it the link calling calculator popup.
+				Specify input object reference as parameter to the function.
+			-->
+			<a href="javascript:TCR.TCRPopup(document.forms['form1'].elements['calc1'])"><img width="15" height="13" border="0" alt="Click here to see the calculator" src="calc.gif"></a>
+
+            &nbsp;</p>
+    </td>
+    </center>
+    <td width="308" colspan="3" bgcolor="#CCFFCC" align="center" height="36">
+      <p align="left">
+      <font color="#800080">
+      Need a Calculator to determine input? Click on&nbsp;Calculator Icon in the Box to the left. Calculate the&nbsp;new Value, copy and paste into the desired cells!</font>
+      </p>
+    </td>
+  </tr>
+
+<Center>
+
+  <tr>
+    <td width="265" bgcolor="#FFFFCC" height="28" colspan="3">
+      <p align="center"><b>Enter Motor Rated Values and Site Voltages</b></p>
+    </td>
+    <td width="308" colspan="3" bgcolor="#CCFFCC" align="center" height="36">
+      &nbsp;
+    </td>
+  </tr>
+
+  <tr>
+    <td width="64" bgcolor="#FFFFCC" height="28">
+      <p align="left"><font face="Arial" size="1">Rated Voltage:&nbsp;</font></td>
+    <td width="99" align="right" bgcolor="#FFFFCC" height="28">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='v1' style="width: 88; height: 23" size="20"> 
+      </font></td>
+    <td width="90" bgcolor="#FFFFCC" height="28" align="center">
+      <font face="Arial" size="1">Volts</font></td>
+    <font face="Arial" size="2">
+    <td width="308" colspan="3" bgcolor="#CCFFCC" align="center" height="36">
+      &nbsp;
+    </td>
+  </tr>
+</font>
+  <tr>
+    <td width="64" bgcolor="#FFFFCC" height="40">
+      <p align="left">
+    <font face="Arial" size="1">Site Voltage:&nbsp;&nbsp;</font></td>
+    <font face="Arial" size="2">
+    <td width="99" align="right" bgcolor="#FFFFCC" height="40">
+      <p align="center"><font face="Arial" size="1">
+
+		<input type='text' name='v2' style="width: 88; height: 23" size="20">  </font></td>
+    		<td width="90" bgcolor="#FFFFCC" height="40" align="center">
+      			<font face="Arial" size="1">&nbsp;</font></font><font face="Arial" size="1">Volts</font></td>
+
+    <font face="Arial" size="2">
+    <td width="117" bgcolor="#CCFFCC" height="40">
+      <p align="center"><font color="#FF0000"><b>Percent Deviation</b></font></p>
+    </td>
+    <td width="126" align="right" bgcolor="#CCFFCC" height="40" valign="middle">
+      <p align="center"><font color="#FF0000"><b>Adjusted Value</b></font></p>
+    </td>
+    <td width="53" bgcolor="#CCFFCC" height="40">&nbsp;</td>
+  </tr>
+    </font>
+  <tr>
+    <td width="64" bgcolor="#FFFFCC" height="5">
+
+    <font face="Arial" size="1">
+      F.L. Current
+    </font>
+    </td>
+
+    <font face="Arial" size="2">
+    <td width="99" bgcolor="#FFFFCC" height="5">
+      <p align="center"><font face="Arial" size="1">
+
+		<input type='text' name='fla' style="width: 88; height: 23" size="20" value="1">  </font></td>
+    </font>
+    <td width="90" bgcolor="#FFFFCC" height="5" align="center">
+      <font face="Arial" size="1">Amps</font></td>
+
+    <font face="Arial" size="2">
+    <td width="117" bgcolor="#CCFFCC" height="3">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='fla1' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="126" align="right" bgcolor="#CCFFCC" height="3" valign="middle">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='rfla' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="53" bgcolor="#CCFFCC" height="3" align="center"><font face="Arial" size="1">Amps</font></td>
+  </tr>
+    </font>
+  <tr>
+    <td width="64" bgcolor="#FFFFCC" height="5">
+      <font face="Arial" size="1">L.R. Current</font></td>
+
+    <font face="Arial" size="2">
+    <td width="99" bgcolor="#FFFFCC" height="5">
+      <p align="center"><font face="Arial" size="1">
+
+		<input type='text' name='lra' style="width: 88; height: 23" size="20" value="1">  </font></p>
+    </td>
+    </font>
+    <td width="90" bgcolor="#FFFFCC" height="5" align="center">
+      <font face="Arial" size="1">Amps</font></td>
+
+    <font face="Arial" size="2">
+    <td width="117" bgcolor="#CCFFCC" height="8">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='lra1' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="126" align="right" bgcolor="#CCFFCC" height="8">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='rlra' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="53" bgcolor="#CCFFCC" height="8" align="center"><font face="Arial" size="1">Amps</font></td>
+  </tr>
+    </font>
+
+    </center>
+
+  <tr>
+    <td width="64" align="center" bgcolor="#FFFFCC" height="32">
+    <p align="left">
+    <font size="1">
+    Power Factor</font></p>
+</td>
+
+<Center>
+
+    <font face="Arial" size="2">
+    <td width="99" align="center" bgcolor="#FFFFCC" height="32">
+    <font face="Arial" size="1">
+
+		<input type='text' name='pf' style="width: 88; height: 23" size="20" value="1">  </font>
+</td>
+    </font>
+
+    </center>
+
+    <td width="90" bgcolor="#FFFFCC" height="32">
+    <p align="center"><font face="Arial" size="1">-</font>
+</td>
+
+<Center>
+
+    <font face="Arial" size="2">
+    <td width="117" bgcolor="#CCFFCC" height="28">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='pf1' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="126" align="right" bgcolor="#CCFFCC" height="28" valign="middle">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='rpf' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="53" bgcolor="#CCFFCC" height="28" align="center">-</td>
+  </tr>
+    </font>
+
+    </center>
+
+  <tr>
+    <td width="64" align="center" bgcolor="#FFFFCC" height="32">
+    <p align="left"><font face="Arial" size="1">Efficiency</font>
+</td>
+
+<Center>
+
+    <font face="Arial" size="2">
+    <td width="99" align="center" bgcolor="#FFFFCC" height="32">
+    <font face="Arial" size="1">
+
+		<input type='text' name='eff' style="width: 88; height: 23" size="20" value="1">  </font>
+</td>
+    </font>
+
+    </center>
+
+    <td width="90" bgcolor="#FFFFCC" height="32">
+    <p align="center"><font face="Arial" size="1">%</font>
+</td>
+    <font face="Arial" size="2">
+
+<Center>
+
+      <td width="117" bgcolor="#CCFFCC" valign="middle" height="30">
+        <p align="center"><font face="Arial" size="1"><input type='text' name='eff1' style="width: 90; height: 23" size="20"></font></p>
+      </td>
+      <td width="126" bgcolor="#CCFFCC" valign="middle" height="30"> <p align="center"><font face="Arial" size="1"> <input type='text' name='reff' style="width: 90; height: 23" size="20"></font>  </td>
+      <td width="53" bgcolor="#CCFFCC" valign="middle" height="30" align="center">%</td>
+  </tr>
+  		<form name="tc_test">
+
+    </center>
+
+    </font>
+
+  <tr>
+    <td width="64" align="center" bgcolor="#FFFFCC" height="32">
+    <p align="left"><font face="Arial" size="1">L.R. Torque</font>
+</td>
+    <font face="Arial" size="2">
+    <td width="99" align="center" bgcolor="#FFFFCC" height="32">
+    <font face="Arial" size="1">
+
+		<input type='text' name='lrt' style="width: 88; height: 23" size="20" value="1">  </font>
+</td>
+    </font>
+
+    <td width="90" bgcolor="#FFFFCC" height="32">
+    <p align="center"><font face="Arial" size="1">lb-ft or Nm</font>
+</td>
+    <font face="Arial" size="2">
+    <td width="117" align="center" bgcolor="#CCFFCC" height="28">
+<font face="Arial" size="1"><input type='text' name='lrt1' style="width: 90; height: 23" size="20"></font>
+      <td width="126" bgcolor="#CCFFCC" valign="middle" height="30"> <p align="center"><font face="Arial" size="1"> <input type='text' name='rlrt' style="width: 90; height: 23" size="20"></font>  </td>
+    </font>
+
+    <td width="53" align="center" bgcolor="#CCFFCC" height="28">
+<font face="Arial" size="1">lb-ft or Nm</font>
+</td>
+  </tr>
+
+  <tr>
+    <td width="64" align="center" bgcolor="#FFFFCC" height="32">
+    <p align="left"><font face="Arial" size="1">Max. Torque</font>
+</td>
+
+<Center>
+
+    <td width="99" align="center" bgcolor="#FFFFCC" height="32">
+    <font face="Arial" size="1">
+
+		<input type='text' name='mt' style="width: 88; height: 23" size="20" value="1">  </font>
+</td>
+    </center>
+    <td width="90" bgcolor="#FFFFCC" height="32">
+    <p align="center"><font face="Arial" size="1">lb-ft or Nm</font>
+</td>
+
+<Center>
+
+    <td width="117" bgcolor="#CCFFCC" height="28">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='mt1' style="width: 90; height: 23" size="20"></font>
+      <td width="126" bgcolor="#CCFFCC" valign="middle" height="30"> <p align="center"><font face="Arial" size="1"> <input type='text' name='rmt' style="width: 90; height: 23" size="20"></font>  </td>
+    <td width="53" bgcolor="#CCFFCC" height="28" align="center">
+      <font face="Arial" size="1">lb-ft or Nm</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="556" colspan="6" bgcolor="#FFCC66" height="25">
+      <p align="center">
+<a href="#top">
+</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp; <input type='button' value='   Reset   ' onClick='reset();'><font size="1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input type='button' value='Calculate' onClick='calculate();'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><a href="#top"><input type=button value="Close Window" onClick="javascript:window.close();">
+</a>
+      </p>
+    </td>
+  </tr>
+</table>
+<div align="center" style="width: 539; height: 202">
+<a href="remote-control.html"><b><font face="Arial" size="2">Open Menu</font></b></a>
+
+
+
+<p align="right"><a href="#top">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</a>
+</div>
+    </center>
+</td>
+</table>
+<Center>
+    <p align="center">&nbsp;
+    <p align="center"><a href="#top">
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+
+    </center>
+</body>
+</html>
+

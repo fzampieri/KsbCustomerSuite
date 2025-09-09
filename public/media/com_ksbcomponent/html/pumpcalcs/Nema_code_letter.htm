@@ -1,0 +1,508 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Velocity</title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+<style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+<!-- Link script file to the HTML document in the header -->
+<script language=JavaScript src="calculator.js"></script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+<style>
+#example1 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+#example2 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+</style>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Donnie Brewer (brewsky@home.com) -->
+<!-- Web Site:  http://www.brewskynet.com/javatest/popup.html -->
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- Begin
+function ViewData(user,ValueShow) {
+var mousex = window.event.x;        // mouse location capture event
+var mousey = window.event.y;        // mouse location capture event
+user.style.visibility = ValueShow;  // show or hide respective Example
+user.style.left = mousex + 5;       // place popup at the mouse X (left) location
+user.style.top = mousey;            // place popup at the mouse Y (top) location
+}
+//  End -->
+</script>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- Begin
+ function calculate()
+{
+volts = window.document.form1.volts.value;
+amps = window.document.form1.amps.value;
+hp = window.document.form1.hp.value;
+kva1 = volts * amps / ( 1000 * hp);
+kva3 = volts * amps * Math.sqrt (3) / ( 1000 * hp);
+if ( kva1 > 22.4) 
+{
+code1 = "V";
+}
+
+if ( kva1 < 22.4)
+{
+code1 = "U";
+}
+
+if ( kva1 < 20)
+{ 
+code1 = "T";
+}
+
+if ( kva1 < 18)
+{ 
+code1 = "S";
+}
+
+if ( kva1 < 16)
+{ 
+code1 = "R";
+}
+
+if ( kva1 < 14)
+{ 
+code1 = "P";
+}
+
+if ( kva1 < 12.5)
+{ 
+code1 = "N";
+}
+
+if ( kva1 < 11.2)
+{ 
+code1 = "M";
+}
+
+if ( kva1 < 10)
+{ 
+code1 = "L";
+}
+
+if ( kva1 < 9)
+{ 
+code1 = "K";
+}
+
+if ( kva1 < 8)
+{ 
+code1 = "J";
+}
+
+if ( kva1 < 7.1)
+{ 
+code1 = "H";
+}
+
+if ( kva1 < 6.3)
+{ 
+code1 = "G";
+}
+
+if ( kva1 < 5.6)
+{ 
+code1 = "F";
+}
+
+if ( kva1 < 5)
+{ 
+code1 = "E";
+}
+
+if ( kva1 < 4.5)
+{ 
+code1 = "D";
+}
+
+if ( kva1 < 4)
+{ 
+code1 = "C";
+}
+
+if ( kva1 < 3.55)
+{ 
+code1 = "B";
+}
+if ( kva1 < 3.15)
+{ 
+code1 = "A";
+}
+
+
+// code3 starts here
+
+
+if ( kva3 > 22.4) 
+{
+code3 = "V";
+}
+
+if ( kva3 < 22.4)
+{
+code3 = "U";
+}
+
+if ( kva3 < 20)
+{ 
+code3 = "T";
+}
+
+if ( kva3 < 18)
+{ 
+code3 = "S";
+}
+
+if ( kva3 < 16)
+{ 
+code3 = "R";
+}
+
+if ( kva3 < 14)
+{ 
+code3 = "P";
+}
+
+if ( kva3 < 12.5)
+{ 
+code3 = "N";
+}
+
+if ( kva3 < 11.2)
+{ 
+code3 = "M";
+}
+
+if ( kva3 < 10)
+{ 
+code3 = "L";
+}
+
+if ( kva3 < 9)
+{ 
+code3 = "K";
+}
+
+if ( kva3 < 8)
+{ 
+code3 = "J";
+}
+
+if ( kva3 < 7.1)
+{ 
+code3 = "H";
+}
+
+if ( kva3 < 6.3)
+{ 
+code3 = "G";
+}
+
+if ( kva3 < 5.6)
+{ 
+code3 = "F";
+}
+
+if ( kva3 < 5)
+{ 
+code3 = "E";
+}
+
+if ( kva3 < 4.5)
+{ 
+code3 = "D";
+}
+
+if ( kva3 < 4)
+{ 
+code3 = "C";
+}
+
+if ( kva3 < 3.55)
+{ 
+code3 = "B";
+}
+if ( kva3 < 3.15)
+{ 
+code3 = "A";
+}
+
+
+
+window.document.form1.kva1.value = Math.round (kva1 *1000) / 1000;
+window.document.form1.kva3.value = Math.round (kva3 *1000) / 1000;
+window.document.form1.code1.value = code1;
+window.document.form1.code3.value = code3;
+
+}
+//  End -->
+</script>
+</head>
+<Body>
+<table border="0" width="100%" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="50%">
+<a href="remote-control.html"><b><font face="Arial" size="2">Open Menu</font></b></a>
+    </td>
+    <td width="50%">
+      <p align="right"><img border="0" src="slice_logo.gif" width="95" height="40"></td>
+  </tr>
+</table>
+<Center>
+
+<table width="567">
+    <td width="1096" valign="top" align="center">
+<p align="center"><b><font face="Arial" color="#000080" size="4">NEMA Code
+Letters for Motors<br>
+</font><font face="Arial" color="#000080" size="2">Reference: NEMA Standard MG
+1-10.37.2</font></b><BR>
+<font face="Arial" size="1" color="#000080">
+Copyright 2002 - Peter R. Stech<br>
+
+<a onmouseover="ViewData(example2,'visible')" onmouseout="ViewData(example2,'hidden')">
+<font color="#0000FF" face="Arial" size="2"><u>
+Move Mouse over text to view Equation</u></font></a><font color="#0000FF" face="Arial" size="2"><u>.</u></font>
+
+<!-- All tables must have there own style sheet assigned to it -->
+ <!-- Example1 Popup Data -->
+<center>
+<div id="example2">
+<table border="yes" bordercolor="#FFA07A" width="148">
+<tr valign="middle">
+<td height="98" align="center"><font color=Blue><img border="0" src="img/nemacodeltr.gif" width="291" height="213">
+</font>
+</td></tr></table>
+</div>
+
+</font><br>
+<font color="#000080" face="Arial" size="1">
+Enter Data and</font><font face="Arial" size="2"><font color="#000080" face="Arial" size="1">
+click on &quot;Calculate&quot; button.</font><font face="Arial" size="1" color="#800000"><BR>
+ </font>
+<form name='form1'>
+<table border="1" width="600" cellspacing="0" cellpadding="2" height="293">
+  <tr>
+    <td width="296" colspan="3" bgcolor="#FFFFCC" height="19">
+      <p align="center"><font face="Arial" size="3" color="#0000FF"><b>Data Input</b></font></td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center" height="19">
+      <font face="Arial" size="3" color="#0000FF"><b>Result</b></font></td>
+  </tr>
+
+    </center>
+
+  <tr>
+    <td width="296" colspan="3" bgcolor="#FFFFCC" height="46">			
+            <font color="#800080">
+                   <p align="left"><font face="Arial" size="2">Project:<font face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <input  size="22" name="project">
+      <br>
+      Prepared by:&nbsp; <input  size="22" name="project"></font>
+      </p>
+</font>
+            </font>
+    </td>
+<Center>
+
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center" height="46">
+    <font size="2">Date Prepared:</font>
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+Stamp = new Date();
+year = Stamp.getYear();
+if (year < 2000) year = 1900 + year;
+document.write('<font size="2" face="Arial">' + (Stamp.getMonth() + 1) +"/"+Stamp.getDate()+ "/"+Stamp.getYear() + '</font>&nbsp;-&nbsp;'); var Hours; var Mins; var Time; Hours = Stamp.getHours(); if (Hours >= 12) { Time = " P.M."; } else { Time = " A.M."; } if (Hours > 12) { Hours -= 12; } if (Hours == 0) { Hours = 12; } Mins = Stamp.getMinutes(); if (Mins < 10) { Mins = "0" + Mins;
+}	
+document.write('<font size="2" face="Arial">' + Hours + ":" + Mins + Time + '</font>'); // End --> </SCRIPT> 
+    </td>
+  </tr>
+  <tr>
+    <td width="296" colspan="3" bgcolor="#CCFFCC" height="52">			
+            <p align="center">			
+    		<!-- Add input box to the form -->Calculator Result <input type="Text"  size="24" name="calc1">
+			<!--
+				Put icon by the input control.
+				Make it the link calling calculator popup.
+				Specify input object reference as parameter to the function.
+			-->
+			<a href="javascript:TCR.TCRPopup(document.forms['form1'].elements['calc1'])"><img width="15" height="13" border="0" alt="Click here to see the calculator" src="calc.gif"></a>
+
+            &nbsp;</p>
+    </td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center" height="52">
+      <font color="#800080">
+      Need a Calculator to determine input? Click on&nbsp;<br>
+      Calculator Icon in the Box to the left. Calculate the&nbsp;<br>
+      new Value, copy and paste into the desired cells!</font><br>
+    </td>
+  </tr>
+</font>
+  <tr>
+    <td width="80" bgcolor="#FFFFCC" height="23">
+      <p align="left"><font face="Arial">Volts&nbsp;</font></td>
+    <td width="103" align="right" bgcolor="#FFFFCC" height="23">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='volts' style="width: 88; height: 23" size="20" > 
+      </font></td>
+    <td width="101" bgcolor="#FFFFCC" height="23">
+      <font face="Arial">V</font></td>
+    <td width="276" bgcolor="#CCFFFF" colspan="3" height="23">
+      <p align="center"><b><font size="3">Single Phase Motors</font></b></td>
+    <font face="Arial" size="2">
+    </font>
+  </tr>
+  <tr>
+    <td width="80" bgcolor="#FFFFCC" height="26">
+      Locked Rotor Current&nbsp;</td>
+    <td width="103" align="right" bgcolor="#FFFFCC" height="26">
+      <p align="center"><font face="Arial" size="1">
+<input type='text' name='amps' style="width: 88; height: 23" size="20" >  </font></p>
+    </td>
+    <td width="101" bgcolor="#FFFFCC" height="26">
+      <font face="Arial">A</font></td>
+    <td width="117" bgcolor="#CCFFFF" height="26">Starting kVA/HP</td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFFF" height="26">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='kva1' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    </font>
+    <td width="63" bgcolor="#CCFFFF" height="26">kVA</td>
+  </tr>
+<tr>
+    <td width="80" bgcolor="#FFFFCC" height="23">
+      <p align="left">Motor Hp</td>
+    <td width="103" align="right" bgcolor="#FFFFCC" height="23">
+      <p align="center">&nbsp;<font face="Arial" size="1"><input type='text' name='hp' style="width: 88; height: 23" size="20"></font>&nbsp;</td>
+    <td width="101" bgcolor="#FFFFCC" height="23">
+      Hp</td>
+    <td width="117" bgcolor="#CCFFFF" height="23">NEMA CODE Letter</td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFFF" height="23">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='code1' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </font>
+    <td width="63" bgcolor="#CCFFFF" height="23">-</td>
+</tr>
+  <tr>
+    <td width="284" bgcolor="#FFFFCC" height="69" colspan="3" rowspan="3">
+      <p align="center"><b><font color="#800000">Letter Designations for Locked Rotor kVA per Hp as measured at full voltage
+and rated frequency!</font></b></td>
+    <td width="276" bgcolor="#CCFFCC" height="23" colspan="3">
+      <p align="center"><b><font size="3">3-Phase Motors</font></b></td>
+  </tr>
+  
+<tr>
+    <td width="117" bgcolor="#CCFFCC" height="23">Starting kVA/HP</td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC" height="23">
+      <p align="center">
+      <font face="Arial" size="1"> <input type='text' name='kva3' style="width: 90; height: 23" size="20"></font>
+      </p>
+    </td>
+    </font>
+    <td width="63" bgcolor="#CCFFCC" height="23">kVA</td>
+</tr>
+  <tr>
+    <td width="117" bgcolor="#CCFFCC" height="23">NEMA CODE Letter</td>
+    <td width="96" align="right" bgcolor="#CCFFCC" height="23">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='code3' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="63" bgcolor="#CCFFCC" height="23">-</td>
+  </tr>
+  
+    </center>
+
+  <tr>
+    <td width="590" colspan="6" align="center" bgcolor="#FFCC66" valign="middle" height="31">
+<font size="1"><input type='button' value='Calculate' onClick='calculate();'></font>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="590" colspan="6" align="center" bgcolor="#C0C0C0" valign="middle" height="191">
+<p align="center"><b>Calculate the Starting kVA per Hp and determine the NEMA
+Code Letter from the Table below!</b><br>
+<br>
+<img border="0" src="img/NEMA_Code_Letters.gif" width="393" height="187">
+<p align="left">&nbsp;
+    </td>
+<Center>
+
+    </center>
+  </tr>
+
+<Center>
+
+  <tr>
+    <td width="590" colspan="6" align="center" bgcolor="#FFCC66" height="25">
+<font face="Arial" size="2"><input type='button' value='   Reset   ' onClick='reset();'></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font size="1"><input type='button' value='Calculate' onClick='calculate();'></font><font size="1" face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </font><font face="Arial" size="2"><a href="#top"><input type=button value="Close Window" onClick="javascript:window.close();">
+</a>
+</font>
+    </td>
+  </tr>
+</table>
+<div align="center" style="width: 539; height: 202">
+<a href="remote-control.html"><b><font face="Arial" size="2"><br>
+Open Menu</font></b></a>
+
+
+
+<p align="right"><a href="#top">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</a>
+</div>
+
+    </center>
+</td>
+</table>
+<Center>
+    <p align="center">&nbsp;
+    <p align="center"><a href="#top">
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+
+    </center>
+</body>
+</html>

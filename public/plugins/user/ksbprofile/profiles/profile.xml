@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+	
+<form>
+	<fields name="ksbprofile">
+		<fieldset name="ksbprofile"
+			label="PLG_KSB_USER_SLIDER_LABEL"
+		>
+			<field
+				name="application_engineer_email"
+				type="email"
+				id="application_engineer_email"
+				description="PLG_KSB_USER_FIELD_APP_EMAIL_DESC"
+				filter="string"
+				label="PLG_KSB_USER_FIELD_APP_EMAIL_LABEL"
+				message="PLG_KSB_USER_FIELD_APP_EMAIL_MESSAGE"
+				size="30"
+			/>
+			<field
+				name="regional_manager_email"
+				type="email"
+				id="regional_manager_email"
+				description="PLG_KSB_USER_FIELD_REG_MANAGER_DESC"
+				filter="string"
+				label="PLG_KSB_USER_FIELD_REG_MANAGER_LABEL"
+				message="PLG_KSB_USER_FIELD_REG_MANAGER_MESSAGE"
+				size="30"
+			/>
+			<field
+				name="national_sales_manager_email"
+				type="email"
+				id="national_sales_manager_email"
+				description="PLG_KSB_USER_FIELD_TER_MANAGER_DESC"
+				filter="string"
+				label="PLG_KSB_USER_FIELD_TER_MANAGER_LABEL"
+				message="PLG_KSB_USER_FIELD_TER_MANAGER_MESSAGE"
+				size="30"
+			/>			
+			<field
+				name="application_type"
+				type="text"
+				id="application_type"
+				description="PLG_KSB_USER_FIELD_APP_TYPE_DESC"
+				filter="string"
+				label="PLG_KSB_USER_FIELD_APP_TYPE_LABEL"
+				message="PLG_KSB_USER_FIELD_APP_TYPE_MESSAGE"
+				size="30"
+			/>
+			<field
+				name="spaix_team"
+				type="text"
+				id="spaix_team"
+				description="PLG_KSB_USER_FIELD_SPAIX_TEAM_DESC"
+				filter="string"
+				label="PLG_KSB_USER_FIELD_SPAIX_TEAM_LABEL"
+				message="PLG_KSB_USER_FIELD_SPAIX_TEAM_MESSAGE"
+				size="30"
+			/>
+			<field
+				name="spaix_group"
+				type="text"
+				id="spaix_group"
+				description="PLG_KSB_USER_FIELD_SPAIX_GROUP_DESC"
+				filter="string"
+				label="PLG_KSB_USER_FIELD_SPAIX_GROUP_LABEL"
+				message="PLG_KSB_USER_FIELD_SPAIX_GROUP_MESSAGE"
+				size="30"
+			/>
+
+		</fieldset>
+	</fields>
+</form>

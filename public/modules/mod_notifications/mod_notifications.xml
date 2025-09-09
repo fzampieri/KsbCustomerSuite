@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="4.0" client="site" method="upgrade">
+    <name>MOD_NOTIFICATIONS</name>
+    <creationDate>2025-07-04</creationDate>
+    <author>Grant Klich</author>
+    <authorEmail>grant.klich@gmail.com</authorEmail>
+    <version>1.0</version>
+    <description>MOD_NOTIFICATIONS_XML_DESCRIPTION</description>
+    <files>
+        <filename module="mod_notifications">mod_notifications.php</filename>
+        <folder>tmpl</folder>
+        <folder>language</folder>
+        <filename>mod_notifications.xml</filename>
+    </files>
+</extension>

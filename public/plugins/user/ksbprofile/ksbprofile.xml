@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+	<!-- $Id:  -->
+<extension version="5.2" type="plugin" group="user" method="upgrade">
+	<name>KSB User Profile Plugin</name>
+	<author>Joomla! Project</author>
+	<creationDate>June 2025</creationDate>
+	<copyright>(C) 2005 - 2013 Open Source Matters. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>admin@joomla.org</authorEmail>
+	<authorUrl>www.joomla.org</authorUrl>
+	<version>5.2.4</version>
+	<description>PLG_KSB_USER_XML_DESCRIPTION</description>
+
+	<files>
+		<filename plugin="ksbprofile">ksbprofile.php</filename>
+		<filename>index.html</filename>
+		<folder>profiles</folder>
+	</files>
+
+	<languages>
+		<language tag="en-GB">en-GB.plg_user_ksbprofile.ini</language>
+		<language tag="en-GB">en-GB.plg_user_ksbprofile.sys.ini</language>
+	</languages>
+
+	<config>
+		<fields name="params">
+
+			<fieldset name="basic">
+				<field name="register-require-user" type="spacer"
+					label="PLG_KSB_USER_FIELD_NAME_REGISTER_REQUIRE_USER"
+				/>
+
+				<field name="register-require-app_email" type="list"
+					description="PLG_KSB_USER_FIELD_APP_EMAIL_DESC"
+					label="PLG_KSB_USER_FIELD_APP_EMAIL_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="register-require-reg_manager" type="list"
+					description="PLG_KSB_USER_FIELD_REG_MANAGER_DESC"
+					label="PLG_KSB_USER_FIELD_REG_MANAGER_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="register-require-ter_manager" type="list"
+					description="PLG_KSB_USER_FIELD_TER_MANAGER_DESC"
+					label="PLG_KSB_USER_FIELD_TER_MANAGER_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="register-require-app_type" type="list"
+					description="PLG_KSB_USER_FIELD_APP_TYPE_DESC"
+					label="PLG_KSB_USER_FIELD_APP_TYPE_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="register-require-spaix_team" type="list"
+					description="PLG_KSB_USER_FIELD_SPAIX_TEAM_DESC"
+					label="PLG_KSB_USER_FIELD_SPAIX_TEAM_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="register-require-spaix_group" type="list"
+					description="PLG_KSB_USER_FIELD_SPAIX_GROUP_DESC"
+					label="PLG_KSB_USER_FIELD_SPAIX_GROUP_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="profile-require-user" type="spacer"
+					label="PLG_KSB_USER_FIELD_NAME_PROFILE_REQUIRE_USER"
+				/>
+
+				<field name="profile-require_app_email" type="list"
+					description="PLG_KSB_USER_FIELD_APP_EMAIL_DESC"
+					label="PLG_KSB_USER_FIELD_APP_EMAIL_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>				
+
+				<field name="profile-require-reg_manager" type="list"
+					description="PLG_KSB_USER_FIELD_REG_MANAGER_DESC"
+					label="PLG_KSB_USER_FIELD_REG_MANAGER_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="profile-require-ter_manager" type="list"
+					description="PLG_KSB_USER_FIELD_TER_MANAGER_DESC"
+					label="PLG_KSB_USER_FIELD_TER_MANAGER_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="profile-require-app_type" type="list"
+					description="PLG_KSB_USER_FIELD_APP_TYPE_DESC"
+					label="PLG_KSB_USER_FIELD_APP_TYPE_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="profile-require-spaix_team" type="list"
+					description="PLG_KSB_USER_FIELD_SPAIX_TEAM_DESC"
+					label="PLG_KSB_USER_FIELD_SPAIX_TEAM_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+				<field name="profile-require-spaix_group" type="list"
+					description="PLG_KSB_USER_FIELD_SPAIX_GROUP_DESC"
+					label="PLG_KSB_USER_FIELD_SPAIX_GROUP_LABEL"
+				>
+					<option value="2">JOPTION_OPTIONAL</option>
+					<option value="1">JOPTION_REQUIRED</option>
+					<option value="0">JDISABLED</option>
+				</field>
+
+			</fieldset>
+
+		</fields>
+	</config>
+ </extension>

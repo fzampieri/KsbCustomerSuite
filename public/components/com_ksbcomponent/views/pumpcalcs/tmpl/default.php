@@ -1,0 +1,1 @@
+<iframe style="width:100%; height: 90vh; border: none" src="/media/com_ksbcomponent/html/pumpcalcs/remote-control.html"></iframe>

@@ -1,0 +1,2113 @@
+{
+  "d": {
+    "__metadata": {
+      "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/SerialInfoSet(serialNumber='997459979900010001',year='2021',language='DE',origin='')",
+      "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/SerialInfoSet(serialNumber='997459979900010001',year='2021',language='DE',origin='')",
+      "type": "BOMforSerialno.SerialInfo"
+    },
+    "serialNumber": "997459979900010001",
+    "year": "2021",
+    "language": "DE",
+    "origin": "",
+    "bom": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(1)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(1)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 1,
+          "productID": "01513437",
+          "partNumber": "05-433",
+          "partType": "05-433",
+          "partNo": "",
+          "productDescr": "KIT-GLEITRINGDICHT  ETN-WS25-11",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "KIT-GLEITRINGDICHTUNG",
+          "additionalText": "",
+          "commodityCode": "84842000",
+          "basicMaterial": "BQ7EGG-Y10 DW001",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "E",
+          "weight": "0.200",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(2)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(2)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 2,
+                "productID": "01038920",
+                "partNumber": "05-523",
+                "partType": "",
+                "partNo": "",
+                "productDescr": "KIT-WELLENHUELSE    A 20,4/ 28X 50",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "KIT-WELLENHUELSE",
+                "additionalText": "",
+                "commodityCode": "73269098",
+                "basicMaterial": "1.4571",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.305",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(3)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(3)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 3,
+                "productID": "01706547",
+                "partNumber": "400.10",
+                "partType": "400",
+                "partNo": "10",
+                "productDescr": "FLACHDICHTUNG        227/ 237X   1",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "FLACHDICHTUNG",
+                "additionalText": "",
+                "commodityCode": "68159900",
+                "basicMaterial": "DPAF DW001",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.001",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(4)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(4)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 4,
+                "productID": "01066808",
+                "partNumber": "400.10",
+                "partType": "400",
+                "partNo": "10",
+                "productDescr": "FLACHDICHTUNG       271  /281  X1",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "FLACHDICHTUNG",
+                "additionalText": "",
+                "commodityCode": "68159900",
+                "basicMaterial": "DPAF DW001",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.010",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(5)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(5)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 5,
+                "productID": "01706548",
+                "partNumber": "400.10",
+                "partType": "400",
+                "partNo": "10",
+                "productDescr": "FLACHDICHTUNG        177/ 187X   1",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "FLACHDICHTUNG",
+                "additionalText": "",
+                "commodityCode": "68159900",
+                "basicMaterial": "DPAF DW001",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.002",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(6)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(6)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 6,
+                "productID": "00135143",
+                "partNumber": "400.75",
+                "partType": "400",
+                "partNo": "75",
+                "productDescr": "FLACHDICHTUNG       20  / 24  X0,3",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "FLACHDICHTUNG",
+                "additionalText": "",
+                "commodityCode": "68159900",
+                "basicMaterial": "DPAF DW001",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.001",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(7)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(7)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 7,
+                "productID": "01044700",
+                "partNumber": "433",
+                "partType": "",
+                "partNo": "",
+                "productDescr": "GLRD-KSB            NU 028 S0-1",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "GLEITRINGDICHTUNG",
+                "additionalText": "",
+                "commodityCode": "84842000",
+                "basicMaterial": "BQ1EGG-WA",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.098",
+                "twoYearRecommendation": "X"
+              }
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(8)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(8)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 8,
+          "productID": "01038920",
+          "partNumber": "05-523",
+          "partType": "05-523",
+          "partNo": "",
+          "productDescr": "KIT-WELLENHUELSE    A 20,4/ 28X 50",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "KIT-WELLENHUELSE",
+          "additionalText": "",
+          "commodityCode": "73269098",
+          "basicMaterial": "1.4571",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "E",
+          "weight": "0.305",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(9)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(9)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 9,
+                "productID": "00135143",
+                "partNumber": "400.75",
+                "partType": "400",
+                "partNo": "75",
+                "productDescr": "FLACHDICHTUNG       20  / 24  X0,3",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "FLACHDICHTUNG",
+                "additionalText": "",
+                "commodityCode": "68159900",
+                "basicMaterial": "DPAF DW001",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.001",
+                "twoYearRecommendation": ""
+              }
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(10)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(10)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 10,
+          "productID": "01727385",
+          "partNumber": "102",
+          "partType": "102",
+          "partNo": "",
+          "productDescr": "A-SPIRALGEHAEUSE    65-50-250",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "SPIRALGEHAEUSE",
+          "additionalText": "",
+          "commodityCode": "84139100",
+          "basicMaterial": "EN-GJL-250/A48 CL 35B",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "C",
+          "weight": "18.600",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(11)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(11)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 11,
+                "productID": "01331153",
+                "partNumber": "920.01",
+                "partType": "920",
+                "partNo": "01",
+                "productDescr": "SECHSKANTMUTTER     M12",
+                "quantity": "12.000",
+                "unit": "PCE",
+                "normText": "MUTTER",
+                "additionalText": "",
+                "commodityCode": "73181692",
+                "basicMaterial": "8+A2A/  8+B633 SC1 TP3",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.000",
+                "twoYearRecommendation": ""
+              }
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(12)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(12)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 12,
+          "productID": "01542747",
+          "partNumber": "161",
+          "partType": "161",
+          "partNo": "",
+          "productDescr": "GEHAEUSEDECKEL      25-250",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "GEHAEUSEDECKEL",
+          "additionalText": "",
+          "commodityCode": "84139100",
+          "basicMaterial": "EN-GJL-250/A48 CL 35B",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "C",
+          "weight": "11.400",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(13)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(13)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 13,
+                "productID": "01331157",
+                "partNumber": "411.09",
+                "partType": "411",
+                "partNo": "09",
+                "productDescr": "DICHTRING           A 14  X 18",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "DICHTRING",
+                "additionalText": "",
+                "commodityCode": "73269098",
+                "basicMaterial": "A4/AISI 316",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.001",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(14)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(14)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 14,
+                "productID": "00170067",
+                "partNumber": "903.17",
+                "partType": "903",
+                "partNo": "17",
+                "productDescr": "VERSCHLUSSSCHRAUBE  G   1/4 A",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "VERSCHLUSSSCHRAUBE",
+                "additionalText": "",
+                "commodityCode": "73181582",
+                "basicMaterial": "ST",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.023",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(15)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(15)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 15,
+                "productID": "01331153",
+                "partNumber": "920.15",
+                "partType": "920",
+                "partNo": "15",
+                "productDescr": "SECHSKANTMUTTER     M12",
+                "quantity": "6.000",
+                "unit": "PCE",
+                "normText": "MUTTER",
+                "additionalText": "",
+                "commodityCode": "73181692",
+                "basicMaterial": "8+A2A/  8+B633 SC1 TP3",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.000",
+                "twoYearRecommendation": ""
+              }
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(16)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(16)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 16,
+          "productID": "01349109",
+          "partNumber": "183",
+          "partType": "183",
+          "partNo": "",
+          "productDescr": "STUETZFUSS       WS25",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "STUETZFUSS",
+          "additionalText": "",
+          "commodityCode": "73269098",
+          "basicMaterial": "(ST)",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "S",
+          "weight": "3.350",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(17)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(17)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 17,
+          "productID": "47078013",
+          "partNumber": "210",
+          "partType": "210",
+          "partNo": "",
+          "productDescr": "A-WELLE             28/38X198 WE25",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "WELLE",
+          "additionalText": "",
+          "commodityCode": "84831095",
+          "basicMaterial": "C45+N",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "E",
+          "weight": "0.907",
+          "twoYearRecommendation": "X",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(18)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(18)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 18,
+                "productID": "01925856",
+                "partNumber": "515",
+                "partType": "",
+                "partNo": "",
+                "productDescr": "SPANNRING          34/58X18",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "SPANNRING",
+                "additionalText": "",
+                "commodityCode": "73269098",
+                "basicMaterial": "STAHL+KATAPHORESE",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "S",
+                "weight": "0.000",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(19)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(19)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 19,
+                "productID": "00200923",
+                "partNumber": "550.95",
+                "partType": "550",
+                "partNo": "95",
+                "productDescr": "SCHEIBE             12-200 HV",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "SCHEIBE",
+                "additionalText": "",
+                "commodityCode": "73182200",
+                "basicMaterial": "ST+A2A",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.006",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(20)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(20)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 20,
+                "productID": "01924056",
+                "partNumber": "914.24",
+                "partType": "914",
+                "partNo": "24",
+                "productDescr": "ZYLINDERSCHRAUBE    M 6 X 16",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "INNEN-6KT-SCHRAUBE",
+                "additionalText": "",
+                "commodityCode": "73181562",
+                "basicMaterial": "10.9+ZN5/AN",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.000",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(21)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(21)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 21,
+                "productID": "01030317",
+                "partNumber": "920.95",
+                "partType": "920",
+                "partNo": "95",
+                "productDescr": "6KT-MUTTER          M 12X1,5",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "MUTTER",
+                "additionalText": "",
+                "commodityCode": "73181692",
+                "basicMaterial": "8",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.014",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(22)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(22)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 22,
+                "productID": "00200238",
+                "partNumber": "930.95",
+                "partType": "930",
+                "partNo": "95",
+                "productDescr": "FEDERSCHEIBE        B 12",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "SICHERUNG",
+                "additionalText": "",
+                "commodityCode": "73182100",
+                "basicMaterial": "FST",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.003",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(23)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(23)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 23,
+                "productID": "01331096",
+                "partNumber": "940.01",
+                "partType": "940",
+                "partNo": "01",
+                "productDescr": "PASSFEDER           A  6X  6X  35",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "PASSFEDER",
+                "additionalText": "",
+                "commodityCode": "73182400",
+                "basicMaterial": "C45+C/A311 GR 1045 CLASS A",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.014",
+                "twoYearRecommendation": ""
+              }
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(24)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(24)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 24,
+          "productID": "01490437",
+          "partNumber": "230",
+          "partType": "230",
+          "partNo": "",
+          "productDescr": "LAUFRAD     50-250 SP",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "LAUFRAD",
+          "additionalText": "",
+          "commodityCode": "84139100",
+          "basicMaterial": "EN-GJL-250/A48 CL 35B",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "E",
+          "weight": "5.200",
+          "twoYearRecommendation": "X",
+          "impeller": {
+            "results": [
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_ABDREHF')",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_ABDREHF')",
+                  "type": "BOMforSerialno.ImpellerInfo"
+                },
+                "itemNumber": 24,
+                "character": "PP_LFRD_ABDREHF",
+                "characterDescription": "Abdrehform",
+                "value": "A01",
+                "valueDescription": "Form A01"
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_ALPHA')",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_ALPHA')",
+                  "type": "BOMforSerialno.ImpellerInfo"
+                },
+                "itemNumber": 24,
+                "character": "PP_LFRD_ALPHA",
+                "characterDescription": "Abdrehwinkel [a]",
+                "value": "0,00 deg",
+                "valueDescription": "0,00 deg"
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D1')",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D1')",
+                  "type": "BOMforSerialno.ImpellerInfo"
+                },
+                "itemNumber": 24,
+                "character": "PP_LFRD_D1",
+                "characterDescription": "max. Außen-Ø. Deckwand [D1]",
+                "value": "257 mm",
+                "valueDescription": "257 mm"
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D2')",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D2')",
+                  "type": "BOMforSerialno.ImpellerInfo"
+                },
+                "itemNumber": 24,
+                "character": "PP_LFRD_D2",
+                "characterDescription": "Förderschaufel-Ø [D2]",
+                "value": "257 mm",
+                "valueDescription": "257 mm"
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D3')",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D3')",
+                  "type": "BOMforSerialno.ImpellerInfo"
+                },
+                "itemNumber": 24,
+                "character": "PP_LFRD_D3",
+                "characterDescription": "kleinerer Außen-Ø Deckw. [D3]",
+                "value": "257 mm",
+                "valueDescription": "257 mm"
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D4')",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D4')",
+                  "type": "BOMforSerialno.ImpellerInfo"
+                },
+                "itemNumber": 24,
+                "character": "PP_LFRD_D4",
+                "characterDescription": "Rückenschaufel Außen-Ø [D4]",
+                "value": "0 mm",
+                "valueDescription": "0 mm"
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D5')",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D5')",
+                  "type": "BOMforSerialno.ImpellerInfo"
+                },
+                "itemNumber": 24,
+                "character": "PP_LFRD_D5",
+                "characterDescription": "Abdreh-Ø SS Deckwand [D5]",
+                "value": "0 mm",
+                "valueDescription": "0 mm"
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D6')",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ImpellerInfoSet(itemNumber=24,character='PP_LFRD_D6')",
+                  "type": "BOMforSerialno.ImpellerInfo"
+                },
+                "itemNumber": 24,
+                "character": "PP_LFRD_D6",
+                "characterDescription": "Rückenschaufel Innen-Ø [D6]",
+                "value": "0 mm",
+                "valueDescription": "0 mm"
+              }
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(25)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(25)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 25,
+          "productID": "01544394",
+          "partNumber": "341",
+          "partType": "341",
+          "partNo": "",
+          "productDescr": "A-ANTRIEBSLATERNE   WS25-100/112",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "ANTRIEBSLATERNE",
+          "additionalText": "",
+          "commodityCode": "84139100",
+          "basicMaterial": "EN-GJL-250/A48 CL 35B",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "C",
+          "weight": "0.000",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(26)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(26)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 26,
+                "productID": "47103656",
+                "partNumber": "68-3.01",
+                "partType": "68-3",
+                "partNo": "01",
+                "productDescr": "ABDECKPLATTE",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "ABDECKPLATTE",
+                "additionalText": "",
+                "commodityCode": "73269098",
+                "basicMaterial": "ST-ST",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.000",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(27)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(27)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 27,
+                "productID": "47103656",
+                "partNumber": "68-3.02",
+                "partType": "68-3",
+                "partNo": "02",
+                "productDescr": "ABDECKPLATTE",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "ABDECKPLATTE",
+                "additionalText": "",
+                "commodityCode": "73269098",
+                "basicMaterial": "ST-ST",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.000",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(28)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(28)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 28,
+                "productID": "00121029",
+                "partNumber": "902.11",
+                "partType": "902",
+                "partNo": "11",
+                "productDescr": "STIFTSCHRAUBE M 12 X 30",
+                "quantity": "4.000",
+                "unit": "PCE",
+                "normText": "STIFTSCHRAUBE",
+                "additionalText": "",
+                "commodityCode": "73181900",
+                "basicMaterial": "5.8+A2A",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.032",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(29)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(29)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 29,
+                "productID": "01331153",
+                "partNumber": "920.11",
+                "partType": "920",
+                "partNo": "11",
+                "productDescr": "SECHSKANTMUTTER     M12",
+                "quantity": "4.000",
+                "unit": "PCE",
+                "normText": "MUTTER",
+                "additionalText": "",
+                "commodityCode": "73181692",
+                "basicMaterial": "8+A2A/  8+B633 SC1 TP3",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.000",
+                "twoYearRecommendation": ""
+              }
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(30)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(30)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 30,
+          "productID": "01066808",
+          "partNumber": "400.10",
+          "partType": "400",
+          "partNo": "10",
+          "productDescr": "FLACHDICHTUNG       271  /281  X1",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "FLACHDICHTUNG",
+          "additionalText": "",
+          "commodityCode": "68159900",
+          "basicMaterial": "DPAF DW001",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "E",
+          "weight": "0.010",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(31)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(31)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 31,
+          "productID": "00135143",
+          "partNumber": "400.75",
+          "partType": "400",
+          "partNo": "75",
+          "productDescr": "FLACHDICHTUNG       20  / 24  X0,3",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "FLACHDICHTUNG",
+          "additionalText": "",
+          "commodityCode": "68159900",
+          "basicMaterial": "DPAF DW001",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "E",
+          "weight": "0.001",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(32)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(32)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 32,
+          "productID": "01331157",
+          "partNumber": "411.01",
+          "partType": "411",
+          "partNo": "01",
+          "productDescr": "DICHTRING           A 14  X 18",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "DICHTRING",
+          "additionalText": "",
+          "commodityCode": "73269098",
+          "basicMaterial": "A4/AISI 316",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.001",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(33)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(33)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 33,
+          "productID": "01331157",
+          "partNumber": "411.03",
+          "partType": "411",
+          "partNo": "03",
+          "productDescr": "DICHTRING           A 14  X 18",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "DICHTRING",
+          "additionalText": "",
+          "commodityCode": "73269098",
+          "basicMaterial": "A4/AISI 316",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.001",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(34)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(34)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 34,
+          "productID": "01044700",
+          "partNumber": "433",
+          "partType": "433",
+          "partNo": "",
+          "productDescr": "GLRD-KSB            NU 028 S0-1",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "GLEITRINGDICHTUNG",
+          "additionalText": "",
+          "commodityCode": "84842000",
+          "basicMaterial": "BQ1EGG-WA",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "E",
+          "weight": "0.098",
+          "twoYearRecommendation": "X",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(35)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(35)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 35,
+          "productID": "00270019",
+          "partNumber": "502.01",
+          "partType": "502",
+          "partNo": "01",
+          "productDescr": "SPALTRING            100/115X 8",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "SPALTRING",
+          "additionalText": "",
+          "commodityCode": "73251000",
+          "basicMaterial": "JL/GUSSEISEN LAMELLENGRAFIT",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "E",
+          "weight": "0.145",
+          "twoYearRecommendation": "X",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(36)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(36)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 36,
+          "productID": "00270019",
+          "partNumber": "502.02",
+          "partType": "502",
+          "partNo": "02",
+          "productDescr": "SPALTRING            100/115X 8",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "SPALTRING",
+          "additionalText": "",
+          "commodityCode": "73251000",
+          "basicMaterial": "JL/GUSSEISEN LAMELLENGRAFIT",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "E",
+          "weight": "0.145",
+          "twoYearRecommendation": "X",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(37)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(37)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 37,
+          "productID": "05036100",
+          "partNumber": "515",
+          "partType": "515",
+          "partNo": "",
+          "productDescr": "KIT-SPANNRING         34/  58X  18",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "SPANNRING",
+          "additionalText": "",
+          "commodityCode": "73269098",
+          "basicMaterial": "STAHL+KATAPHORESE",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.507",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(38)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(38)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 38,
+                "productID": "01925856",
+                "partNumber": "515",
+                "partType": "",
+                "partNo": "",
+                "productDescr": "SPANNRING          34/58X18",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "SPANNRING",
+                "additionalText": "",
+                "commodityCode": "73269098",
+                "basicMaterial": "STAHL+KATAPHORESE",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "9",
+                "weight": "0.000",
+                "twoYearRecommendation": ""
+              },
+              {
+                "__metadata": {
+                  "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(39)",
+                  "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/ComponentInfoSet(39)",
+                  "type": "BOMforSerialno.ComponentInfo"
+                },
+                "itemNumber": 39,
+                "productID": "01924056",
+                "partNumber": "914.24",
+                "partType": "914",
+                "partNo": "24",
+                "productDescr": "ZYLINDERSCHRAUBE    M 6 X 16",
+                "quantity": "1.000",
+                "unit": "PCE",
+                "normText": "INNEN-6KT-SCHRAUBE",
+                "additionalText": "",
+                "commodityCode": "73181562",
+                "basicMaterial": "10.9+ZN5/AN",
+                "substitution": false,
+                "substitutionCommodityCode": "",
+                "substitutionDescription": "",
+                "substitutionMaterialCode": "",
+                "substitutionProductID": "",
+                "substitutionQuantity": "",
+                "substitutionWeight": "0.000 ",
+                "sparePartIndicator": "K",
+                "weight": "0.000",
+                "twoYearRecommendation": ""
+              }
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(40)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(40)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 40,
+          "productID": "00200923",
+          "partNumber": "550.95",
+          "partType": "550",
+          "partNo": "95",
+          "productDescr": "SCHEIBE             12-200 HV",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "SCHEIBE",
+          "additionalText": "",
+          "commodityCode": "73182200",
+          "basicMaterial": "ST+A2A",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.006",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(41)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(41)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 41,
+          "productID": "47103656",
+          "partNumber": "68-3.01",
+          "partType": "68-3",
+          "partNo": "01",
+          "productDescr": "ABDECKPLATTE",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "ABDECKPLATTE",
+          "additionalText": "",
+          "commodityCode": "73269098",
+          "basicMaterial": "ST-ST",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "S",
+          "weight": "0.000",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(42)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(42)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 42,
+          "productID": "47103656",
+          "partNumber": "68-3.02",
+          "partType": "68-3",
+          "partNo": "02",
+          "productDescr": "ABDECKPLATTE",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "ABDECKPLATTE",
+          "additionalText": "",
+          "commodityCode": "73269098",
+          "basicMaterial": "ST-ST",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "S",
+          "weight": "0.000",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(43)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(43)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 43,
+          "productID": "00110580",
+          "partNumber": "901.50",
+          "partType": "901",
+          "partNo": "50",
+          "productDescr": "SECHSKANTSCHRAUBE   M 6 X  10",
+          "quantity": "2.000",
+          "unit": "PCE",
+          "normText": "SECHSKANTSCHRAUBE",
+          "additionalText": "",
+          "commodityCode": "73181575",
+          "basicMaterial": "8.8",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.010",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(44)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(44)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 44,
+          "productID": "00121237",
+          "partNumber": "902.01",
+          "partType": "902",
+          "partNo": "01",
+          "productDescr": "STIFTSCHRAUBE M 12 X 35",
+          "quantity": "12.000",
+          "unit": "PCE",
+          "normText": "STIFTSCHRAUBE",
+          "additionalText": "",
+          "commodityCode": "73181900",
+          "basicMaterial": "8.8",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.037",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(45)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(45)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 45,
+          "productID": "00121029",
+          "partNumber": "902.11",
+          "partType": "902",
+          "partNo": "11",
+          "productDescr": "STIFTSCHRAUBE M 12 X 30",
+          "quantity": "4.000",
+          "unit": "PCE",
+          "normText": "STIFTSCHRAUBE",
+          "additionalText": "",
+          "commodityCode": "73181900",
+          "basicMaterial": "5.8+A2A",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.032",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(46)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(46)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 46,
+          "productID": "00121237",
+          "partNumber": "902.15",
+          "partType": "902",
+          "partNo": "15",
+          "productDescr": "STIFTSCHRAUBE M 12 X 35",
+          "quantity": "2.000",
+          "unit": "PCE",
+          "normText": "STIFTSCHRAUBE",
+          "additionalText": "",
+          "commodityCode": "73181900",
+          "basicMaterial": "8.8",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.037",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(47)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(47)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 47,
+          "productID": "00170067",
+          "partNumber": "903.01",
+          "partType": "903",
+          "partNo": "01",
+          "productDescr": "VERSCHLUSSSCHRAUBE  G   1/4 A",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "VERSCHLUSSSCHRAUBE",
+          "additionalText": "",
+          "commodityCode": "73181582",
+          "basicMaterial": "ST",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.023",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(48)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(48)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 48,
+          "productID": "00170067",
+          "partNumber": "903.03",
+          "partType": "903",
+          "partNo": "03",
+          "productDescr": "VERSCHLUSSSCHRAUBE  G   1/4 A",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "VERSCHLUSSSCHRAUBE",
+          "additionalText": "",
+          "commodityCode": "73181582",
+          "basicMaterial": "ST",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.023",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(49)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(49)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 49,
+          "productID": "00170067",
+          "partNumber": "903.17",
+          "partType": "903",
+          "partNo": "17",
+          "productDescr": "VERSCHLUSSSCHRAUBE  G   1/4 A",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "VERSCHLUSSSCHRAUBE",
+          "additionalText": "",
+          "commodityCode": "73181582",
+          "basicMaterial": "ST",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.023",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(50)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(50)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 50,
+          "productID": "01924056",
+          "partNumber": "914.24",
+          "partType": "914",
+          "partNo": "24",
+          "productDescr": "ZYLINDERSCHRAUBE    M 6 X 16",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "INNEN-6KT-SCHRAUBE",
+          "additionalText": "",
+          "commodityCode": "73181562",
+          "basicMaterial": "10.9+ZN5/AN",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.000",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(51)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(51)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 51,
+          "productID": "01331153",
+          "partNumber": "920.01",
+          "partType": "920",
+          "partNo": "01",
+          "productDescr": "SECHSKANTMUTTER     M12",
+          "quantity": "12.000",
+          "unit": "PCE",
+          "normText": "MUTTER",
+          "additionalText": "",
+          "commodityCode": "73181692",
+          "basicMaterial": "8+A2A/  8+B633 SC1 TP3",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.000",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(52)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(52)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 52,
+          "productID": "01331153",
+          "partNumber": "920.11",
+          "partType": "920",
+          "partNo": "11",
+          "productDescr": "SECHSKANTMUTTER     M12",
+          "quantity": "4.000",
+          "unit": "PCE",
+          "normText": "MUTTER",
+          "additionalText": "",
+          "commodityCode": "73181692",
+          "basicMaterial": "8+A2A/  8+B633 SC1 TP3",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.000",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(53)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(53)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 53,
+          "productID": "01331153",
+          "partNumber": "920.15",
+          "partType": "920",
+          "partNo": "15",
+          "productDescr": "SECHSKANTMUTTER     M12",
+          "quantity": "6.000",
+          "unit": "PCE",
+          "normText": "MUTTER",
+          "additionalText": "",
+          "commodityCode": "73181692",
+          "basicMaterial": "8+A2A/  8+B633 SC1 TP3",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.000",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(54)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(54)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 54,
+          "productID": "01030317",
+          "partNumber": "920.95",
+          "partType": "920",
+          "partNo": "95",
+          "productDescr": "6KT-MUTTER          M 12X1,5",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "MUTTER",
+          "additionalText": "",
+          "commodityCode": "73181692",
+          "basicMaterial": "8",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.014",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(55)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(55)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 55,
+          "productID": "00200238",
+          "partNumber": "930.95",
+          "partType": "930",
+          "partNo": "95",
+          "productDescr": "FEDERSCHEIBE        B 12",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "SICHERUNG",
+          "additionalText": "",
+          "commodityCode": "73182100",
+          "basicMaterial": "FST",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.003",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(56)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(56)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 56,
+          "productID": "01348795",
+          "partNumber": "931.95",
+          "partType": "931",
+          "partNo": "95",
+          "productDescr": "SICHERUNGSBLECH     GP WS 25",
+          "quantity": "2.000",
+          "unit": "PCE",
+          "normText": "SICHERUNGSBLECH",
+          "additionalText": "",
+          "commodityCode": "73182200",
+          "basicMaterial": "S235JR",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.040",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(57)",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/BomInfoSet(57)",
+            "type": "BOMforSerialno.BomInfo"
+          },
+          "itemNumber": 57,
+          "productID": "01331096",
+          "partNumber": "940.01",
+          "partType": "940",
+          "partNo": "01",
+          "productDescr": "PASSFEDER           A  6X  6X  35",
+          "quantity": "1.000",
+          "unit": "PCE",
+          "normText": "PASSFEDER",
+          "additionalText": "",
+          "commodityCode": "73182400",
+          "basicMaterial": "C45+C/A311 GR 1045 CLASS A",
+          "substitution": false,
+          "substitutionCommodityCode": "",
+          "substitutionDescription": "",
+          "substitutionMaterialCode": "",
+          "substitutionProductID": "",
+          "substitutionQuantity": "",
+          "substitutionWeight": "0.000 ",
+          "sparePartIndicator": "K",
+          "weight": "0.014",
+          "twoYearRecommendation": "",
+          "impeller": {
+            "results": [
+            ]
+          },
+          "component": {
+            "results": [
+            ]
+          }
+        }
+      ]
+    },
+    "document": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/TechnicalDataSet(documentType='BTC',documentNumber='4004344050000100',documentPart='DE',documentVersion='01')",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/TechnicalDataSet(documentType='BTC',documentNumber='4004344050000100',documentPart='DE',documentVersion='01')",
+            "type": "BOMforSerialno.TechnicalData"
+          },
+          "documentType": "BTC",
+          "documentNumber": "4004344050000100",
+          "documentPart": "DE",
+          "documentVersion": "01",
+          "application": "PDF",
+          "documentDescription": "Optional CSTMR"
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/TechnicalDataSet(documentType='BTC',documentNumber='4004344050000100',documentPart='EN',documentVersion='01')",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/TechnicalDataSet(documentType='BTC',documentNumber='4004344050000100',documentPart='EN',documentVersion='01')",
+            "type": "BOMforSerialno.TechnicalData"
+          },
+          "documentType": "BTC",
+          "documentNumber": "4004344050000100",
+          "documentPart": "EN",
+          "documentVersion": "01",
+          "application": "PDF",
+          "documentDescription": "Optional CSTMR"
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/TechnicalDataSet(documentType='BTC',documentNumber='4004344050000100',documentPart='HR',documentVersion='01')",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/TechnicalDataSet(documentType='BTC',documentNumber='4004344050000100',documentPart='HR',documentVersion='01')",
+            "type": "BOMforSerialno.TechnicalData"
+          },
+          "documentType": "BTC",
+          "documentNumber": "4004344050000100",
+          "documentPart": "HR",
+          "documentVersion": "01",
+          "application": "PDF",
+          "documentDescription": "Optional CSTMR"
+        },
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/TechnicalDataSet(documentType='BTC',documentNumber='4004344050000100',documentPart='SL',documentVersion='01')",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/TechnicalDataSet(documentType='BTC',documentNumber='4004344050000100',documentPart='SL',documentVersion='01')",
+            "type": "BOMforSerialno.TechnicalData"
+          },
+          "documentType": "BTC",
+          "documentNumber": "4004344050000100",
+          "documentPart": "SL",
+          "documentVersion": "01",
+          "application": "PDF",
+          "documentDescription": "Optional CSTMR"
+        }
+      ]
+    },
+    "drawing": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/SerialDrawingSet(documentType='ZDK',documentNumber='UG1352931',documentPart='D01',documentVersion='06',fileName='')",
+            "uri": "http://ciq14.emea.ksb.intern:15353/ksb/esi001/bomforserialno/SerialDrawingSet(documentType='ZDK',documentNumber='UG1352931',documentPart='D01',documentVersion='06',fileName='')",
+            "type": "BOMforSerialno.SerialDrawing"
+          },
+          "documentType": "ZDK",
+          "documentNumber": "UG1352931",
+          "documentPart": "D01",
+          "documentVersion": "06",
+          "application": "PDF",
+          "documentDescription": "GP_97-2_WS_Etabloc",
+          "fileName": "",
+          "fileUrl": ""
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>System - [MD] RSForm!Pro Selector For YOOtheme Pro</name>
+    <creationDate>October 2024</creationDate>
+    <author>Modern Designs</author>
+    <authorEmail>josh@joshgilson.com</authorEmail>
+    <authorUrl>https://moderndesigns.studio</authorUrl>
+    <copyright>(c) 2024 Modern Designs</copyright>
+    <license>GPL 3</license>
+    <version>1.5.0</version>
+    <dlid prefix="dlid=" suffix=""/>
+	<description>PLG_SYSTEM_MD_RSFORM_XML_DESCRIPTION</description>
+
+    <scriptfile>script.php</scriptfile>
+
+    <languages folder="language">
+        <language tag="en-GB">en-GB/en-GB.plg_system_md_rsform.ini</language>
+        <language tag="en-GB">en-GB/en-GB.plg_system_md_rsform.sys.ini</language>
+    </languages>
+
+    <files>
+        <filename plugin="md_rsform">md_rsform.php</filename>
+        <filename>base_element.json</filename>
+        <filename>bootstrap.php</filename>
+        <folder>language</folder>
+        <folder>element</folder>
+    </files>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field name="download_id"
+					   type="password"
+					   label="Download ID"
+					   description="PLG_SYSTEM_MD_RSFORM_XML_DOWNLOAD_ID_DESCRIPTION"/>
+				<field name="download_id_note"
+					   type="note"
+					   class="alert alert-warning"
+					   label="Important"
+					   description="PLG_SYSTEM_MD_RSFORM_XML_DOWNLOAD_ID_NOTE_DESCRIPTION" />
+			</fieldset>
+		</fields>
+	</config>
+
+	<updateservers>
+		<server type="extension" priority="1" name="RSForm!Pro Selector For YOOtheme Pro">https://moderndesigns.studio/updates/rsform?format=xml</server>
+	</updateservers>
+
+</extension>

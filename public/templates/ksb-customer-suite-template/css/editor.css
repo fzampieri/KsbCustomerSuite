@@ -1,0 +1,12 @@
+/**
+ * @copyright	Copyright (C) 2005 - 2020 Open Source Matters, Inc. All rights reserved.
+ * @license		GNU General Public License version 2 or later; see LICENSE.txt
+ */
+/* Apply custom styles to the Joomla editor */
+@import url('custom.css');
+@import url('/media/com_rstbox/css/engagebox.css?4fc23a2ea5baa66dbada91a587ceb0a3')
+
+/* STYLES FOR JOOMLA! EDITOR */
+hr#system-readmore  { border: red dashed 1px; color: red; }
+hr.system-pagebreak { border: gray dashed 1px; color: gray; }
+

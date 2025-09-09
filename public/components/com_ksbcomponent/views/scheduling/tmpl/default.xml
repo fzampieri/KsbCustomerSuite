@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title = "Scheduling">
+        <message>
+            Scheduling concerns for all locations
+        </message>
+    </layout>
+
+        <fields name="request">
+            <fieldset name="request">
+                <field
+                    name="functype"
+                    type="list"
+                    label="Type"
+                    default="default">
+                <option value ="bake">Bakersfield</option>
+                <option value ="richmond">Richmond</option>
+                <option value ="">Default</option>
+                </field>
+            </fieldset>
+        </fields>
+</metadata>

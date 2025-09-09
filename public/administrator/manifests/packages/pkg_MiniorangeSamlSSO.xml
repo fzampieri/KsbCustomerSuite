@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.5.1" type="package" method="upgrade">
+    <name>Package - Miniorange Saml Single Sign-On</name>
+    <packagename>MiniorangeSamlSSO</packagename>
+    <version>32.8</version>
+    <author>miniOrange Security Software Pvt. Ltd.</author>
+    <authorEmail>info@xecurify.com</authorEmail>
+    <creationDate>April 2015</creationDate>
+    <description></description>
+    <files>
+        <file type="component" id="miniorangesamlpluginc">com_miniorange_saml.zip</file>
+        <file type="library" id="miniorangesamlplugin">lib_miniorangesamlplugin.zip</file>
+        <file type="plugin" id="miniorangesaml" group="authentication">plg_authentication_miniorangesaml.zip</file>
+        <file type="plugin" id="samllogout" group="user">plg_user_samllogout.zip</file>
+        <file type="plugin" id="samlredirect" group="system">plg_system_samlredirect.zip</file>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/en-GB.pkg_miniorangesamlsso.ini</language>
+        <language tag="en-GB">language/en-GB/en-GB.pkg_miniorangesamlsso.sys.ini</language>
+    </languages>
+    <scriptfile>pkg_script.php</scriptfile>
+	<updateservers>
+		<server type="extension" priority="1" name="MiniorangeSamlSSO">http://miniorange.com</server>
+	</updateservers>
+</extension>

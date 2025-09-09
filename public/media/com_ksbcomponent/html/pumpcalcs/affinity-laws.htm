@@ -1,0 +1,310 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Affinity Law</title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+
+<style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+
+<!-- Link script file to the HTML document in the header -->
+<script language=JavaScript src="calculator.js"></script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+<style>
+#example1 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+#example2 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+</style>
+
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Donnie Brewer (brewsky@home.com) -->
+<!-- Web Site:  http://www.brewskynet.com/javatest/popup.html -->
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+function ViewData(user,ValueShow) {
+var mousex = window.event.x;        // mouse location capture event
+var mousey = window.event.y;        // mouse location capture event
+user.style.visibility = ValueShow;  // show or hide respective Example
+user.style.left = mousex + 5;       // place popup at the mouse X (left) location
+user.style.top = mousey;            // place popup at the mouse Y (top) location
+}
+//  End -->
+</script>
+
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- tdhpsi = Math.round(head / 2.31 * specgr * 10) / 10; -->
+
+<!-- Begin
+ function calculate()
+{
+
+n1 = window.document.form1.n1.value;
+n2 = window.document.form1.n2.value;
+f1 = window.document.form1.f1.value;
+h1 = window.document.form1.h1.value;
+hp1 = window.document.form1.hp1.value;
+
+n1n2ratio = n2/n1;
+n1n2ratioshow = Math.round ( 1000 * n1n2ratio) /1000;
+f2 = Math.round ( 100 *f1 * n1n2ratio) /100;
+h2 = Math.round ( 100* (h1 * Math.pow (n1n2ratio , 2))) / 100;
+hp2 = Math.round ( 100 * (hp1 * Math.pow (n1n2ratio , 3))) / 100;
+
+
+window.document.form1.n1n2ratioshow.value = n1n2ratioshow;
+window.document.form1.f2.value = f2;
+window.document.form1.h2.value = h2;
+window.document.form1.hp2.value = hp2;
+
+}
+//  End -->
+</script>
+
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+
+</head>
+
+<Body>
+
+<font face="Arial" size="2"><a href="remote-control.html"><b>Open Menu</b></a>
+
+<Center>
+
+<table width="545">
+    <td width="1074" valign="top" align="center">
+<p align="center"><b><font face="Arial" color="#000080" size="4">Hydraulic
+Affinity Laws</font></b><BR>
+<font face="Arial" size="1" color="#000080">
+Copyright 2003 - Peter R. Stech</font><br>
+<font face="Arial" size="2"><font color="#800000"><a onmouseover="ViewData(example1,'visible')" onmouseout="ViewData(example1,'hidden')">The
+affinity laws are based on common equations. Move cursor&nbsp;over text to view
+Equations</a>. </font><font color="Green"> <!-- All tables must have there own style sheet assigned to it -->
+<!-- Example1 Popup Data -->
+<div id="example1">
+<table border="yes" bordercolor="#FFA07A" width="148">
+<tr valign="middle">
+<td height="98" align="center">
+<img border="0" src="img/affinity.gif" width="249" height="281">
+</td></tr></table>
+</div>
+
+<font color="#000080" face="Arial" size="1">
+Enter Data and</font><font face="Arial" size="2"><font color="#000080" face="Arial" size="1">
+click on &quot;Calculate&quot; button.</font><font face="Arial" size="1" color="#800000"><BR>
+ </font>
+<form name='form1'>
+<table border="1" width="600" cellspacing="0">
+  <tr>
+    <td width="296" colspan="3" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="2"><font face="Arial" size="3" color="#0000FF"><b>Data
+      Input</b></font>
+</font>
+    </td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+      <font face="Arial" size="3" color="#0000FF"><b>Result</b></font></td>
+  </tr>
+  <tr>
+    <td width="296" colspan="3" bgcolor="#FFFFCC">
+      <p align="right"><font face="Arial" size="2">Project:<font face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </font><input  size="28" name="project">
+      <br>
+      Prepared by:&nbsp; <input  size="28" name="project">
+      </p>
+    </font>
+</td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+    <font size="2">Date Prepared:</font>
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+Stamp = new Date();
+year = Stamp.getYear();
+if (year < 2000) year = 1900 + year;
+document.write('<font size="2" face="Arial">' + (Stamp.getMonth() + 1) +"/"+Stamp.getDate()+ "/"+Stamp.getYear() + '</font>&nbsp;-&nbsp;'); var Hours; var Mins; var Time; Hours = Stamp.getHours(); if (Hours >= 12) { Time = " P.M."; } else { Time = " A.M."; } if (Hours > 12) { Hours -= 12; } if (Hours == 0) { Hours = 12; } Mins = Stamp.getMinutes(); if (Mins < 10) { Mins = "0" + Mins;
+}	
+document.write('<font size="2" face="Arial">' + Hours + ":" + Mins + Time + '</font>'); // End --> </SCRIPT> 
+</td>
+  </tr>
+  <tr>
+    <td width="296" colspan="3" bgcolor="#CCFFCC">			
+            <p align="center">			
+    		<!-- Add input box to the form -->Calculator Result <input type="Text"  size="24" name="calc1">
+			<!--
+				Put icon by the input control.
+				Make it the link calling calculator popup.
+				Specify input object reference as parameter to the function.
+			-->
+			<a href="javascript:TCR.TCRPopup(document.forms['form1'].elements['calc1'])"><img width="15" height="13" border="0" alt="Click here to see the calculator" src="calc.gif"></a>
+
+            &nbsp;</p>
+    </td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+      <font color="#800080">
+      Need a Calculator to determine input? Click on&nbsp;<br>
+      Calculator Icon in the Box to the left. Calculate the&nbsp;<br>
+      new Value, copy and paste into the desired cells!</font><br>
+    </td>
+  </tr>
+</font>
+  <tr>
+    <td width="80" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">Original Speed</font><font face="Arial" size="2"><font face="Arial" size="1">&nbsp;</font></font></td>
+    <td width="103" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='n1' style="width: 88; height: 23" size="20"> 
+      </font></td>
+    <td width="101" bgcolor="#FFFFCC">
+      <font face="Arial" size="1">rpm</font></td>
+    <td width="117" bgcolor="#CCFFCC">&nbsp;</td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center">&nbsp;</p>
+    </td>
+    </font>
+    <td width="63" bgcolor="#CCFFCC">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="80" bgcolor="#FFFFCC">
+      <p align="left"><font size="1">New Speed&nbsp;</font></td>
+    <td width="103" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1">
+<input type='text' name='n2' style="width: 88; height: 23" size="20">  </font></td>
+    <td width="101" bgcolor="#FFFFCC">
+      <font face="Arial" size="1">rpm</font></td>
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial" size="1">Speed Ratio</font></td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='n1n2ratioshow' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    </font>
+    <td width="63" bgcolor="#CCFFCC"><font face="Arial" size="1">-</font></td>
+  </tr>
+  <tr>
+    <td width="80" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">Original Flow</font></td>
+    <font face="Arial" size="2">
+    <td width="103" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='f1' style="width: 90; height: 23" size="20"></font></td>
+</font>
+
+    </center>
+    <td width="101" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">gpm</font></p>
+    </td>
+
+<Center>
+
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial" size="1">New Flow</font></td>
+<font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='f2' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+</font>
+    <td width="63" bgcolor="#CCFFCC"><font face="Arial" size="1">gpm</font></td>
+  </tr>
+  <tr>
+    <td width="80" bgcolor="#FFFFCC">
+      <font face="Arial" size="1">Original Head</font></td>
+    <td width="103" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='h1' style="width: 90; height: 23" size="20"></font></td>
+    <td width="101" bgcolor="#FFFFCC">
+      <font face="Arial" size="1">ft</font></td>
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial" size="1">New Head</font></td>
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='h2' style="width: 90; height: 23" size="20"></font></td>
+    <td width="63" bgcolor="#CCFFCC"><font face="Arial" size="1">ft</font></td>
+  </tr>
+  <tr>
+    <td width="80" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">Original Power</font></td>
+    <font face="Arial" size="2">
+    <td width="103" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='hp1' style="width: 90; height: 23" size="20"></font></td>
+    </font>
+    <td width="101" bgcolor="#FFFFCC">
+      <font face="Arial" size="1">HP</font></td>
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial" size="1">New Power</font></td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='hp2' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    </font>
+    <td width="63" bgcolor="#CCFFCC"><font face="Arial" size="1">HP</font></td>
+  </tr>
+  		<form name="tc_test">
+
+  <tr>
+    <td width="590" colspan="6" align="center" bgcolor="#FFCC66">
+<font face="Arial" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type='button' value='   Reset   ' onClick='reset();'></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font size="1"><input type='button' value='Calculate' onClick='calculate();'></font></font><font size="1" face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </font><font face="Arial" size="2"><a href="#top"><input type=button value="Close Window" onClick="javascript:window.close();">
+</a>
+</font>
+    </td>
+  </tr>
+</table>
+<div align="center" style="width: 539; height: 202">
+<p><a href="remote-control.html"><b>Open Menu</b></a>
+<BR></p>
+<p align="right"><a href="#top">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</a>
+</div>
+    </center>
+</td>
+</table>
+<Center>
+    <p align="center">&nbsp;
+    <p align="center"><a href="#top">
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+
+    </center>
+</body>
+</html>
+

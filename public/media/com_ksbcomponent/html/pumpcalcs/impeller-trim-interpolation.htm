@@ -1,0 +1,442 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Impeller Trim 2</title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+
+<style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+
+<!-- Link script file to the HTML document in the header -->
+<script language=JavaScript src="calculator.js"></script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+<style>
+#example1 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+#example2 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+</style>
+
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Donnie Brewer (brewsky@home.com) -->
+<!-- Web Site:  http://www.brewskynet.com/javatest/popup.html -->
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+function ViewData(user,ValueShow) {
+var mousex = window.event.x;        // mouse location capture event
+var mousey = window.event.y;        // mouse location capture event
+user.style.visibility = ValueShow;  // show or hide respective Example
+user.style.left = mousex + 5;       // place popup at the mouse X (left) location
+user.style.top = mousey;            // place popup at the mouse Y (top) location
+}
+//  End -->
+</script>
+
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+ function calculate()
+{
+
+nh = window.document.form1.nh.value;
+nf = window.document.form1.nf.value;
+h1 = window.document.form1.h1.value;
+f1 = window.document.form1.f1.value;
+d1 = window.document.form1.d1.value;
+h2 = window.document.form1.h2.value;
+f2 = window.document.form1.f2.value;
+d2 = window.document.form1.d2.value;
+
+mh = Math.log (h1/h2) / Math.log (d1/d2);
+mf = Math.log (f1/f2) / Math.log (d1/d2);
+
+
+ndiamh = d1 * Math.pow (( nh / h1), 1/mh);
+ndiamf = d1 * Math.pow (( nf / f1), 1/mf);
+ndiam = ( ndiamh + ndiamf ) / 2;
+ndiamhshow = Math.round (ndiamh * 1000) / 1000;
+ndiamfshow = Math.round (ndiamf * 1000) / 1000;
+ndiamshow = Math.round (ndiam * 1000) / 1000;
+ndiamfinalshow = Math.round (ndiam * 10) / 10;
+
+
+window.document.form1.ndiamh.value = ndiamhshow;
+window.document.form1.ndiamf.value = ndiamfshow;
+window.document.form1.ndiam.value = ndiamshow;
+window.document.form1.ndiamfinal.value = ndiamfinalshow;
+window.document.form1.m.value = mh;
+window.document.form1.mf.value = mf;
+
+}
+//  End -->
+</script>
+
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+
+</head>
+
+<Body>
+
+<a href="remote-control.html"><b><font face="Arial" size="2">Open Menu</font></b></a>
+
+
+
+
+<Center>
+
+<table width="646">
+    <td width="1274" valign="top" align="center">
+<p align="center"><b><font face="Arial" color="#000080" size="4">Impeller Trim </font><font face="Arial" color="#000080" size="2">(Interpolation
+between 2 Curves)</font></b><BR>
+<font face="Arial" size="1" color="#000080">
+Copyright 2003 - Peter R. Stech</font><br>
+<font color="#800000" face="Arial" size="2"><a onmouseover="ViewData(example1,'visible')" onmouseout="ViewData(example1,'hidden')">The
+Impeller Trim is based</a></font>
+<font face="Arial" size="2"><font color="#800000"><a onmouseover="ViewData(example1,'visible')" onmouseout="ViewData(example1,'hidden')">
+based on common equations. Move cursor&nbsp;over text to view
+Equations</a>. </font><font color="Green"> <!-- All tables must have there own style sheet assigned to it -->
+<!-- Example1 Popup Data -->
+<div id="example1">
+<table border="yes" bordercolor="#FFA07A" width="148">
+<tr valign="middle">
+<td height="98" align="center">
+<img border="0" src="img/trim-interpol.gif" width="441" height="526">
+</td></tr></table>
+</div>
+
+<font color="#000080" face="Arial" size="1">
+Enter Data and</font><font face="Arial" size="2"><font color="#000080" face="Arial" size="1">
+click on &quot;Calculate&quot; button.</font><font face="Arial" size="1" color="#800000"><BR>
+ </font>
+<form name='form1'>
+<table border="1" width="602" cellspacing="0">
+  <tr>
+    <td width="296" colspan="3" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="3" color="#0000FF"><b>Data Input</b></font></td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+      <font face="Arial" size="3" color="#0000FF"><b>Result</b></font></td>
+  </tr>
+</font>
+</font>
+
+    </center>
+  <tr>
+    <td width="296" colspan="3" bgcolor="#CCFFCC">			
+      <p align="right"><font face="Arial" size="2">Project:<font face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </font><input  size="28" name="project">
+      <br>
+      Prepared by:&nbsp; <input  size="28" name="project">
+      </p>
+</font>
+    </td>
+
+
+
+
+<Center>
+
+<font face="Arial" size="2"><font color="Green"> 
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+    <font size="2">Date Prepared:</font>
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+Stamp = new Date();
+year = Stamp.getYear();
+if (year < 2000) year = 1900 + year;
+document.write('<font size="2" face="Arial">' + (Stamp.getMonth() + 1) +"/"+Stamp.getDate()+ "/"+Stamp.getYear() + '</font>&nbsp;-&nbsp;'); var Hours; var Mins; var Time; Hours = Stamp.getHours(); if (Hours >= 12) { Time = " P.M."; } else { Time = " A.M."; } if (Hours > 12) { Hours -= 12; } if (Hours == 0) { Hours = 12; } Mins = Stamp.getMinutes(); if (Mins < 10) { Mins = "0" + Mins;
+}	
+document.write('<font size="2" face="Arial">' + Hours + ":" + Mins + Time + '</font>'); // End --> </SCRIPT> 
+    </td>
+  </tr>
+  <tr>
+    <td width="296" colspan="3" bgcolor="#CCFFCC">			
+            <p align="center">			
+    		<!-- Add input box to the form -->Calculator Result <input type="Text"  size="24" name="calc1">
+			<!--
+				Put icon by the input control.
+				Make it the link calling calculator popup.
+				Specify input object reference as parameter to the function.
+			-->
+			<a href="javascript:TCR.TCRPopup(document.forms['form1'].elements['calc1'])"><img width="15" height="13" border="0" alt="Click here to see the calculator" src="calc.gif"></a>
+
+            &nbsp;</p>
+    </td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+      <font color="#800080">
+      Need a Calculator to determine input? Click on&nbsp;<br>
+      Calculator Icon in the Box to the left. Calculate the&nbsp;<br>
+      new Value, copy and paste into the desired cells!</font><br>
+    </td>
+  </tr>
+</font>
+</font>
+</font>
+  <tr>
+    <td width="94" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">New Head&nbsp;H'</font></td>
+    <font color="Green"><font face="Arial" size="2">
+    <td width="107" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='nh' style="width: 88; height: 23" size="20" > 
+      </font></td>
+    </font>
+    <td width="85" bgcolor="#FFFFCC">
+      <font face="Arial" size="1">ft or m</font></td>
+    </font>
+    <td width="276" bgcolor="#CCFFCC" colspan="3">
+      <p align="center">
+    <font face="Arial" size="2" color="#800000">
+    <b>New Impeller Diameter</b>
+    </font></p>
+    </td>
+    <font face="Arial" size="2">
+    </font>
+  </tr>
+  <tr>
+    <td width="94" bgcolor="#FFFFCC">
+      <p align="left"><font face="Arial" size="1">New Flow Q'&nbsp;</font></td>
+    <td width="107" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1">
+<input type='text' name='nf' style="width: 88; height: 23" size="20" >  </font></td>
+    <td width="85" bgcolor="#FFFFCC">
+      <font face="Arial" size="1">gpm or m3/hr</font></td>
+    <td width="117" bgcolor="#CCFFCC">
+    <font size="1" face="Arial">
+    Based on Head
+    </font>
+    </td>
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='ndiamh' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="63" bgcolor="#CCFFCC"><font face="Arial" size="1">inch or mm
+    </font></td>
+  </tr>
+  <tr>
+    <td width="94" bgcolor="#FFFF99">
+      <font face="Arial" size="1">
+      Head H (Curve 1)</font></td>
+    <td width="107" align="right" bgcolor="#FFFF99">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='h1' style="width: 90; height: 23" size="20" ></font></td>
+    <td width="85" bgcolor="#FFFF99">
+      <font face="Arial" size="1">ft or m</font>
+    </td>
+
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial" size="1">Based on Flow</font></td>
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='ndiamf' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="63" bgcolor="#CCFFCC"><font face="Arial" size="1">inch or mm
+    </font></td>
+  </tr>
+  <tr>
+    <td width="94" bgcolor="#FFFF99">
+      <font face="Arial" size="1"> Flow Q (Curve 1)</font></td>
+    <td width="107" align="right" bgcolor="#FFFF99">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='f1' style="width: 90; height: 23" size="20" ></font></td>
+    <td width="85" bgcolor="#FFFF99">
+      <font face="Arial" size="1">gpm or m3/hr</font>
+    </td>
+
+    <td width="117" bgcolor="#CCFFCC"><font size="1" face="Arial">Average
+
+    </font>
+    </td>
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='ndiam' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="63" bgcolor="#CCFFCC"><font face="Arial" size="1">inch or mm
+    </font></td>
+  </tr>
+  <tr>
+    <td width="94" bgcolor="#FFFF99">
+      <font face="Arial" size="1">Diameter (Curve 1)</font></td>
+    <td width="107" align="right" bgcolor="#FFFF99">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='d1' style="width: 90; height: 23" size="20" ></font></td>
+    <td width="85" bgcolor="#FFFF99">
+      <font color="Green">i</font><font face="Arial" size="1">nch or mm</font>
+    </td>
+
+    <td width="117" bgcolor="#CCFFCC">&nbsp;</td>
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      &nbsp;
+    </td>
+    <td width="63" bgcolor="#CCFFCC">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="94" bgcolor="#FFFF00">
+      <p align="left"><font face="Arial" size="1">Head H (Curve 2)</font></td>
+    <font color="Green">
+    <font face="Arial" size="2">
+    <td width="107" align="right" bgcolor="#FFFF00">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='h2' style="width: 90; height: 23" size="20" ></font></td>
+</font>
+
+    </center>
+    <td width="85" bgcolor="#FFFF00">
+      <p align="left"><font face="Arial" size="1">ft or m</font></p>
+    </td>
+
+<Center>
+
+    <font face="Arial" size="2">
+
+    <td width="117" bgcolor="#CCFFCC">m based on Head</td>
+<font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='m' style="width: 90; height: 23" size="20"></font>
+    </td>
+</font>
+    </font></font>
+    <td width="63" bgcolor="#CCFFCC">-</td>
+  </tr>
+  <tr>
+    <td width="94" bgcolor="#FFFF00">
+      <font face="Arial" size="1"> Flow Q (Curve 2)</font></td>
+    <font face="Arial" size="2"><font color="Green">
+    <td width="107" align="right" bgcolor="#FFFF00">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='f2' style="width: 90; height: 23" size="20" ></font></td>
+    </font>
+    <td width="85" bgcolor="#FFFF00">
+      <font face="Arial" size="1">gpm or m3/hr</font></td>
+    <font color="Green">
+    <td width="117" bgcolor="#CCFFCC">m based on Flow</td>
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='mf' style="width: 90; height: 23" size="20"></font>
+    </td>
+
+    </font>
+</font>
+    <td width="63" bgcolor="#CCFFCC">-</td>
+  </tr>
+  <tr>
+    <td width="94" bgcolor="#FFFF00">
+      <p align="left"><font face="Arial" size="1">Diameter (Curve 2)</font></td>
+    <font face="Arial" size="2">
+    <font color="Green">
+    <td width="107" align="right" bgcolor="#FFFF00">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='d2' style="width: 90; height: 23" size="20" ></font></td>
+    <td width="85" bgcolor="#FFFF00">
+      inch or mm</td>
+    <td width="276" bgcolor="#CCFFCC" colspan="3">
+      <p align="center">Use the diameter below and add tolerances (HI and/or
+      machining) as
+      required!
+
+    </font>
+      <font color="#FF0000"><a href="limitations_of_the_trim_process.htm" target="_blank"><b>Click
+      here for limitations!</b></a></font></td>
+    <font color="Green">
+    <font face="Arial" size="2">
+    </font>
+  </tr>
+  		<form name="tc_test">
+
+    </font>
+    </center>
+
+  <tr>
+    <td width="113" align="center" bgcolor="#FFFFCC">
+<p align="left">&nbsp;
+    </td>
+    <font color="Green">
+
+<Center>
+
+    <td width="103" align="center" bgcolor="#FFFFCC">
+&nbsp;
+    </td>
+    </center>
+    <td width="82" align="center" bgcolor="#FFFFCC">
+<p align="left">&nbsp;
+    </td>
+
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left">Impeller Diameter D'
+    </td>
+
+<Center>
+
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='ndiamfinal' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left">inch or mm
+    </td>
+  </tr>
+
+<Center>
+
+  <tr>
+    <td width="590" colspan="6" align="center" bgcolor="#FFCC66">
+<font face="Arial" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type='button' value='   Reset   ' onClick='reset();'></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font size="1"><input type='button' value='Calculate' onClick='calculate();'></font></font><font size="1" face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </font><font face="Arial" size="2"><a href="#top"><input type=button value="Close Window" onClick="javascript:window.close();">
+</a>
+</font>
+    </td>
+  </tr>
+</table>
+<div align="center" style="width: 539; height: 202">
+&nbsp;<p align="center"><a href="remote-control.html"><b>Open Menu</b></a></p>
+</div>
+    </center>
+</font>
+</td>
+</table>
+<Center>
+    <p align="center">&nbsp;
+    <p align="center"><a href="#top">
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+
+    </center>
+</body>
+</html>
+

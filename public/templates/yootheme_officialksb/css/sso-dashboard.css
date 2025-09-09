@@ -1,0 +1,16 @@
+/ * CSS hosted for the Okta dashboard to use */
+
+header.dashboard-header {
+	background-color: #E9EFF5 !important;
+	border-bottom-color: #E9EFF5 !important;
+}
+
+.navbar-default .navbar-brand:focus,
+.navbar-default .navbar-brand:hover {
+	color: #000 !important;
+}
+
+header.dashboard-header nav #header {
+	background-size: 50px 40px !important;
+	background-image: url("https://customer-suite-dev.ksbusa.com/templates/yootheme_officialksb/img/ksbx_onwhite_color.svg") !important;
+}

@@ -1,0 +1,770 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>APC</title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+<style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+<!-- Link script file to the HTML document in the header -->
+<script language=JavaScript src="calculator.js"></script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+<style>
+#example1 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+#example2 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+</style>
+<SCRIPT LANGUAGE="JavaScript1.2" SRC="graph.js"></SCRIPT>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Donnie Brewer (brewsky@home.com) -->
+<!-- Web Site:  http://www.brewskynet.com/javatest/popup.html -->
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- Begin
+function ViewData(user,ValueShow) {
+var mousex = window.event.x;        // mouse location capture event
+var mousey = window.event.y;        // mouse location capture event
+user.style.visibility = ValueShow;  // show or hide respective Example
+user.style.left = mousex + 5;       // place popup at the mouse X (left) location
+user.style.top = mousey;            // place popup at the mouse Y (top) location
+}
+//  End -->
+</script>
+</head>
+<Body>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- tdhpsi = Math.round(head / 2.31 * specgr * 10) / 10; -->
+<!-- Begin
+ function calculate()
+{
+ma = window.document.form1.ma.value;
+pumpa = window.document.form1.pumpa.value;
+flowa = window.document.form1.flowa.value;
+heada = window.document.form1.heada.value;
+peffa = window.document.form1.peffa.value;
+meffa = window.document.form1.meffa.value;
+costa = window.document.form1.costa.value;
+mb = window.document.form1.mb.value;
+pumpb = window.document.form1.pumpb.value;
+flowb = window.document.form1.flowb.value;
+headb = window.document.form1.headb.value;
+peffb = window.document.form1.peffb.value;
+meffb = window.document.form1.meffb.value;
+costb = window.document.form1.costb.value;
+costkw = window.document.form1.costkw.value;
+hoursperday = window.document.form1.hoursperday.value;
+daysperyear = window.document.form1.daysperyear.value;
+interest = window.document.form1.interest.value;
+years = window.document.form1.years.value;
+qtyop = window.document.form1.qtyop.value;
+qtyinst = window.document.form1.qtyinst.value;
+powera = flowa * heada / 3960 / peffa * 100
+kwa = powera * qtyop * 0.7456999 / meffa * 100
+costperdaya = kwa * costkw * hoursperday
+costperaa = costperdaya * daysperyear
+powerb = flowb * headb / 3960 / peffb * 100
+kwb = powerb * qtyop * 0.7456999 / meffb * 100
+costperdayb = kwb * costkw * hoursperday
+costperab = costperdayb * daysperyear
+if ( costperaa < costperab) 
+{
+savingsperaaf = Math.abs ( costperab - costperaa);
+}
+else 
+savingsperaaf = 0
+if ( costperab < costperaa) 
+{
+savingsperabf = Math.abs ( costperaa - costperab );
+}
+else 
+savingsperabf = 0
+savingsperaafy = savingsperaaf * years
+savingsperabfy = savingsperabf * years
+savings = savingsperaaf + savingsperabf
+temp1 = 1 + (interest / 100)
+temp2 = - years
+presentworth = savings * ((1 - Math.pow (temp1 , temp2))/ interest * 100)
+powerashow = Math.round (powera * 10)/ 10
+kwashow = Math.round (kwa * 10)/ 10
+costperdayashow = Math.round (costperdaya * 100)/ 100
+costperaashow = Math.round (costperaa * 100) / 100
+savingsperaafshow = Math.round (savingsperaaf * 100) / 100
+powerbshow = Math.round (powerb * 10)/ 10
+kwbshow = Math.round (kwb * 10)/ 10
+costperdaybshow = Math.round (costperdayb * 100)/ 100
+costperabshow = Math.round (costperab * 100) / 100
+savingsperabfshow = Math.round (savingsperabf * 100) / 100
+presentworthshow = Math.round (presentworth * 100) /100
+savingsperaafyshow = Math.round (savingsperaafy * 100) / 100
+savingsperabfyshow = Math.round (savingsperabfy * 100) / 100
+months = years * 12
+costallpumpsa = costa * qtyinst 
+costallpumpsb = costb * qtyinst 
+j = 0
+iLoop: 
+ while (j < months)
+ {
+   if ((costallpumpsb *(1 + interest/1200 * j) + j * costperab/12) > (costallpumpsa * (1 + interest/1200 * j) + j * costperaa/12))
+   {
+      break iLoop;
+      }
+  j++;
+}
+i = 0
+iLoop: 
+ while (i < months)
+ {
+   if ((costallpumpsa * (1 + interest/1200 * i) + i * costperaa/12) > (costallpumpsb * (1 + interest/1200 * i) + i * costperab/12))
+   {
+      break iLoop;
+      }
+  i++;
+}
+if (  j < 60 ) 
+{
+note1 = "";
+}
+else 
+note1 = "Breakeven Analysis not Meaningful.See comment below!"
+if (  i < 60 ) 
+{
+note2 = "";
+}
+else 
+note2 = "Breakeven Analysis not Meaningful.See comment below!"
+note = note1 + note2
+breakevenshowa = Math.round (j * 10)/10
+breakevenshowb = Math.round (i * 10)/10
+<!-- Setting up Dislay of Results -->
+window.document.form1.powera.value = powerashow;
+window.document.form1.kwa.value = kwashow;
+window.document.form1.costperdaya.value = costperdayashow;
+window.document.form1.costperaa.value = costperaashow;
+window.document.form1.savingsperaa.value = savingsperaafshow;
+window.document.form1.powerb.value = powerbshow;
+window.document.form1.kwb.value = kwbshow;
+window.document.form1.costperdayb.value = costperdaybshow;
+window.document.form1.costperab.value = costperabshow;
+window.document.form1.savingsperab.value = savingsperabfshow;
+window.document.form1.savingsaaf.value = savingsperaafyshow;
+window.document.form1.savingsabf.value = savingsperabfyshow;
+window.document.form1.presentworth.value = presentworthshow;
+window.document.form1.jshow.value = breakevenshowa;
+window.document.form1.ishow.value = breakevenshowb;
+window.document.form1.note.value = note;
+}
+//  End -->
+</script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+<a href="remote-control.html"><b>Open Menu</b></a>
+<Center>
+<table width="545">
+    <td width="1074" valign="top" align="center">
+<p align="center"><b><font face="Arial" color="#000080" size="3">Annual Power
+Cost Analysis</font></b><BR>
+<font face="Arial" size="1" color="#000080">
+Copyright 2003 - Peter R. Stech</font><br>
+<font color="#000080" face="Arial" size="1">
+Enter Data and</font><font face="Arial" size="2"><font color="#000080" face="Arial" size="1">
+click on &quot;Calculate&quot; button.</font>
+<form name='form1'>
+<table border="1" width="600" cellspacing="0">
+  <tr>
+    <td width="584" colspan="4" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="3" color="#0000FF"><b>Data Input</b></font></td>
+  </tr>
+</font>
+    </center>
+<tr>
+    <td width="216" bgcolor="#FFFFCC" colspan="2">
+      <p align="left"><font face="Arial" size="1">Project:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <input  size="20" name="project">
+      <br>
+      Prepared by: </font><font face="Arial" size="2"><input  size="20" name="name">
+      </p>
+      </font>
+      </td>
+    <td width="344" bgcolor="#FFFFCC" colspan="2">
+      <p align="right">
+      <font size="2">Date Prepared:</font>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- Begin
+Stamp = new Date();
+year = Stamp.getYear();
+if (year < 2000) year = 1900 + year;
+document.write('<font size="2" face="Arial">' + (Stamp.getMonth() + 1) +"/"+Stamp.getDate()+ "/"+Stamp.getYear() + '</font>&nbsp;-&nbsp;'); var Hours; var Mins; var Time; Hours = Stamp.getHours(); if (Hours >= 12) { Time = " P.M."; } else { Time = " A.M."; } if (Hours > 12) { Hours -= 12; } if (Hours == 0) { Hours = 12; } Mins = Stamp.getMinutes(); if (Mins < 10) { Mins = "0" + Mins;
+}	
+document.write('<font size="2" face="Arial">' + Hours + ":" + Mins + Time + '</font>'); // End --> </SCRIPT> 
+      </p>
+      </td>
+</tr>
+<Center>
+<tr>
+    <td width="118" bgcolor="#FFFFCC">
+      Item</td>
+    <td width="98" bgcolor="#FFFFCC" align="center">
+      Units</td>
+    <td width="179" bgcolor="#FFFFCC">
+      <p align="center">Case A</td>
+    <td width="165" align="right" bgcolor="#FFFFCC">
+      <p align="center">Case B
+    </td>
+</tr>
+<tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Manufacturer</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      -</td>
+    <td width="179" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='ma' style="width: 150; height: 23" size="20" value="KSB"> 
+      </font></p>
+  </td>
+    <td width="165" align="right" bgcolor="#FFFFCC">
+      <p align="center">
+      <font face="Arial" size="1"> <input type='text' name='mb' style="width: 150; height: 23" size="20"> 
+      </font>
+      </p>
+    </td>
+</tr>
+    </center>
+<tr>
+    <td width="191" bgcolor="#FFFFCC">
+      <p align="left">Pump Model</td>
+<Center>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      -</td>
+    <td width="179" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1">
+<input type='text' name='pumpa' style="width: 150; height: 23" size="20">  </font></p>
+  </td>
+    <font face="Arial" size="2">
+    <td width="165" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='pumpb' style="width: 150; height: 23" size="20"> 
+      </font></p>
+    </td>
+    </font>
+</tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Price Per Pump</td>
+    </center>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center"><font face="Arial" size="1">$</font></td>
+<Center>
+    <td width="179" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1">
+<input type='text' name='costa' style="width: 100; height: 23" size="20" value="12000">  </font>
+    </td>
+    <font face="Arial" size="2">
+    <td width="165" align="right" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='costb' style="width: 100; height: 23" size="20" value="11500">  </font>
+    </td>
+    </font>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Flow per Pump</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center"><font face="Arial" size="1">gpm</font></td>
+    <td width="179" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='flowa' style="width: 100; height: 23" size="20" value="4000">  </font>
+    </td>
+    <td width="165" align="right" bgcolor="#FFFFCC">
+      <p align="center">
+      <font face="Arial" size="1"><input type='text' name='flowb' style="width: 100; height: 23" size="20" value="4000">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Head</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center"><font face="Arial" size="1">ft</font></td>
+    <td width="179" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='heada' style="width: 100; height: 23" size="20" value="70">  </font>
+    </td>
+    <td width="165" align="right" bgcolor="#FFFFCC">
+      <p align="center">
+      <font face="Arial" size="1"><input type='text' name='headb' style="width: 100; height: 23" size="20" value="70">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Pump Efficiency</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center"><font face="Arial" size="1">%</font></td>
+    <td width="179" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='peffa' style="width: 100; height: 23" size="20" value="78">  </font>
+    </td>
+    <td width="165" align="right" bgcolor="#FFFFCC">
+      <p align="center">
+      <font face="Arial" size="1"><input type='text' name='peffb' style="width: 100; height: 23" size="20" value="75">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Motor Efficiency</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center"><font face="Arial" size="1">%</font></td>
+    <td width="179" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='meffa' style="width: 100; height: 23" size="20" value="85">  </font>
+    </td>
+    <td width="165" align="right" bgcolor="#FFFFCC">
+      <p align="center">
+      <font face="Arial" size="1"><input type='text' name='meffb' style="width: 100; height: 23" size="20" value="85">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Cost per Kilowatthour</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center">$/kWhr</td>
+    <td width="344" bgcolor="#FFFFCC" colspan="2">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='costkw' style="width: 100; height: 23" size="20" value=".05">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Hours of Operation per Day</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center">hrs/d</td>
+    <td width="344" bgcolor="#FFFFCC" colspan="2">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='hoursperday' style="width: 100; height: 23" size="20" value="6">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Days of Operation per Year</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center">d/a</td>
+    <td width="344" bgcolor="#FFFFCC" colspan="2">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='daysperyear' style="width: 100; height: 23" size="20" value="365">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Interest rate</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center">%</td>
+    <td width="344" bgcolor="#FFFFCC" colspan="2">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='interest' style="width: 100; height: 23" size="20" value="8">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Years Evaluated</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      <p align="center">a</p>
+    </td>
+    <td width="344" bgcolor="#FFFFCC" colspan="2">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='years' style="width: 100; height: 23" size="20" value="5">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Pump Operating</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      QTY</td>
+    <td width="344" bgcolor="#FFFFCC" colspan="2">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='qtyop' style="width: 100; height: 23" size="20" value="2">  </font>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#FFFFCC">
+      Pumps Installed</td>
+    <td width="25" bgcolor="#FFFFCC" align="center">
+      QTY</td>
+    <td width="344" bgcolor="#FFFFCC" colspan="2">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='qtyinst' style="width: 100; height: 23" size="20" value="3">  </font>
+    </td>
+  </tr>
+  <tr>
+    <td width="560" bgcolor="#CCFFCC" colspan="4">
+      <p align="center"><font face="Arial" size="3" color="#0000FF"><b>Result</b></font></td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#CCFFCC">
+      Input Power per Pump</td>
+    <td width="25" bgcolor="#CCFFCC" align="center">
+      <p align="center">HP</td>
+    <td width="179" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='powera' style="width: 100; height: 23" size="20">  </font>
+    </td>
+    <td width="165" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='powerb' style="width: 100; height: 23" size="20">  </font>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#CCFFCC">
+      Electrical Demand all Pumps Operating</td>
+    <td width="25" bgcolor="#CCFFCC" align="center">
+      <p align="center">kW</td>
+    <td width="179" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='kwa' style="width: 100; height: 23" size="20">  </font>
+    </td>
+    <td width="165" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='kwb' style="width: 100; height: 23" size="20">  </font>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#CCFFCC">
+      Operating Cost per Day</td>
+    <td width="25" bgcolor="#CCFFCC" align="center">
+      $/d</td>
+    <td width="179" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='costperdaya' style="width: 100; height: 23" size="20">  </font>
+    </td>
+    <td width="165" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='costperdayb' style="width: 100; height: 23" size="20">  </font>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#CCFFCC">
+      Operating Cost per Annum</td>
+    <td width="25" bgcolor="#CCFFCC" align="center">
+      $/a</td>
+    <td width="179" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='costperaa' style="width: 100; height: 23" size="20">  </font>
+    </td>
+    <td width="165" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='costperab' style="width: 100; height: 23" size="20">  </font>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#CCFFCC">
+      Savings per Annum</td>
+    <td width="25" bgcolor="#CCFFCC" align="center">
+      $/a</td>
+    <td width="179" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='savingsperaa' style="width: 100; height: 23" size="20">  </font>
+      </p>
+    </td>
+    <td width="165" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='savingsperab' style="width: 100; height: 23" size="20">  </font>
+      </p>
+    </td>
+  </tr>
+    <tr>
+    <td width="191" bgcolor="#CCFFCC">
+      Savings over Years Evaluated</td>
+    <td width="25" bgcolor="#CCFFCC" align="center">
+      $</td>
+    <td width="179" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='savingsaaf' style="width: 100; height: 23" size="20">  </font>
+      </p>
+      </td>
+    <td width="165" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='savingsabf' style="width: 100; height: 23" size="20">  </font>
+      </p>
+    </td>
+    </tr>
+  <tr>
+    <td width="191" bgcolor="#CCFFCC">
+      <font face="Arial" size="1">Present Worth of Savings over Years</font></td>
+    <td width="25" bgcolor="#CCFFCC" align="center">
+      <font face="Arial" size="1">$</font></td>
+    <td width="344" bgcolor="#CCFFCC" colspan="2">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='presentworth' style="width: 100; height: 23" size="20">  </font>
+    </td>
+  </tr>
+  <tr>
+    <td width="191" bgcolor="#CCFFCC">
+      Breakeven Time</td>
+    <td width="25" bgcolor="#CCFFCC" align="center">
+      <font face="Arial" size="1">Months</font></td>
+    <td width="182" bgcolor="#CCFFCC" align="center"><font face="Arial" size="1"><input type='text' name='jshow' style="width: 100; height: 23" size="20">  </font>
+    </td>
+    <td width="162" bgcolor="#CCFFCC" align="center"><font face="Arial" size="1"><input type='text' name='ishow' style="width: 100; height: 23" size="20">  </font>
+    </td>
+  </tr>
+  		<form name="tc_test">
+  <tr>
+    <td width="590" colspan="4" align="center" bgcolor="#FFCC66">
+<font face="Arial" size="2"><b>Note: </b></font><font face="Arial" size="1"><input type='text' name='note' style="width: 543; height: 23" size="150"><br>
+Efficiency higher and cost lower or no breakeven within the time evaluated!</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="590" colspan="4" align="center" bgcolor="#FFCC66">
+<font face="Arial" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type='button' value='   Reset   ' onClick='reset();'></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font size="1"><input type='button' value='Calculate' onClick='calculate();'></font><font size="1" face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </font><font face="Arial" size="2"><a href="#top"><input type=button value="Close Window" onClick="javascript:window.close();">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input type='button' value='View Chart' onClick='calculate2();'>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+</font>
+    </td>
+  </tr>
+</table>
+<div align="center" style="width: 600; height: 202">
+<BR><a href="remote-control.html"><b>Open Menu</b></a>
+<p>&nbsp;</p>
+<p align="right"><a href="#top">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</a>
+</div>
+    </center>
+</td>
+</table>
+<Center>
+    <p align="center">&nbsp;
+    <p align="center"><a href="#top">
+    <script>
+<!-- Begin calculation for chart
+ function calculate2()
+{
+project = window.document.form1.project.value;
+ma = window.document.form1.ma.value;
+pumpa = window.document.form1.pumpa.value;
+flowa = window.document.form1.flowa.value;
+heada = window.document.form1.heada.value;
+peffa = window.document.form1.peffa.value;
+meffa = window.document.form1.meffa.value;
+costa = window.document.form1.costa.value;
+mb = window.document.form1.mb.value;
+pumpb = window.document.form1.pumpb.value;
+flowb = window.document.form1.flowb.value;
+headb = window.document.form1.headb.value;
+peffb = window.document.form1.peffb.value;
+meffb = window.document.form1.meffb.value;
+costb = window.document.form1.costb.value;
+azeroa = 0;
+azerob = 0;
+costkw = window.document.form1.costkw.value;
+hoursperday = window.document.form1.hoursperday.value;
+daysperyear = window.document.form1.daysperyear.value;
+interest = window.document.form1.interest.value;
+years = window.document.form1.years.value;
+qtyop = window.document.form1.qtyop.value;
+qtyinst = window.document.form1.qtyinst.value;
+powera = flowa * heada / 3960 / peffa * 100;
+kwa = powera * qtyop * 0.7456999 / meffa * 100;
+costperdaya = kwa * costkw * hoursperday;
+costperaa = costperdaya * daysperyear;
+powerb = flowb * headb / 3960 / peffb * 100;
+kwb = powerb * qtyop * 0.7456999 / meffb * 100;
+costperdayb = kwb * costkw * hoursperday;
+costperab = costperdayb * daysperyear;
+if ( costperaa < costperab) 
+{
+savingsperaaf = Math.abs ( costperab - costperaa);
+}
+else 
+savingsperaaf = 0
+if ( costperab < costperaa) 
+{
+savingsperabf = Math.abs ( costperaa - costperab );
+}
+else 
+savingsperabf = 0
+savingsperaafy = savingsperaaf * years;
+savingsperabfy = savingsperabf * years;
+savings = savingsperaaf + savingsperabf;
+temp1 = 1 + (interest / 100);
+temp2 = - years;
+presentworth = savings * ((1 - Math.pow (temp1 , temp2))/ interest * 100);
+months = years * 12;
+costallpumpsa = costa * qtyinst; 
+costallpumpsb = costb * qtyinst; 
+<!-- Setting up Chart Values -->
+if (costallpumpsa > costallpumpsb)
+{
+azeroa = costallpumpsa - costallpumpsb;
+}
+else
+azeroa = 0;
+if (costallpumpsb > costallpumpsa)
+{
+azerob = costallpumpsb - costallpumpsa;
+}
+else
+azerob = 0;
+savingspmb = savingsperaaf / 12
+savingspma = savingsperabf / 12
+interestpm = interest / 1200
+a0 = Math.round (azeroa * (1 + interestpm * 0) + savingspma * 0)
+a1 = Math.round (azeroa * (1 + interestpm * 1) + savingspma * 1)
+a2 = Math.round (azeroa * (1 + interestpm * 2) + savingspma * 2)
+a3 = Math.round (azeroa * (1 + interestpm * 3) + savingspma * 3)
+a4 = Math.round (azeroa * (1 + interestpm * 4) + savingspma * 4)
+a5 = Math.round (azeroa * (1 + interestpm * 5) + savingspma * 5)
+a6 = Math.round (azeroa * (1 + interestpm * 6) + savingspma * 6)
+a7 = Math.round (azeroa * (1 + interestpm * 7) + savingspma * 7)
+a8 = Math.round (azeroa * (1 + interestpm * 8) + savingspma * 8)
+a9 = Math.round (azeroa * (1 + interestpm * 9) + savingspma * 9)
+a10 = Math.round (azeroa * (1 + interestpm * 10) + savingspma * 10)
+a11 = Math.round (azeroa * (1 + interestpm * 11) + savingspma * 11)
+a12 = Math.round (azeroa * (1 + interestpm * 12) + savingspma * 12)
+a13 = Math.round (azeroa * (1 + interestpm * 13) + savingspma * 13)
+a14 = Math.round (azeroa * (1 + interestpm * 14) + savingspma * 14)
+a15 = Math.round (azeroa * (1 + interestpm * 15) + savingspma * 15)
+a16 = Math.round (azeroa * (1 + interestpm * 16) + savingspma * 16)
+a17 = Math.round (azeroa * (1 + interestpm * 17) + savingspma * 17)
+a18 = Math.round (azeroa * (1 + interestpm * 18) + savingspma * 18)
+a19 = Math.round (azeroa * (1 + interestpm * 19) + savingspma * 19)
+a20 = Math.round (azeroa * (1 + interestpm * 20) + savingspma * 20)
+a21 = Math.round (azeroa * (1 + interestpm * 21) + savingspma * 21)
+a22 = Math.round (azeroa * (1 + interestpm * 22) + savingspma * 22)
+a23 = Math.round (azeroa * (1 + interestpm * 23) + savingspma * 23)
+a24 = Math.round (azeroa * (1 + interestpm * 24) + savingspma * 24)
+a25 = Math.round (azeroa * (1 + interestpm * 25) + savingspma * 25)
+a26 = Math.round (azeroa * (1 + interestpm * 26) + savingspma * 26)
+a27 = Math.round (azeroa * (1 + interestpm * 27) + savingspma * 27)
+a28 = Math.round (azeroa * (1 + interestpm * 28) + savingspma * 28)
+a29 = Math.round (azeroa * (1 + interestpm * 29) + savingspma * 29)
+a30 = Math.round (azeroa * (1 + interestpm * 30) + savingspma * 30)
+a31 = Math.round (azeroa * (1 + interestpm * 31) + savingspma * 31)
+a32 = Math.round (azeroa * (1 + interestpm * 32) + savingspma * 32)
+a33 = Math.round (azeroa * (1 + interestpm * 33) + savingspma * 33)
+a34 = Math.round (azeroa * (1 + interestpm * 34) + savingspma * 34)
+a35 = Math.round (azeroa * (1 + interestpm * 35) + savingspma * 35)
+a36 = Math.round (azeroa * (1 + interestpm * 36) + savingspma * 36)
+a37 = Math.round (azeroa * (1 + interestpm * 37) + savingspma * 37)
+a38 = Math.round (azeroa * (1 + interestpm * 38) + savingspma * 38)
+a39 = Math.round (azeroa * (1 + interestpm * 39) + savingspma * 39)
+a40 = Math.round (azeroa * (1 + interestpm * 40) + savingspma * 40)
+a41 = Math.round (azeroa * (1 + interestpm * 41) + savingspma * 41)
+a42 = Math.round (azeroa * (1 + interestpm * 42) + savingspma * 42)
+a43 = Math.round (azeroa * (1 + interestpm * 43) + savingspma * 43)
+a44 = Math.round (azeroa * (1 + interestpm * 44) + savingspma * 44)
+a45 = Math.round (azeroa * (1 + interestpm * 45) + savingspma * 45)
+a46 = Math.round (azeroa * (1 + interestpm * 46) + savingspma * 46)
+a47 = Math.round (azeroa * (1 + interestpm * 47) + savingspma * 47)
+a48 = Math.round (azeroa * (1 + interestpm * 48) + savingspma * 48)
+a49 = Math.round (azeroa * (1 + interestpm * 49) + savingspma * 49)
+a50 = Math.round (azeroa * (1 + interestpm * 50) + savingspma * 50)
+a51 = Math.round (azeroa * (1 + interestpm * 51) + savingspma * 51)
+a52 = Math.round (azeroa * (1 + interestpm * 52) + savingspma * 52)
+a53 = Math.round (azeroa * (1 + interestpm * 53) + savingspma * 53)
+a54 = Math.round (azeroa * (1 + interestpm * 54) + savingspma * 54)
+a55 = Math.round (azeroa * (1 + interestpm * 55) + savingspma * 55)
+a56 = Math.round (azeroa * (1 + interestpm * 56) + savingspma * 56)
+a57 = Math.round (azeroa * (1 + interestpm * 57) + savingspma * 57)
+a58 = Math.round (azeroa * (1 + interestpm * 58) + savingspma * 58)
+a59 = Math.round (azeroa * (1 + interestpm * 59) + savingspma * 59)
+a60 = Math.round (azeroa * (1 + interestpm * 60) + savingspma * 60)
+b0 = Math.round (azerob * (1 + interestpm * 0) + savingspmb * 0)
+b1 = Math.round (azerob * (1 + interestpm * 1) + savingspmb * 1)
+b2 = Math.round (azerob * (1 + interestpm * 2) + savingspmb * 2)
+b3 = Math.round (azerob * (1 + interestpm * 3) + savingspmb * 3)
+b4 = Math.round (azerob * (1 + interestpm * 4) + savingspmb * 4)
+b5 = Math.round (azerob * (1 + interestpm * 5) + savingspmb * 5)
+b6 = Math.round (azerob * (1 + interestpm * 6) + savingspmb * 6)
+b7 = Math.round (azerob * (1 + interestpm * 7) + savingspmb * 7)
+b8 = Math.round (azerob * (1 + interestpm * 8) + savingspmb * 8)
+b9 = Math.round (azerob * (1 + interestpm * 9) + savingspmb * 9)
+b10 = Math.round (azerob * (1 + interestpm * 10) + savingspmb * 10)
+b11 = Math.round (azerob * (1 + interestpm * 11) + savingspmb * 11)
+b12 = Math.round (azerob * (1 + interestpm * 12) + savingspmb * 12)
+b13 = Math.round (azerob * (1 + interestpm * 13) + savingspmb * 13)
+b14 = Math.round (azerob * (1 + interestpm * 14) + savingspmb * 14)
+b15 = Math.round (azerob * (1 + interestpm * 15) + savingspmb * 15)
+b16 = Math.round (azerob * (1 + interestpm * 16) + savingspmb * 16)
+b17 = Math.round (azerob * (1 + interestpm * 17) + savingspmb * 17)
+b18 = Math.round (azerob * (1 + interestpm * 18) + savingspmb * 18)
+b19 = Math.round (azerob * (1 + interestpm * 19) + savingspmb * 19)
+b20 = Math.round (azerob * (1 + interestpm * 20) + savingspmb*20)
+b21 = Math.round (azerob * (1 + interestpm * 21) + savingspmb*21)
+b22 = Math.round (azerob * (1 + interestpm * 22) + savingspmb*22)
+b23 = Math.round (azerob * (1 + interestpm * 23) + savingspmb*23)
+b24 = Math.round (azerob * (1 + interestpm * 24) + savingspmb*24)
+b25 = Math.round (azerob * (1 + interestpm * 25) + savingspmb*25)
+b26 = Math.round (azerob * (1 + interestpm * 26) + savingspmb*26)
+b27 = Math.round (azerob * (1 + interestpm * 27) + savingspmb*27)
+b28 = Math.round (azerob * (1 + interestpm * 28) + savingspmb*28)
+b29 = Math.round (azerob * (1 + interestpm * 29) + savingspmb*29)
+b30 = Math.round (azerob * (1 + interestpm * 30) + savingspmb*30)
+b31 = Math.round (azerob * (1 + interestpm * 31) + savingspmb*31)
+b32 = Math.round (azerob * (1 + interestpm * 32) + savingspmb*32)
+b33 = Math.round (azerob * (1 + interestpm * 33) + savingspmb*33)
+b34 = Math.round (azerob * (1 + interestpm * 34) + savingspmb*34)
+b35 = Math.round (azerob * (1 + interestpm * 35) + savingspmb*35)
+b36 = Math.round (azerob * (1 + interestpm * 36) + savingspmb*36)
+b37 = Math.round (azerob * (1 + interestpm * 37) + savingspmb*37)
+b38 = Math.round (azerob * (1 + interestpm * 38) + savingspmb*38)
+b39 = Math.round (azerob * (1 + interestpm * 39) + savingspmb*39)
+b40 = Math.round (azerob * (1 + interestpm * 40) + savingspmb*40)
+b41 = Math.round (azerob * (1 + interestpm * 41) + savingspmb*41)
+b42 = Math.round (azerob * (1 + interestpm * 42) + savingspmb*42)
+b43 = Math.round (azerob * (1 + interestpm * 43) + savingspmb*43)
+b44 = Math.round (azerob * (1 + interestpm * 44) + savingspmb*44)
+b45 = Math.round (azerob * (1 + interestpm * 45) + savingspmb*45)
+b46 = Math.round (azerob * (1 + interestpm * 46) + savingspmb*46)
+b47 = Math.round (azerob * (1 + interestpm * 47) + savingspmb*47)
+b48 = Math.round (azerob * (1 + interestpm * 48) + savingspmb*48)
+b49 = Math.round (azerob * (1 + interestpm * 49) + savingspmb*49)
+b50 = Math.round (azerob * (1 + interestpm * 50) + savingspmb*50)
+b51 = Math.round (azerob * (1 + interestpm * 51) + savingspmb*51)
+b52 = Math.round (azerob * (1 + interestpm * 52) + savingspmb*52)
+b53 = Math.round (azerob * (1 + interestpm * 53) + savingspmb*53)
+b54 = Math.round (azerob * (1 + interestpm * 54) + savingspmb*54)
+b55 = Math.round (azerob * (1 + interestpm * 55) + savingspmb*55)
+b56 = Math.round (azerob * (1 + interestpm * 56) + savingspmb*56)
+b57 = Math.round (azerob * (1 + interestpm * 57) + savingspmb*57)
+b58 = Math.round (azerob * (1 + interestpm * 58) + savingspmb*58)
+b59 = Math.round (azerob * (1 + interestpm * 59) + savingspmb*59)
+b60 = Math.round (azerob * (1 + interestpm * 60) + savingspmb*60)
+<!-- Setting up Chart -->
+var q = new Graph(600,400);
+q.scale = 200;
+q.title = "Breakeven Analysis - " + project;
+q.yLabel = "$";
+q.xLabel = "Months";
+q.setXScale("",5);
+q.setLegend(ma,mb);
+q.addRow( a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20 , a21 ,a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32, a33, a34, a35, a36, a37, a38, a39, a40, a41, a42, a43, a44, a45, a46, a47, a48, a49, a50, a51, a52, a53, a54, a55, a56, a57, a58, a59, a60);
+q.addRow( b0, b1, b2, b3, b4, b5, b6, b7, b8, b9, b10, b11, b12, b13, b14, b15, b16, b17, b18, b19, b20 , b21 ,b22, b23, b24, b25, b26, b27, b28, b29, b30, b31, b32, b33, b34, b35, b36, b37, b38, b39, b40, b41, b42, b43, b44, b45, b46, b47, b48, b49, b50, b51, b52, b53, b54, b55, b56, b57, b58, b59, b60);
+q.build();
+}
+//  End -->
+</script>
+</center>
+</body>
+</html>
+

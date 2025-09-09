@@ -1,0 +1,240 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title></title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+<style>
+<!--
+#foldheader{cursor:hand ; font-weight:bold ;
+list-style-image:url(fold.gif)}
+#foldinglist{list-style-image:url(list.gif)}
+//-->
+</style>
+<script language="JavaScript1.2">
+<!--
+/**
+* Based on Folding Menu Tree
+* Dynamic Drive (www.dynamicdrive.com)
+* For full source code, installation instructions,
+* 100's more DHTML scripts, and Terms Of
+* Use, visit dynamicdrive.com
+*
+* Updated to support arbitrarily nested lists
+* by Mark Quinn (mark@robocast.com) November 2nd 1998
+*/
+
+var head="display:''"
+img1=new Image()
+img1.src="fold.gif"
+img2=new Image()
+img2.src="open.gif"
+
+function change(){
+if(!document.all)
+return
+if (event.srcElement.id=="foldheader") {
+var srcIndex = event.srcElement.sourceIndex
+var nested = document.all[srcIndex+1]
+if (nested.style.display=="none") {
+nested.style.display=''
+event.srcElement.style.listStyleImage="url(open.gif)"
+}
+else {
+nested.style.display="none"
+event.srcElement.style.listStyleImage="url(fold.gif)"
+}
+}
+}
+
+document.onclick=change
+
+//-->
+</script>
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+ function calculate()
+{
+flow = window.document.form1.flow.value;
+head = window.document.form1.head.value;
+specgr = window.document.form1.specgr.value;
+eff = window.document.form1.eff.value;
+
+power = flow * head * specgr * 100 / eff / 3960 * 10
+final_power = Math.round(power) / 10
+window.document.form1.power.value = final_power;
+}
+//  End -->
+</script>
+
+</head>
+<body>
+<table border="1" width="100%">
+  <tr>
+    <td width="25%" valign="top">
+      <p align="center"><b><font face="Arial" size="4" color="#000080">Menu</font></b><font size="2" face="Arial"><BR>
+<ul>
+<li id="foldheader">News</li>
+<ul id="foldinglist" style="display:none" style=&{head};>
+<li><a href="http://www.cnn.com">About Pumps</a></li>
+<li><a href="http://www.abcnews.com">About these Pages</a></li>
+<li><a href="http://www.vancouversun.com">Vancouver Sun</a></li>
+</ul>
+
+<li id="foldheader">Pump Calculations</li>
+<ul id="foldinglist" style="display:none" style=&{head};>
+<li id="foldheader">Brake Horsepower</li>
+<ul id="foldinglist" style="display:none" style=&{head};>
+<li><a href="http://www.gamespot.com">Brake Hp (Water)</a></li>
+<li><a href="http://www.gamespot.com">Brake Hp (Other Fluids)</a></li></ul>
+<li><a href="http://www.gamecenter.com">Efficiency</a></li>
+<li><a href="http://www.happypuppy.com">NPSH</a></li>
+<li><a href="http://www.gamecenter.com">Specific Speed</a></li>
+<li><a href="http://www.gamecenter.com">Suction Specific Speed</a></li>
+</ul>
+
+<li id="foldheader">Pumping Systems</li>
+<ul id="foldinglist" style="display:none" style=&{head};>
+<li><a href="http://www.download.com">Parallel Operation</a></li>
+<li><a href="http://www.hotfiles.com">Variable Speed</a></li>
+<li id="foldheader">System Curves</li>
+<ul id="foldinglist" style="display:none" style=&{head};>
+<li><a href="http://www.windows95.com">Typical</a></li>
+<li><a href="http://www.shareware.com">Hazen-Williams</a></li>
+</ul>
+
+
+<script language="JavaScript1.2">
+<!--
+/**
+* Get cookie routine by Shelley Powers
+* (shelley.powers@ne-dev.com)
+*/
+function get_cookie(Name) {
+var search = Name + "="
+var returnvalue = "";
+if (document.cookie.length > 0) {
+offset = document.cookie.indexOf(search)
+// if cookie exists
+if (offset != -1) {
+offset += search.length
+// set index of beginning of value
+end = document.cookie.indexOf(";", offset);
+// set index of end of cookie value
+if (end == -1) end = document.cookie.length;
+returnvalue=unescape(document.cookie.substring(offset, end))
+}
+}
+return returnvalue;
+}
+
+if (get_cookie(window.location.pathname) != ''){
+var openresults=get_cookie(window.location.pathname).split(" ")
+for (i=0 ; i < openresults.length ; i++){
+foldinglist[openresults[i]].style.display=''
+document.all[foldinglist[openresults[i]].sourceIndex -
+1].style.listStyleImage="url(open.gif)"
+}
+}
+
+if (document.all){
+var nodelength=foldinglist.length-1
+var nodes=new Array(nodelength)
+var openones=''
+}
+
+function check(){
+for (i=0 ; i <= nodelength ; i++){
+if (foldinglist[i].style.display=='')
+openones=openones + " " + i
+}
+document.cookie=window.location.pathname+"="+openones
+}
+
+if (document.all)
+document.body.onunload=check
+//-->
+</script>
+
+
+&nbsp;</font>
+      </ul>
+      </ul>
+    </td>
+    <td width="75%" valign="top">
+<p align="center"><b><font face="Arial" size="5" color="#000080">
+Power Calculation</font></b>
+<p align="center"><font face="Arial" size="2">The brake horsepower is based on
+the common centrifugal term</font>
+<p align="center"><img border="0" src="bhp.gif" width="258" height="89">
+<p align="center"><font face="Arial" size="2"><font color="#000080">Enter Flow, Head, Efficiency , and
+Spec. Gravity (if other than 1). Then click on &quot;Calculate&quot; button.</font><BR></font>
+<form name='form1'>
+<center>
+<table border="1" width="37%">
+  <tr>
+    <td width="65%">
+      <p align="left"><font face="Arial">
+Flow:&nbsp;</font></td>
+    <td width="22%" align="right">
+      <p align="center"><font face="Arial"> <input type='text' name='flow' style="width: 88; height: 23" size="20"> 
+      </font></td>
+    <td width="40%">
+      <p align="left"><font face="Arial"> 
+gpm</font></td>
+  </tr>
+  <tr>
+    <td width="65%">
+      <p align="left"><font face="Arial">
+Head:&nbsp;&nbsp;</font></td>
+    <td width="22%" align="right">
+      <p align="center"><font face="Arial">
+<input type='text' name='head' style="width: 88; height: 23" size="20">  </font></td>
+    <td width="40%">
+      <p align="left"><font face="Arial">&nbsp;ft.</font></td>
+  </tr>
+  <tr>
+    <td width="65%">
+      <p align="left"><font face="Arial">
+Spec. Gravity:</font></td>
+    <td width="22%" align="right">
+      <p align="center"><font face="Arial"> <input type='text' name='specgr' style="width: 90; height: 23" size="20" value="1"></font></td>
+    <td width="40%">
+      <p align="left"><font face="Arial">&nbsp; -</font></td>
+  </tr>
+  <tr>
+    <td width="65%">
+      <p align="left"><font face="Arial">
+Efficiency:</font></td>
+    <td width="22%" align="right">
+      <p align="center"><font face="Arial"> <input type='text' name='eff' style="width: 90; height: 23" size="20"></font></td>
+    <td width="40%">
+      <p align="left"><font face="Arial">&nbsp;%</font></td>
+  </tr>
+  <tr>
+    <td width="122%" colspan="3" align="center">
+
+<input type='button' value='Calculate' onClick='calculate();'></td>
+  </tr>
+  <tr>
+    <td width="65%"><font face="Arial">Calculated Brake hp</font></td>
+    <td width="22%" align="right"><font face="Arial"> <input type='text' name='power' style="width: 90; height: 23" size="20"></font></td>
+    <td width="40%"><font face="Arial">BHP</font></td>
+  </tr>
+</table>
+</center>
+
+<p>&nbsp;</td>
+    </tr>
+  </table>
+
+
+</body>
+</html>

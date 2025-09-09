@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+<fieldset name="proposalForm">
+    
+    <field name ="proposalKey"
+           type="hidden"
+           label="Proposal Key"/>
+
+    <field name = "cust_num"
+           type="hidden"
+           label="Customer #"/>
+                   
+    <field name="rfq_date"
+           type="calendar"
+           label="RFQ Date"
+          />
+
+    <field name = "proposal_date"
+           type="calendar"
+           label="Proposal Date"
+           required="true"/>
+           
+    <field name = "prop_num"
+           type = "text"
+           label="Proposal #"
+           class="inputbox"
+           required="true" />
+
+    <field name="resp"
+        type="text"
+        label="Resp"
+        class="inputbox"
+        required="true" />
+
+    <field
+            name="division"
+            type="list"
+            label="Division"
+            class="inputbox"
+            required="true">
+        <option value="Energy">ENERGY</option>
+        <option value="Industry">INDUSTRY</option>
+        <option value="Valves">VALVES</option>
+        <option value="WWW">WWW</option>
+        <option value=""></option>
+    </field>
+
+    <field 
+         name = "state"
+         type = "list"
+         label = "State"
+         class="inputbox"
+         >
+       <option value= "AL - Alabama">AL - Alabama </option>
+       <option value= "AK - Alaska">AK - Alaska </option>
+       <option value= "AZ - Arizona">AZ - Arizona </option>
+       <option value= "AR - Arkansas">AR - Arkansas</option>
+       <option value= "CA - California">CA - California</option>
+       <option value= "CO - Colorado">CO - Colorado</option>
+       <option value= "CT - Connecticut">CT - Connecticut</option>
+       <option value= "DE - Delaware">DE - Delaware</option>
+       <option value= "DC - District of Columbia">DC - District of Columbia</option>
+       <option value= "FL - Florida">FL - Florida</option>
+       <option value= "GA - Georgia">GA - Georgia</option>
+       <option value= "HI - Hawaii">HI - Hawaii</option>
+       <option value= "ID - Idaho">ID - Idaho</option>
+       <option value= "IL - Illinois">IL - Illinois</option>
+       <option value= "IN - Indiana">IN - Indiana</option>
+       <option value= "IA - Iowa"> IA - Iowa </option>,
+       <option value= "KS - Kansas">KS - Kansas</option>,
+       <option value= "KY - Kentucky">KY - Kentucky</option>
+       <option value= "LA - Louisiana">LA - Louisiana</option>
+       <option value= "ME - Maine">ME - Maine</option>
+       <option value= "MD - Maryland">MD - Maryland</option>
+       <option value= "MA - Massachusetts">MA - Massachusetts</option>
+       <option value= "MI - Michigan">MI - Michigan</option>
+       <option value= "MN - Minnesota"> MN - Minnesota</option>
+       <option value= "MS - Mississippi">MS - Mississippi</option>
+       <option value= "MO - Missouri">MO - Missouri</option>
+       <option value= "MT - Montana"> MT - Montana</option>
+       <option value= "NE - Nebraska"> NE - Nebraska</option>
+       <option value= "NV - Nevada">NV - Nevada</option>
+       <option value= "NH - New Hampshire"> NH - New Hampshire </option>
+       <option value= "NJ - New Jersey">NJ - New Jersey </option>
+       <option value= "NM - New Mexico">NM - New Mexico </option>
+       <option value= "NY - New York"> NY - New York </option>
+       <option value= "NC - North Carolina"> NC - North Carolina </option>
+       <option value= "ND - North Dakota">ND - North Dakota </option>
+       <option value= "OH - Ohio">OH - Ohio </option>
+       <option value= "OK - Oklahoma">OK - Oklahoma </option>
+       <option value= "OR - Oregon">OR - Oregon </option>
+       <option value= "PA - Pennsylvania"> PA - Pennsylvania </option>
+       <option value= "PR - Puerto Rico"> PR - Puerto Rico </option>
+       <option value= "RI - Rhode Island">RI - Rhode Island </option>
+       <option value= "SC - South Carolina">SC - South Carolina</option>
+       <option value= "SD - South Dakota">SD - South Dakota</option>
+       <option value= "TN - Tennessee">TN - Tennessee </option>
+       <option value= "TX - Texas">TX - Texas </option>
+       <option value= "UT - Utah">UT - Utah </option>
+       <option value= "VT - Vermont"> VT - Vermont </option>
+       <option value= "VA - Virginia">VA - Virginia </option>
+       <option value= "WA - Washington">WA - Washington </option>
+       <option value= "WV - West Virginia">WV - West Virginia </option>
+       <option value= "WI - Wisconsin">WI - Wisconsin </option>
+       <option value= "WY - Wyoming">WY - Wyoming </option>
+       <option value=""></option>
+
+       </field>
+
+       <field 
+              name="rm"
+              type="list"
+              label="Regional Manager"
+              class="inputbox"
+              required="true">
+       <option value="ADAM BATES">Adam Bates</option>
+       <option value="ANDY WORLEY">Andy Worley</option>
+       <option value="BOB GUINEY">Bob Guiney</option>
+       <option value="CARLO APODACA">Carlo Apodaca</option>
+       <option value="DAVID CROSSLEY">David Crossley</option>
+       <option value="DAVID O'NEIL">David O'Neil</option>
+       <option value="JEREMY COYNE"> Jeremy Coyne</option>
+       <option value="KSB INC. RICHMOND SLSPERSON">KSB Inc. Richmond Salesperson</option>
+       <option value="KSB WEST SLSPERSON HOUSE">KSB West Salesperson House</option>
+       <option value="MARK BATCHA">Mark Batcha </option>
+       <option value="NICK ABBATIELLO">Nick Abbatiello </option>
+       <option value="RAMIN GHASEMI">Ramin Ghasemi</option>
+       <option value="RUSSELL SMITH">Russell Smith</option>
+       <option value="STEVE WORRELL">Steve Worrel</option>
+       <option value="STEVEN LINDGREN">Steven Lindgren</option>
+       <option value="GREG NAUDE">Greg Naude</option>
+       <option value="ALEKS A">Aleks A.</option>
+       <option value="DAVID MORGAN">David Morgan</option>
+       <option value="GREG POTT">Greg Pott</option>
+       <option value="AMY POSH">Amy Posh</option>
+       <option value="RAY FULLER">Ray Fuller</option>
+       <option value=""></option>
+
+       </field>
+
+       <field 
+              name="cust_type"
+              type="list"
+              label="Customer Type"
+              class="inputbox"
+              >
+       <option value="End User">End User</option>
+       <option value="OEM">OEM</option>
+       <option value="Repair Shop">Repair Shop</option>
+       <option value="Service Provider /REP">Service Provider /REP</option>
+       <option value="Trade House">Trade House</option>
+       <option value="WWW Rep / Distr">WWW Rep / Distr</option>
+       <option value="Affiliate">Affiliate</option>
+       <option value=""></option>
+
+       </field>
+
+       <field
+              name="cust_name"
+              type="text"
+              label="Customer Name"
+              required="true"/>
+
+       <field 
+              name="serial_num"
+              type="text"
+              label="Serial #"
+              />
+
+       <field
+              name="ident_num"
+              type="text"
+              label="Ident #"
+              />
+       
+       <field 
+              name="pump_model"
+              type="list"
+              label="Pump Model"
+       >
+       <option value="Ajax">Ajax</option> 
+       <option value="Ama-Drainer">Ama-Drainer</option>
+       <option value="ANSICHEM">ANSICHEM</option> 
+       <option value="AU">AU</option> 
+       <option value="B Pump">B Pump</option>
+       <option value="BOA - Control">BOA - Control</option>
+       <option value="BOA -H"> BOA -H</option> 
+       <option value="Calio">Calio</option> 
+       <option value="CHTC">CHTC</option>
+       <option value="CHTD">CHTD</option>
+       <option value="CHTR">CHTR</option>
+       <option value="CPK">CPK</option>
+       <option value="CPKN">CPKN</option>
+       <option value="CTN">CTN</option>
+       <option value="Elite">Elite</option>
+       <option value="Estigia">Estigia</option>
+       <option value="Etabloc">Etabloc</option>
+       <option value="Etabloc SYT">Etabloc SYT</option>
+       <option value="Etyachrom">Etyachrom</option>
+       <option value="Etachrom bloc">Etachrom bloc</option>
+       <option value="Etaline">Etaline</option>
+       <option value="Etaline L">Etaline L</option>
+       <option value="Etaline R">Etaline R</option>
+       <option value="Etaline SYT">Etaline SYT</option>
+       <option value="Etaline Z">Etaline Z</option>
+       <option value="Etanorm">Etanorm</option>
+       <option value="Etanorm GPV">Etanorm GPV</option>
+       <option value="Etanorm R">Etanorm R</option>
+       <option value="Etanorm SYT">Etanorm SYT</option>
+       <option value="Etanorm V">Etanorm V</option>
+       <option value="Etaprime">Etaprime</option>
+       <option value="Etaprime bloc">Etaprime bloc</option>
+       <option value="Etaseco">Etaseco</option>
+       <option value="FFS">FFS</option>
+       <option value="HDA">HDA</option>
+       <option value="HDB">HDB</option>
+       <option value="HGC">HGC</option>
+       <option value="HGM">HGM</option>
+       <option value="HGM RO">HGM RO</option>
+       <option value="HPH">HPH</option>
+       <option value="HPKL">HPKL</option>
+       <option value="Hyamat">Hyamat</option>
+       <option value="IL">IL</option>
+       <option value="ILN">ILN</option>
+       <option value="ILNC">ILNC</option>
+       <option value="IN">IN</option>
+       <option value="INVCP">INVCP</option>
+       <option value="KRT">KRT</option>
+       <option value="KV">KV</option>
+       <option value="KWP">KWP</option>
+       <option value="LCV">LCV</option>
+       <option value="MA">MA</option>
+       <option value="Magnochem">Magnochem</option>
+       <option value="Magnochem bloc">Magnochem bloc</option>
+       <option value="MEGA">MEGA</option>
+       <option value="Megabloc">Megabloc</option>
+       <option value="Megachem">Megachem</option>
+       <option value="MegaCPK">MegaCPK</option>
+       <option value="Megaflow">Megaflow</option>
+       <option value="Meganorm">Meganorm</option>
+       <option value="MK / MKY"> MK / MKY</option>
+       <option value="Movi">Movi</option>
+       <option value="Movichrom">Movichrom</option>
+       <option value="Movitec">Movitec</option>
+       <option value="Mult-Eco">Mult-Eco</option>
+       <option value="Multichrom">Multichrom</option>
+       <option value="MultiEco">MultiEco</option>
+       <option value="Multitec">Multitec</option>
+       <option value="Multitec RO">Multitec RO</option>
+       <option value="Multitec V">Multitec V</option>
+       <option value="MZ">MZ</option>
+       <option value="Normabloc">Normabloc</option>
+       <option value="Omega"> Omega</option>
+       <option value="Other (Competitor Pump)">Other (Competitor Pump)</option>
+       <option value="RC3R">RC3R</option>
+       <option value="RDL">RDL</option>
+       <option value="RDLO">RDLO</option>
+       <option value="REQ">REQ</option>
+       <option value="RIO">RIO</option>
+       <option value="Riotherm">Riotherm</option>
+       <option value="RPH">RPH</option>
+       <option value="RPH RO">RPH RO</option>
+       <option value="RPHb">RPHb</option>
+       <option value="RUK">RUK</option>
+       <option value="Salino">Salino</option>
+       <option value="Saltec">Saltec</option>
+       <option value="Secochem">Secochem</option>
+       <option value="Sewabloc">Sewabloc</option>
+       <option value="Sewatec">Sewatec</option>
+       <option value="SEZ">SEZ</option>
+       <option value="SICCA">SICCA</option>
+       <option value="SISTO">SISTO</option>
+       <option value="SNW">SNW</option>
+       <option value="UPA">UPA</option>
+       <option value="VIP">VIP</option>
+       <option value="Vitacast">Vitacast</option>
+       <option value="Vitachrom">Vitachrom</option>
+       <option value="Vitalobe">Vitalobe</option>
+       <option value="Vitaprime">Vitaprime</option>
+       <option value="WK">WK</option>
+       <option value="WKF">WKF</option>
+       <option value="WKL">WKL</option>
+       <option value="WKT">WKT</option>
+       <option value="WKTA">WKTA</option>
+       <option value="WKTB">WKTB</option>
+       <option value="WL">WL</option>
+       <option value="WLN">WLN</option>
+       <option value="YNK">YNK</option>
+       <option value=""></option>
+       </field>
+
+       <field 
+              name="pump_size"
+              type="list"
+              label="Pump Size"
+              >
+       <option value="1">1</option>
+       <option value="2">2</option>
+       <option value="3">3</option>
+       <option value="4">4</option>
+       <option value="5">5</option>
+       <option value="6">6</option>
+       <option value="25">25</option>
+       <option value="32">32</option>
+       <option value="40">40</option>
+       <option value="50">50</option>
+       <option value="65">65</option>
+       <option value="80">80</option>
+       <option value="100">100</option>
+       <option value="125">125</option>
+       <option value="150">150</option>
+       <option value="200">200</option>
+       <option value="250">250</option>
+       <option value="300">300</option>
+       <option value=""></option>
+       </field>
+
+       <field 
+              name="ksb_factory"
+              type="list"
+              label="KSB Factory"
+              >
+       <option value="Argentina">Argentina</option>
+       <option value="Belgium">Belgium</option>
+       <option value="Brazil">Brazil</option>
+       <option value="Bremen">Bremen</option>
+       <option value="Chateauroux">Chateauroux</option>
+       <option value="China">China</option>
+       <option value="Deville">Deville</option>
+       <option value="DP">DP</option>
+       <option value="Frankenthal">Frankenthal</option>
+       <option value="Gennevilliers">Gennevilliers</option>
+       <option value="Halle">Halle</option>
+       <option value="India">India</option>
+       <option value="ITUR">ITUR</option>
+       <option value="La Roche Chalais">La Roche Chalais</option>,
+       <option value="Mexico">Mexico</option>
+       <option value="Multiple Factories">Multiple Factories</option>
+       <option value="Pakistan">Pakistan</option>
+       <option value="Pegnitz">Pegnitz</option>
+       <option value="South Africa">South Africa</option>
+       <option value="Finland">Finland</option>
+       <option value=""></option>
+       </field>
+
+       <field
+              name="gen_description"
+              type="list"
+              label="General Description"
+              >
+       <option value="Back Pull Out Unit">Back Pull Out Unit</option>
+       <option value="Balance Disc">Balance Disc</option>
+       <option value="Balance Disc Seat">Balance Disc Seat</option>
+       <option value="Balance Piston">Balance Piston</option>
+       <option value="Bearing Cover">Bearing Cover</option>
+       <option value="Bearings (anti-friction)">Bearings (anti-friction)</option>
+       <option value="Bearings (radial sleeve - shells)">Bearings (radial sleeve - shells)</option>
+       <option value="Bearings (thrust bearing related parts)">Bearings (thrust bearing related parts)</option>
+       <option value="Casing(s)">Casing(s)</option>
+       <option value="Coupling (spare or parts)">Coupling (spare or parts)</option>
+       <option value="Diffuser(s)">Diffuser(s)</option>
+       <option value="Impeller(s)">Impeller(s)</option>
+       <option value="Instrumentation for HG /HGM">Instrumentation for HG /HGM</option>
+       <option value="Kit 1 (Sealing elements incl mech seal, shaft sleeve)">Kit 1 (Sealing elements incl mech seal, shaft sleeve)</option>
+       <option value="Kit 2 (bearing assembly + Kit 1)">Kit 2 (bearing assembly + Kit 1)</option>
+       <option value="Kit 3 (major overhaul inc., shaft, impeller, wear ring and Kit 1 and 2)">Kit 3 (major overhaul inc., shaft, impeller, wear ring and Kit 1 and 2)</option>
+       <option value="Mech Seal">Mech Seal</option>
+       <option value="Misc (small parts)">Misc (small parts)</option>
+       <option value="Motor">Motor</option>
+       <option value="Replacement Pump (competitor)">Replacement Pump (competitor)</option>
+       <option value="Replacement Pump (KSB)">Replacement Pump (KSB)</option>
+       <option value="Rotating Assembly / Rotor">Rotating Assembly / Rotor </option>
+       <option value="Shaft">Shaft</option>
+       <option value="Shaft Sleeve(s)">Shaft Sleeve(s)</option>
+       <option value="Soft Goods (Gaskers / O'Rings)">Soft Goods (Gaskers / O'Rings)</option>
+       <option value="Throttle Sleeve">Throttle Sleeve</option>
+       <option value="Valves - Parts">Valve - Parts</option>
+       <option value="Valves - Actuator">Valve - Actuator</option>
+       <option value="Valves - Replacement value">Valves - Replacement Value</option>
+       <option value="Large Parts Package - Multiple KSB Pumps">Large Parts Package - Multiple KSB Pumps</option>
+       <option value=""></option>
+
+       </field>
+
+       <field 
+              name="line_items"
+              type="textarea"
+              label="Line Items"
+              />
+
+       <field 
+              name="amount"
+              type="text"
+              label="Amount"
+              required="true"
+              default="0.00"/>
+
+       <field 
+              name="status"
+              type="list"
+              label="Status"
+              required="true">
+       <option value="Cancelled/ Abandoned">Cancelled/ Abandoned</option>
+       <option value="Lost (customer decided for spare pump)">Lost (customer decided for spare pump)</option>
+       <option value="Pending Customer PO">Pending Customer PO</option>
+       <option value="Purchased">Purchased</option>
+       <option value="Sent to Customer">Sent to Customer</option>
+       <option value="Waiting on Customer">Waiting on Customer</option>
+       <option value="Waiting on Factory">Waiting on Factory</option>
+       <option value="Waiting on KSB, Inc.">Waiting on KSB, Inc.</option>
+       <option value=""></option>
+
+       </field>
+
+       
+
+       <field 
+              name="comments"
+              type="textarea"
+              label="Comments"
+              />
+       
+       
+
+       <field 
+              name="cust_po_date"
+              type="calendar"
+              label="Customer PO Date"/>
+       
+       <field 
+              name="cust_po_num"
+              type="text"
+              label="Customer PO #"/>
+       
+       <field 
+              name="po_amount"
+              type="text"
+              label="PO Amount"
+              required="true"
+              default="0.00"/>
+
+       <field 
+              name="co_num"
+              type="text"
+              label="CO #"/>
+
+       <field 
+              name="est_num"
+              type="text"
+              label="Infor Prop #" />
+
+
+</fieldset>
+</form>

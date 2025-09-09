@@ -477,9 +477,9 @@ fieldset {
 
 legend {
   float: left;
+  width: 100%;
   font-size: calc(1.275rem + .3vw);
   line-height: inherit;
-  width: 100%;
   margin-bottom: .5rem;
   padding: 0;
 }
@@ -683,9 +683,9 @@ progress {
 .container, .container-fluid, .container-xxl, .container-xl, .container-lg, .container-md, .container-sm {
   --gutter-x: 2rem;
   --gutter-y: 0;
+  width: 100%;
   padding-right: calc(var(--gutter-x) * .5);
   padding-left: calc(var(--gutter-x) * .5);
-  width: 100%;
   margin-left: auto;
   margin-right: auto;
 }
@@ -740,12 +740,12 @@ progress {
 }
 
 .row > * {
+  width: 100%;
+  max-width: 100%;
   padding-right: calc(var(--gutter-x) * .5);
   padding-left: calc(var(--gutter-x) * .5);
   margin-top: var(--gutter-y);
   flex-shrink: 0;
-  width: 100%;
-  max-width: 100%;
 }
 
 .col {
@@ -2037,8 +2037,8 @@ progress {
 .table-primary {
   --table-color: #000;
   --table-bg: #d4e1f1;
-  --table-border-color: #aab4c1;
-  --table-striped-bg: #c9d6e5;
+  --table-border-color: #aab4c0;
+  --table-striped-bg: #cad6e5;
   --table-striped-color: #000;
   --table-active-bg: #bfcbd9;
   --table-active-color: #000;
@@ -2051,12 +2051,12 @@ progress {
 .table-secondary {
   --table-color: #000;
   --table-bg: #e0e2e4;
-  --table-border-color: #b3b5b6;
-  --table-striped-bg: #d5d7d9;
+  --table-border-color: #b4b5b6;
+  --table-striped-bg: #d5d7d8;
   --table-striped-color: #000;
   --table-active-bg: #cacbcd;
   --table-active-color: #000;
-  --table-hover-bg: #cfd1d3;
+  --table-hover-bg: #d0d1d3;
   --table-hover-color: #000;
   color: var(--table-color);
   border-color: var(--table-border-color);
@@ -2070,7 +2070,7 @@ progress {
   --table-striped-color: #000;
   --table-active-bg: #c4cec7;
   --table-active-color: #000;
-  --table-hover-bg: #cad4cc;
+  --table-hover-bg: #c9d4cc;
   --table-hover-color: #000;
   color: var(--table-color);
   border-color: var(--table-border-color);
@@ -2080,7 +2080,7 @@ progress {
   --table-color: #000;
   --table-bg: #d4e1f1;
   --table-border-color: #aab4c1;
-  --table-striped-bg: #c9d6e5;
+  --table-striped-bg: #cad6e5;
   --table-striped-color: #000;
   --table-active-bg: #bfcbd9;
   --table-active-color: #000;
@@ -2098,7 +2098,7 @@ progress {
   --table-striped-color: #000;
   --table-active-bg: #e3d7c6;
   --table-active-color: #000;
-  --table-hover-bg: #e9ddcc;
+  --table-hover-bg: #e9ddcb;
   --table-hover-color: #000;
   color: var(--table-color);
   border-color: var(--table-border-color);
@@ -2107,7 +2107,7 @@ progress {
 .table-danger {
   --table-color: #000;
   --table-bg: #f3d4d4;
-  --table-border-color: #c2aaaa;
+  --table-border-color: #c3aaa9;
   --table-striped-bg: #e7c9c9;
   --table-striped-color: #000;
   --table-active-bg: #dbbfbf;
@@ -2217,13 +2217,13 @@ progress {
 }
 
 .form-control {
+  width: 100%;
   color: var(--body-color);
   appearance: none;
   background-color: var(--body-bg);
   border: var(--border-width) solid var(--input-border-color);
   border-radius: var(--border-radius);
   background-clip: padding-box;
-  width: 100%;
   padding: .5rem 1rem;
   font-size: 1rem;
   font-weight: 400;
@@ -2276,6 +2276,7 @@ progress {
 }
 
 .form-control::file-selector-button {
+  margin: -.5rem -1rem;
   color: var(--white);
   background-color: var(--tertiary-bg);
   pointer-events: none;
@@ -2283,7 +2284,6 @@ progress {
   border-style: solid;
   border-width: 0;
   border-inline-end-width: var(--border-width);
-  margin: -.5rem -1rem;
   border-radius: 0;
   margin-inline-end: 1rem;
   padding: .5rem 1rem;
@@ -2301,11 +2301,11 @@ progress {
 }
 
 .form-control-plaintext {
+  width: 100%;
   color: var(--body-color);
   border: solid #0000;
   border-width: var(--border-width) 0;
   background-color: #0000;
-  width: 100%;
   margin-bottom: 0;
   padding: .5rem 0;
   line-height: 1.5;
@@ -2360,8 +2360,8 @@ textarea.form-control-lg {
 }
 
 .form-control-color {
-  height: calc(1.5em + 1rem + calc(var(--border-width) * 2));
   width: 3rem;
+  height: calc(1.5em + 1rem + calc(var(--border-width) * 2));
   padding: .5rem;
 }
 
@@ -2389,6 +2389,7 @@ textarea.form-control-lg {
 
 .form-select, .custom-select {
   --form-select-bg-img: url("../images/select-bg.svg?v=5ebba0");
+  width: 100%;
   color: var(--body-color);
   appearance: none;
   background-color: var(--template-bg-light);
@@ -2398,7 +2399,6 @@ textarea.form-control-lg {
   background-repeat: no-repeat;
   background-size: max(100%, 116rem);
   border-radius: 4px;
-  width: 100%;
   padding: .5rem 3rem .5rem 1rem;
   font-size: 1rem;
   font-weight: 400;
@@ -2863,8 +2863,8 @@ textarea.form-control-lg {
 }
 
 .valid-feedback {
-  color: var(--form-valid-color);
   width: 100%;
+  color: var(--form-valid-color);
   margin-top: .25rem;
   font-size: .875em;
   display: none;
@@ -2952,8 +2952,8 @@ textarea.form-control-lg {
 }
 
 .invalid-feedback {
-  color: var(--form-invalid-color);
   width: 100%;
+  color: var(--form-invalid-color);
   margin-top: .25rem;
   font-size: .875em;
   display: none;
@@ -3111,7 +3111,7 @@ textarea.form-control-lg {
   border-color: var(--btn-active-border-color);
 }
 
-.btn-check:checked + .btn:focus-visible, :not(.btn-check) + .btn:active:focus-visible, .btn:first-child:active:focus-visible, .btn.active:focus-visible, .btn.show:focus-visible {
+.btn-check:checked + .btn:focus-visible, :not(.btn-check) + .btn:active:focus-visible, .btn:first-child:active:focus-visible, .btn.active:focus-visible, .btn.show:focus-visible, .btn-check:checked:focus-visible + .btn {
   box-shadow: var(--btn-focus-box-shadow);
 }
 
@@ -3823,14 +3823,15 @@ textarea.form-control-lg {
 }
 
 .dropdown-divider {
+  height: 0;
   margin: var(--dropdown-divider-margin-y) 0;
   border-top: 1px solid var(--dropdown-divider-bg);
   opacity: 1;
-  height: 0;
   overflow: hidden;
 }
 
 .dropdown-item {
+  width: 100%;
   padding: var(--dropdown-item-padding-y) var(--dropdown-item-padding-x);
   clear: both;
   color: var(--dropdown-link-color);
@@ -3839,7 +3840,6 @@ textarea.form-control-lg {
   border-radius: var(--dropdown-item-border-radius, 0);
   background-color: #0000;
   border: 0;
-  width: 100%;
   font-weight: 400;
   display: block;
 }
@@ -4612,7 +4612,7 @@ textarea.form-control-lg {
   --navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
-.card, .com_users.view-user .com-users-methods-list-method, .com_users.view-methods .com-users-methods-list-method {
+.card, .com_users.view-user .com-users-methods-list-method, .com_users.view-methods .com-users-methods-list-method, .com_users.view-captive .com-users-methods-list-method {
   --card-spacer-y: 1rem;
   --card-spacer-x: 1rem;
   --card-title-spacer-y: .5rem;
@@ -4632,6 +4632,7 @@ textarea.form-control-lg {
   --card-bg: var(--card-bg);
   --card-img-overlay-padding: 1rem;
   --card-group-margin: 1rem;
+  min-width: 0;
   height: var(--card-height);
   color: var(--body-color);
   word-wrap: break-word;
@@ -4640,38 +4641,37 @@ textarea.form-control-lg {
   border-radius: var(--card-border-radius);
   background-clip: border-box;
   flex-direction: column;
-  min-width: 0;
   display: flex;
   position: relative;
 }
 
-.card > hr, .com_users.view-user .com-users-methods-list-method > hr, .com_users.view-methods .com-users-methods-list-method > hr {
+.card > hr, .com_users.view-user .com-users-methods-list-method > hr, .com_users.view-methods .com-users-methods-list-method > hr, .com_users.view-captive .com-users-methods-list-method > hr {
   margin-left: 0;
   margin-right: 0;
 }
 
-.card > .list-group, .com_users.view-user .com-users-methods-list-method > .list-group, .com_users.view-methods .com-users-methods-list-method > .list-group {
+.card > .list-group, .com_users.view-user .com-users-methods-list-method > .list-group, .com_users.view-methods .com-users-methods-list-method > .list-group, .com_users.view-captive .com-users-methods-list-method > .list-group {
   border-top: inherit;
   border-bottom: inherit;
 }
 
-.card > .list-group:first-child, .com_users.view-user .com-users-methods-list-method > .list-group:first-child, .com_users.view-methods .com-users-methods-list-method > .list-group:first-child {
+.card > .list-group:first-child, .com_users.view-user .com-users-methods-list-method > .list-group:first-child, .com_users.view-methods .com-users-methods-list-method > .list-group:first-child, .com_users.view-captive .com-users-methods-list-method > .list-group:first-child {
   border-top-left-radius: var(--card-inner-border-radius);
   border-top-right-radius: var(--card-inner-border-radius);
   border-top-width: 0;
 }
 
-.card > .list-group:last-child, .com_users.view-user .com-users-methods-list-method > .list-group:last-child, .com_users.view-methods .com-users-methods-list-method > .list-group:last-child {
+.card > .list-group:last-child, .com_users.view-user .com-users-methods-list-method > .list-group:last-child, .com_users.view-methods .com-users-methods-list-method > .list-group:last-child, .com_users.view-captive .com-users-methods-list-method > .list-group:last-child {
   border-bottom-right-radius: var(--card-inner-border-radius);
   border-bottom-left-radius: var(--card-inner-border-radius);
   border-bottom-width: 0;
 }
 
-.card > .card-header + .list-group, .com_users.view-user .com-users-methods-list-method .card > .com-users-methods-list-method-header + .list-group, .com_users.view-methods .com-users-methods-list-method .card > .com-users-methods-list-method-header + .list-group, .com_users.view-user .com-users-methods-list-method > .card-header + .list-group, .com_users.view-user .com-users-methods-list-method > .com-users-methods-list-method-header + .list-group, .com_users.view-methods .com-users-methods-list-method > .card-header + .list-group, .com_users.view-methods .com-users-methods-list-method > .com-users-methods-list-method-header + .list-group, .card > .list-group + .card-footer, .com_users.view-user .com-users-methods-list-method > .list-group + .card-footer, .com_users.view-methods .com-users-methods-list-method > .list-group + .card-footer {
+.card > .card-header + .list-group, .com_users.view-user .com-users-methods-list-method .card > .com-users-methods-list-method-header + .list-group, .com_users.view-methods .com-users-methods-list-method .card > .com-users-methods-list-method-header + .list-group, .com_users.view-captive .com-users-methods-list-method .card > .com-users-methods-list-method-header + .list-group, .com_users.view-user .com-users-methods-list-method > .card-header + .list-group, .com_users.view-user .com-users-methods-list-method > .com-users-methods-list-method-header + .list-group, .com_users.view-methods .com-users-methods-list-method > .card-header + .list-group, .com_users.view-methods .com-users-methods-list-method > .com-users-methods-list-method-header + .list-group, .com_users.view-captive .com-users-methods-list-method > .card-header + .list-group, .com_users.view-captive .com-users-methods-list-method > .com-users-methods-list-method-header + .list-group, .card > .list-group + .card-footer, .com_users.view-user .com-users-methods-list-method > .list-group + .card-footer, .com_users.view-methods .com-users-methods-list-method > .list-group + .card-footer, .com_users.view-captive .com-users-methods-list-method > .list-group + .card-footer {
   border-top: 0;
 }
 
-.card-body, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-records-container, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-records-container {
+.card-body, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-records-container, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-records-container, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-records-container {
   padding: var(--card-spacer-y) var(--card-spacer-x);
   color: var(--card-color);
   flex: auto;
@@ -4696,7 +4696,7 @@ textarea.form-control-lg {
   margin-left: var(--card-spacer-x);
 }
 
-.card-header, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header {
+.card-header, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header {
   padding: var(--card-cap-padding-y) var(--card-cap-padding-x);
   color: var(--card-cap-color);
   background-color: var(--card-cap-bg);
@@ -4704,7 +4704,7 @@ textarea.form-control-lg {
   margin-bottom: 0;
 }
 
-.card-header:first-child, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header:first-child, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header:first-child {
+.card-header:first-child, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header:first-child, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header:first-child, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header:first-child {
   border-radius: var(--card-inner-border-radius) var(--card-inner-border-radius) 0 0;
 }
 
@@ -4757,7 +4757,7 @@ textarea.form-control-lg {
   border-bottom-left-radius: var(--card-inner-border-radius);
 }
 
-.card-group > .card, .com_users.view-user .card-group > .com-users-methods-list-method, .com_users.view-methods .card-group > .com-users-methods-list-method {
+.card-group > .card, .com_users.view-user .card-group > .com-users-methods-list-method, .com_users.view-methods .card-group > .com-users-methods-list-method, .com_users.view-captive .card-group > .com-users-methods-list-method {
   margin-bottom: var(--card-group-margin);
 }
 
@@ -4767,39 +4767,39 @@ textarea.form-control-lg {
     display: flex;
   }
 
-  .card-group > .card, .com_users.view-user .card-group > .com-users-methods-list-method, .com_users.view-methods .card-group > .com-users-methods-list-method {
+  .card-group > .card, .com_users.view-user .card-group > .com-users-methods-list-method, .com_users.view-methods .card-group > .com-users-methods-list-method, .com_users.view-captive .card-group > .com-users-methods-list-method {
     flex: 1 0;
     margin-bottom: 0;
   }
 
-  .card-group > .card + .card, .com_users.view-user .card-group > .com-users-methods-list-method + .card, .com_users.view-methods .card-group > .com-users-methods-list-method + .card, .com_users.view-user .card-group > .card + .com-users-methods-list-method, .com_users.view-user .card-group > .com-users-methods-list-method + .com-users-methods-list-method, .com_users.view-methods .card-group > .card + .com-users-methods-list-method, .com_users.view-methods .card-group > .com-users-methods-list-method + .com-users-methods-list-method {
+  .card-group > .card + .card, .com_users.view-user .card-group > .com-users-methods-list-method + .card, .com_users.view-methods .card-group > .com-users-methods-list-method + .card, .com_users.view-captive .card-group > .com-users-methods-list-method + .card, .com_users.view-user .card-group > .card + .com-users-methods-list-method, .com_users.view-user .card-group > .com-users-methods-list-method + .com-users-methods-list-method, .com_users.view-methods .card-group > .card + .com-users-methods-list-method, .com_users.view-methods .card-group > .com-users-methods-list-method + .com-users-methods-list-method, .com_users.view-captive .card-group > .card + .com-users-methods-list-method, .com_users.view-captive .card-group > .com-users-methods-list-method + .com-users-methods-list-method {
     border-left: 0;
     margin-left: 0;
   }
 
-  .card-group > .card:not(:last-child), .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child), .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) {
+  .card-group > .card:not(:last-child), .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child), .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child), .com_users.view-captive .card-group > .com-users-methods-list-method:not(:last-child) {
     border-top-right-radius: 0;
     border-bottom-right-radius: 0;
   }
 
-  .card-group > .card:not(:last-child) .card-img-top, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .card-img-top, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .card-img-top, .card-group > .card:not(:last-child) .card-header, .card-group > .card:not(:last-child) .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .card-group > .card:not(:last-child) .com-users-methods-list-method-header, .card-group > .card:not(:last-child) .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .card-group > .card:not(:last-child) .com-users-methods-list-method-header, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .card-header, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .com-users-methods-list-method-header, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .card-header, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .com-users-methods-list-method-header {
+  .card-group > .card:not(:last-child) .card-img-top, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .card-img-top, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .card-img-top, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:last-child) .card-img-top, .card-group > .card:not(:last-child) .card-header, .card-group > .card:not(:last-child) .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .card-group > .card:not(:last-child) .com-users-methods-list-method-header, .card-group > .card:not(:last-child) .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .card-group > .card:not(:last-child) .com-users-methods-list-method-header, .card-group > .card:not(:last-child) .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .card-group > .card:not(:last-child) .com-users-methods-list-method-header, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .card-header, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .com-users-methods-list-method-header, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .card-header, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .com-users-methods-list-method-header, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:last-child) .card-header, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:last-child) .com-users-methods-list-method-header {
     border-top-right-radius: 0;
   }
 
-  .card-group > .card:not(:last-child) .card-img-bottom, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .card-img-bottom, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .card-img-bottom, .card-group > .card:not(:last-child) .card-footer, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .card-footer, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .card-footer {
+  .card-group > .card:not(:last-child) .card-img-bottom, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .card-img-bottom, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .card-img-bottom, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:last-child) .card-img-bottom, .card-group > .card:not(:last-child) .card-footer, .com_users.view-user .card-group > .com-users-methods-list-method:not(:last-child) .card-footer, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:last-child) .card-footer, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:last-child) .card-footer {
     border-bottom-right-radius: 0;
   }
 
-  .card-group > .card:not(:first-child), .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child), .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) {
+  .card-group > .card:not(:first-child), .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child), .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child), .com_users.view-captive .card-group > .com-users-methods-list-method:not(:first-child) {
     border-top-left-radius: 0;
     border-bottom-left-radius: 0;
   }
 
-  .card-group > .card:not(:first-child) .card-img-top, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .card-img-top, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .card-img-top, .card-group > .card:not(:first-child) .card-header, .card-group > .card:not(:first-child) .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .card-group > .card:not(:first-child) .com-users-methods-list-method-header, .card-group > .card:not(:first-child) .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .card-group > .card:not(:first-child) .com-users-methods-list-method-header, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .card-header, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .com-users-methods-list-method-header, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .card-header, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .com-users-methods-list-method-header {
+  .card-group > .card:not(:first-child) .card-img-top, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .card-img-top, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .card-img-top, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:first-child) .card-img-top, .card-group > .card:not(:first-child) .card-header, .card-group > .card:not(:first-child) .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .card-group > .card:not(:first-child) .com-users-methods-list-method-header, .card-group > .card:not(:first-child) .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .card-group > .card:not(:first-child) .com-users-methods-list-method-header, .card-group > .card:not(:first-child) .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .card-group > .card:not(:first-child) .com-users-methods-list-method-header, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .card-header, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .com-users-methods-list-method-header, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .card-header, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .com-users-methods-list-method-header, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:first-child) .card-header, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:first-child) .com-users-methods-list-method-header {
     border-top-left-radius: 0;
   }
 
-  .card-group > .card:not(:first-child) .card-img-bottom, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .card-img-bottom, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .card-img-bottom, .card-group > .card:not(:first-child) .card-footer, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .card-footer, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .card-footer {
+  .card-group > .card:not(:first-child) .card-img-bottom, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .card-img-bottom, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .card-img-bottom, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:first-child) .card-img-bottom, .card-group > .card:not(:first-child) .card-footer, .com_users.view-user .card-group > .com-users-methods-list-method:not(:first-child) .card-footer, .com_users.view-methods .card-group > .com-users-methods-list-method:not(:first-child) .card-footer, .com_users.view-captive .card-group > .com-users-methods-list-method:not(:first-child) .card-footer {
     border-bottom-left-radius: 0;
   }
 }
@@ -4816,12 +4816,11 @@ textarea.form-control-lg {
   --accordion-btn-padding-y: 1rem;
   --accordion-btn-color: var(--body-color);
   --accordion-btn-bg: var(--accordion-bg);
-  --accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+  --accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23212529' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='M2 5L8 11L14 5'/%3e%3c/svg%3e");
   --accordion-btn-icon-width: 1.25rem;
   --accordion-btn-icon-transform: rotate(-180deg);
   --accordion-btn-icon-transition: transform .2s ease-in-out;
-  --accordion-btn-active-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23112a49'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
-  --accordion-btn-focus-border-color: var(--focus);
+  --accordion-btn-active-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='rgb%2816.8, 42, 73.2%29' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='M2 5L8 11L14 5'/%3e%3c/svg%3e");
   --accordion-btn-focus-box-shadow: 0 0 0 .25rem #2a69b740;
   --accordion-body-padding-x: 1.25rem;
   --accordion-body-padding-y: 1rem;
@@ -4830,6 +4829,7 @@ textarea.form-control-lg {
 }
 
 .accordion-button {
+  width: 100%;
   padding: var(--accordion-btn-padding-y) var(--accordion-btn-padding-x);
   color: var(--accordion-btn-color);
   text-align: left;
@@ -4839,7 +4839,6 @@ textarea.form-control-lg {
   border: 0;
   border-radius: 0;
   align-items: center;
-  width: 100%;
   font-size: 1rem;
   display: flex;
   position: relative;
@@ -4886,7 +4885,6 @@ textarea.form-control-lg {
 
 .accordion-button:focus {
   z-index: 3;
-  border-color: var(--accordion-btn-focus-border-color);
   box-shadow: var(--accordion-btn-focus-box-shadow);
   outline: 0;
 }
@@ -4906,7 +4904,7 @@ textarea.form-control-lg {
   border-top-right-radius: var(--accordion-border-radius);
 }
 
-.accordion-item:first-of-type .accordion-button {
+.accordion-item:first-of-type > .accordion-header .accordion-button {
   border-top-left-radius: var(--accordion-inner-border-radius);
   border-top-right-radius: var(--accordion-inner-border-radius);
 }
@@ -4920,12 +4918,12 @@ textarea.form-control-lg {
   border-bottom-left-radius: var(--accordion-border-radius);
 }
 
-.accordion-item:last-of-type .accordion-button.collapsed {
+.accordion-item:last-of-type > .accordion-header .accordion-button.collapsed {
   border-bottom-right-radius: var(--accordion-inner-border-radius);
   border-bottom-left-radius: var(--accordion-inner-border-radius);
 }
 
-.accordion-item:last-of-type .accordion-collapse {
+.accordion-item:last-of-type > .accordion-collapse {
   border-bottom-right-radius: var(--accordion-border-radius);
   border-bottom-left-radius: var(--accordion-border-radius);
 }
@@ -4934,31 +4932,27 @@ textarea.form-control-lg {
   padding: var(--accordion-body-padding-y) var(--accordion-body-padding-x);
 }
 
-.accordion-flush .accordion-collapse {
-  border-width: 0;
-}
-
-.accordion-flush .accordion-item {
+.accordion-flush > .accordion-item {
   border-left: 0;
   border-right: 0;
   border-radius: 0;
 }
 
-.accordion-flush .accordion-item:first-child {
+.accordion-flush > .accordion-item:first-child {
   border-top: 0;
 }
 
-.accordion-flush .accordion-item:last-child {
+.accordion-flush > .accordion-item:last-child {
   border-bottom: 0;
 }
 
-.accordion-flush .accordion-item .accordion-button, .accordion-flush .accordion-item .accordion-button.collapsed {
+.accordion-flush > .accordion-item > .accordion-header .accordion-button, .accordion-flush > .accordion-item > .accordion-header .accordion-button.collapsed, .accordion-flush > .accordion-item > .accordion-collapse {
   border-radius: 0;
 }
 
 [data-bs-theme="dark"] .accordion-button:after {
-  --accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%237fa5d4'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
-  --accordion-btn-active-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%237fa5d4'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+  --accordion-btn-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='rgb%28127.2, 165, 211.8%29'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+  --accordion-btn-active-icon: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='rgb%28127.2, 165, 211.8%29'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
 }
 
 .breadcrumb {
@@ -5333,9 +5327,9 @@ textarea.form-control-lg {
 }
 
 .list-group-item-action {
+  width: 100%;
   color: var(--list-group-action-color);
   text-align: inherit;
-  width: 100%;
 }
 
 .list-group-item-action:hover, .list-group-item-action:focus {
@@ -5721,13 +5715,13 @@ textarea.form-control-lg {
   --btn-close-disabled-opacity: .25;
   --btn-close-white-filter: invert(1) grayscale(100%) brightness(200%);
   box-sizing: content-box;
+  width: 1em;
+  height: 1em;
   color: var(--btn-close-color);
   background: transparent var(--btn-close-bg) center / 1em auto no-repeat;
   opacity: var(--btn-close-opacity);
   border: 0;
   border-radius: .25rem;
-  width: 1em;
-  height: 1em;
   padding: .25em;
 }
 
@@ -5770,6 +5764,7 @@ textarea.form-control-lg {
   --toast-header-bg: rgba(var(--body-bg-rgb), .85);
   --toast-header-border-color: var(--border-color-translucent);
   width: var(--toast-max-width);
+  max-width: 100%;
   font-size: var(--toast-font-size);
   color: var(--toast-color);
   pointer-events: auto;
@@ -5778,7 +5773,6 @@ textarea.form-control-lg {
   box-shadow: var(--toast-box-shadow);
   border-radius: var(--toast-border-radius);
   background-clip: padding-box;
-  max-width: 100%;
 }
 
 .toast.showing {
@@ -5858,9 +5852,9 @@ textarea.form-control-lg {
 }
 
 .modal-dialog {
+  width: auto;
   margin: var(--modal-margin);
   pointer-events: none;
-  width: auto;
   position: relative;
 }
 
@@ -5903,6 +5897,7 @@ textarea.form-control-lg {
 }
 
 .modal-content {
+  width: 100%;
   color: var(--modal-color);
   pointer-events: auto;
   background-color: var(--modal-bg);
@@ -5911,7 +5906,6 @@ textarea.form-control-lg {
   background-clip: padding-box;
   outline: 0;
   flex-direction: column;
-  width: 100%;
   display: flex;
   position: relative;
 }
@@ -5943,7 +5937,6 @@ textarea.form-control-lg {
   border-top-left-radius: var(--modal-inner-border-radius);
   border-top-right-radius: var(--modal-inner-border-radius);
   flex-shrink: 0;
-  justify-content: space-between;
   align-items: center;
   display: flex;
 }
@@ -6704,6 +6697,7 @@ textarea.form-control-lg {
 @media (width <= 575.98px) {
   .offcanvas-sm {
     z-index: var(--offcanvas-zindex);
+    max-width: 100%;
     color: var(--offcanvas-color);
     visibility: hidden;
     background-color: var(--offcanvas-bg);
@@ -6711,7 +6705,6 @@ textarea.form-control-lg {
     background-clip: padding-box;
     outline: 0;
     flex-direction: column;
-    max-width: 100%;
     display: flex;
     position: fixed;
     bottom: 0;
@@ -6792,6 +6785,7 @@ textarea.form-control-lg {
 @media (width <= 767.98px) {
   .offcanvas-md {
     z-index: var(--offcanvas-zindex);
+    max-width: 100%;
     color: var(--offcanvas-color);
     visibility: hidden;
     background-color: var(--offcanvas-bg);
@@ -6799,7 +6793,6 @@ textarea.form-control-lg {
     background-clip: padding-box;
     outline: 0;
     flex-direction: column;
-    max-width: 100%;
     display: flex;
     position: fixed;
     bottom: 0;
@@ -6880,6 +6873,7 @@ textarea.form-control-lg {
 @media (width <= 991.98px) {
   .offcanvas-lg {
     z-index: var(--offcanvas-zindex);
+    max-width: 100%;
     color: var(--offcanvas-color);
     visibility: hidden;
     background-color: var(--offcanvas-bg);
@@ -6887,7 +6881,6 @@ textarea.form-control-lg {
     background-clip: padding-box;
     outline: 0;
     flex-direction: column;
-    max-width: 100%;
     display: flex;
     position: fixed;
     bottom: 0;
@@ -6968,6 +6961,7 @@ textarea.form-control-lg {
 @media (width <= 1199.98px) {
   .offcanvas-xl {
     z-index: var(--offcanvas-zindex);
+    max-width: 100%;
     color: var(--offcanvas-color);
     visibility: hidden;
     background-color: var(--offcanvas-bg);
@@ -6975,7 +6969,6 @@ textarea.form-control-lg {
     background-clip: padding-box;
     outline: 0;
     flex-direction: column;
-    max-width: 100%;
     display: flex;
     position: fixed;
     bottom: 0;
@@ -7056,6 +7049,7 @@ textarea.form-control-lg {
 @media (width <= 1399.98px) {
   .offcanvas-xxl {
     z-index: var(--offcanvas-zindex);
+    max-width: 100%;
     color: var(--offcanvas-color);
     visibility: hidden;
     background-color: var(--offcanvas-bg);
@@ -7063,7 +7057,6 @@ textarea.form-control-lg {
     background-clip: padding-box;
     outline: 0;
     flex-direction: column;
-    max-width: 100%;
     display: flex;
     position: fixed;
     bottom: 0;
@@ -7143,6 +7136,7 @@ textarea.form-control-lg {
 
 .offcanvas {
   z-index: var(--offcanvas-zindex);
+  max-width: 100%;
   color: var(--offcanvas-color);
   visibility: hidden;
   background-color: var(--offcanvas-bg);
@@ -7150,7 +7144,6 @@ textarea.form-control-lg {
   background-clip: padding-box;
   outline: 0;
   flex-direction: column;
-  max-width: 100%;
   display: flex;
   position: fixed;
   bottom: 0;
@@ -7225,16 +7218,13 @@ textarea.form-control-lg {
 
 .offcanvas-header {
   padding: var(--offcanvas-padding-y) var(--offcanvas-padding-x);
-  justify-content: space-between;
   align-items: center;
   display: flex;
 }
 
 .offcanvas-header .btn-close {
   padding: calc(var(--offcanvas-padding-y) * .5) calc(var(--offcanvas-padding-x) * .5);
-  margin-top: calc(-.5 * var(--offcanvas-padding-y));
-  margin-right: calc(-.5 * var(--offcanvas-padding-x));
-  margin-bottom: calc(-.5 * var(--offcanvas-padding-y));
+  margin: calc(-.5 * var(--offcanvas-padding-y)) calc(-.5 * var(--offcanvas-padding-x)) calc(-.5 * var(--offcanvas-padding-y)) auto;
 }
 
 .offcanvas-title {
@@ -7834,7 +7824,7 @@ textarea.form-control-lg {
   display: table-cell !important;
 }
 
-.d-flex, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header {
+.d-flex, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header {
   display: flex !important;
 }
 
@@ -8027,7 +8017,7 @@ textarea.form-control-lg {
   border-color: rgba(var(--primary-rgb), var(--border-opacity)) !important;
 }
 
-.border-secondary, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active {
+.border-secondary, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active {
   --border-opacity: 1;
   border-color: rgba(var(--secondary-rgb), var(--border-opacity)) !important;
 }
@@ -8226,7 +8216,7 @@ textarea.form-control-lg {
   flex-direction: row !important;
 }
 
-.flex-column, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title {
+.flex-column, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title {
   flex-direction: column !important;
 }
 
@@ -8242,7 +8232,7 @@ textarea.form-control-lg {
   flex-grow: 0 !important;
 }
 
-.flex-grow-1, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title {
+.flex-grow-1, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title {
   flex-grow: 1 !important;
 }
 
@@ -8254,7 +8244,7 @@ textarea.form-control-lg {
   flex-shrink: 1 !important;
 }
 
-.flex-wrap, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header {
+.flex-wrap, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header {
   flex-wrap: wrap !important;
 }
 
@@ -8298,7 +8288,7 @@ textarea.form-control-lg {
   align-items: flex-end !important;
 }
 
-.align-items-center, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header {
+.align-items-center, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header {
   align-items: center !important;
 }
 
@@ -8390,7 +8380,7 @@ textarea.form-control-lg {
   order: 6 !important;
 }
 
-.m-0, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
+.m-0, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
   margin: 0 !important;
 }
 
@@ -8423,7 +8413,7 @@ textarea.form-control-lg {
   margin-right: 0 !important;
 }
 
-.mx-1, .com_users.view-user .com-users-methods-list-method, .com_users.view-methods .com-users-methods-list-method {
+.mx-1, .com_users.view-user .com-users-methods-list-method, .com_users.view-methods .com-users-methods-list-method, .com_users.view-captive .com-users-methods-list-method {
   margin-left: .25rem !important;
   margin-right: .25rem !important;
 }
@@ -8458,7 +8448,7 @@ textarea.form-control-lg {
   margin-bottom: 0 !important;
 }
 
-.my-1, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-info {
+.my-1, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-info {
   margin-top: .25rem !important;
   margin-bottom: .25rem !important;
 }
@@ -8500,7 +8490,7 @@ textarea.form-control-lg {
   margin-top: .5rem !important;
 }
 
-.mt-3, .com_users.view-user .com-users-methods-list-method, .com_users.view-methods .com-users-methods-list-method {
+.mt-3, .com_users.view-user .com-users-methods-list-method, .com_users.view-methods .com-users-methods-list-method, .com_users.view-captive .com-users-methods-list-method {
   margin-top: 1rem !important;
 }
 
@@ -8560,7 +8550,7 @@ textarea.form-control-lg {
   margin-bottom: 1rem !important;
 }
 
-.mb-4, .com_users.view-user .com-users-methods-list-method, .com_users.view-methods .com-users-methods-list-method {
+.mb-4, .com_users.view-user .com-users-methods-list-method, .com_users.view-methods .com-users-methods-list-method, .com_users.view-captive .com-users-methods-list-method {
   margin-bottom: 1.5rem !important;
 }
 
@@ -8600,7 +8590,7 @@ textarea.form-control-lg {
   margin-left: auto !important;
 }
 
-.p-0, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
+.p-0, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
   padding: 0 !important;
 }
 
@@ -8639,7 +8629,7 @@ textarea.form-control-lg {
   padding-right: .5rem !important;
 }
 
-.px-3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image {
+.px-3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-image {
   padding-left: 1rem !important;
   padding-right: 1rem !important;
 }
@@ -8688,7 +8678,7 @@ textarea.form-control-lg {
   padding-top: 0 !important;
 }
 
-.pt-1, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image {
+.pt-1, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-image {
   padding-top: .25rem !important;
 }
 
@@ -8736,11 +8726,11 @@ textarea.form-control-lg {
   padding-bottom: 0 !important;
 }
 
-.pb-1, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-info {
+.pb-1, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-info {
   padding-bottom: .25rem !important;
 }
 
-.pb-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image {
+.pb-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-image {
   padding-bottom: .5rem !important;
 }
 
@@ -8788,11 +8778,11 @@ textarea.form-control-lg {
   gap: .25rem !important;
 }
 
-.gap-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header {
+.gap-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header {
   gap: .5rem !important;
 }
 
-.gap-3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
+.gap-3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
   gap: 1rem !important;
 }
 
@@ -8860,7 +8850,7 @@ textarea.form-control-lg {
   font-size: calc(1.29rem + .48vw) !important;
 }
 
-.fs-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
+.fs-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
   font-size: calc(1.275rem + .3vw) !important;
 }
 
@@ -9036,7 +9026,7 @@ textarea.form-control-lg {
   color: rgba(var(--black-rgb), var(--text-opacity)) !important;
 }
 
-.text-white, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3 {
+.text-white, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3 {
   --text-opacity: 1;
   color: rgba(var(--white-rgb), var(--text-opacity)) !important;
 }
@@ -9046,7 +9036,7 @@ textarea.form-control-lg {
   color: rgba(var(--body-color-rgb), var(--text-opacity)) !important;
 }
 
-.text-muted, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-info {
+.text-muted, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-info {
   --text-opacity: 1;
   color: var(--secondary-color) !important;
 }
@@ -9245,7 +9235,7 @@ textarea.form-control-lg {
   background-color: rgba(var(--primary-rgb), var(--bg-opacity)) !important;
 }
 
-.bg-secondary, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header {
+.bg-secondary, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header {
   --bg-opacity: 1;
   background-color: rgba(var(--secondary-rgb), var(--bg-opacity)) !important;
 }
@@ -9408,7 +9398,7 @@ textarea.form-control-lg {
   border-radius: var(--border-radius-sm) !important;
 }
 
-.rounded-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image {
+.rounded-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-image {
   border-radius: var(--border-radius) !important;
 }
 
@@ -13265,7 +13255,7 @@ textarea.form-control-lg {
     font-size: 1.65rem !important;
   }
 
-  .fs-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
+  .fs-2, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title .h3 {
     font-size: 1.5rem !important;
   }
 }
@@ -13621,12 +13611,12 @@ a[target="_blank"]:before {
 }
 
 @media (width <= 575.98px) {
-  #wrapper.d-flex, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-user .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-user .com-users-methods-list-method #wrapper.com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method #wrapper.com-users-methods-list-method-header {
+  #wrapper.d-flex, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-user .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-captive .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-user .com-users-methods-list-method #wrapper.com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method #wrapper.com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method #wrapper.com-users-methods-list-method-header {
     display: block !important;
   }
 }
 
-.text-muted, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-info {
+.text-muted, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-info, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-info {
   color: var(--text-muted-color);
   opacity: .7;
 }
@@ -13728,7 +13718,7 @@ span.minicolors-swatch-color {
   }
 }
 
-.badge.bg-secondary:hover, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .badge.com-users-methods-list-method-header:hover, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .badge.com-users-methods-list-method-header:hover {
+.badge.bg-secondary:hover, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .badge.com-users-methods-list-method-header:hover, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .badge.com-users-methods-list-method-header:hover, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .badge.com-users-methods-list-method-header:hover {
   color: #fff;
 }
 
@@ -13830,7 +13820,7 @@ span.minicolors-swatch-color {
   border: var(--btn-info-border);
 }
 
-.card-columns .card, .card-columns .com_users.view-user .com-users-methods-list-method, .com_users.view-user .card-columns .com-users-methods-list-method, .card-columns .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .card-columns .com-users-methods-list-method {
+.card-columns .card, .card-columns .com_users.view-user .com-users-methods-list-method, .com_users.view-user .card-columns .com-users-methods-list-method, .card-columns .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .card-columns .com-users-methods-list-method, .card-columns .com_users.view-captive .com-users-methods-list-method, .com_users.view-captive .card-columns .com-users-methods-list-method {
   margin-bottom: 1rem;
 }
 
@@ -13842,18 +13832,18 @@ span.minicolors-swatch-color {
     column-gap: 1.25rem;
   }
 
-  .card-columns .card, .card-columns .com_users.view-user .com-users-methods-list-method, .com_users.view-user .card-columns .com-users-methods-list-method, .card-columns .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .card-columns .com-users-methods-list-method {
+  .card-columns .card, .card-columns .com_users.view-user .com-users-methods-list-method, .com_users.view-user .card-columns .com-users-methods-list-method, .card-columns .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .card-columns .com-users-methods-list-method, .card-columns .com_users.view-captive .com-users-methods-list-method, .com_users.view-captive .card-columns .com-users-methods-list-method {
     width: 100%;
     display: inline-block;
   }
 }
 
-.content .card, .content .com_users.view-user .com-users-methods-list-method, .com_users.view-user .content .com-users-methods-list-method, .content .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .content .com-users-methods-list-method {
+.content .card, .content .com_users.view-user .com-users-methods-list-method, .com_users.view-user .content .com-users-methods-list-method, .content .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .content .com-users-methods-list-method, .content .com_users.view-captive .com-users-methods-list-method, .com_users.view-captive .content .com-users-methods-list-method {
   background: var(--card-body-bg);
   box-shadow: var(--atum-box-shadow);
 }
 
-.content .card-header, .content .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .content .com-users-methods-list-method-header, .content .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .content .com-users-methods-list-method-header {
+.content .card-header, .content .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .content .com-users-methods-list-method-header, .content .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .content .com-users-methods-list-method-header, .content .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .content .com-users-methods-list-method-header {
   color: var(--card-header-color);
   background-color: var(--card-bg);
   align-items: center;
@@ -13862,11 +13852,11 @@ span.minicolors-swatch-color {
   display: flex;
 }
 
-.content .card-header a, .content .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-user .com-users-methods-list-method .content .com-users-methods-list-method-header a, .content .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-methods .com-users-methods-list-method .content .com-users-methods-list-method-header a {
+.content .card-header a, .content .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-user .com-users-methods-list-method .content .com-users-methods-list-method-header a, .content .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-methods .com-users-methods-list-method .content .com-users-methods-list-method-header a, .content .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-captive .com-users-methods-list-method .content .com-users-methods-list-method-header a {
   font-weight: normal;
 }
 
-.content .card-header > [class^="icon-"], .content .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header > [class^="icon-"], .com_users.view-user .com-users-methods-list-method .content .com-users-methods-list-method-header > [class^="icon-"], .content .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header > [class^="icon-"], .com_users.view-methods .com-users-methods-list-method .content .com-users-methods-list-method-header > [class^="icon-"], .content .card-header > img, .content .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header > img, .com_users.view-user .com-users-methods-list-method .content .com-users-methods-list-method-header > img, .content .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header > img, .com_users.view-methods .com-users-methods-list-method .content .com-users-methods-list-method-header > img {
+.content .card-header > [class^="icon-"], .content .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header > [class^="icon-"], .com_users.view-user .com-users-methods-list-method .content .com-users-methods-list-method-header > [class^="icon-"], .content .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header > [class^="icon-"], .com_users.view-methods .com-users-methods-list-method .content .com-users-methods-list-method-header > [class^="icon-"], .content .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header > [class^="icon-"], .com_users.view-captive .com-users-methods-list-method .content .com-users-methods-list-method-header > [class^="icon-"], .content .card-header > img, .content .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header > img, .com_users.view-user .com-users-methods-list-method .content .com-users-methods-list-method-header > img, .content .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header > img, .com_users.view-methods .com-users-methods-list-method .content .com-users-methods-list-method-header > img, .content .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header > img, .com_users.view-captive .com-users-methods-list-method .content .com-users-methods-list-method-header > img {
   margin-inline-end: .5rem;
 }
 
@@ -13891,7 +13881,7 @@ span.minicolors-swatch-color {
 
 .form-select[multiple] option:checked, [multiple].custom-select option:checked {
   color: var(--template-text-light);
-  background-color: var(--template-bg-dark) !important;
+  background-color: var(--template-contrast) !important;
 }
 
 .form-select.form-select-success, .form-select-success.custom-select, .form-select.custom-select-success, .custom-select-success.custom-select {
@@ -13938,7 +13928,7 @@ span.minicolors-swatch-color {
   border: 1px solid #ffffff1a;
 }
 
-.accordion .card-header, .accordion .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .accordion .com-users-methods-list-method-header, .accordion .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .accordion .com-users-methods-list-method-header {
+.accordion .card-header, .accordion .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .accordion .com-users-methods-list-method-header, .accordion .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .accordion .com-users-methods-list-method-header, .accordion .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .accordion .com-users-methods-list-method-header {
   font-size: .9286rem;
   font-weight: 700;
   line-height: 1.2;
@@ -13956,8 +13946,8 @@ span.minicolors-swatch-color {
 
 .btn-group .dropdown-menu {
   background: var(--body-bg);
-  box-shadow: var(--dropdown-box-shadow);
   min-width: 100%;
+  box-shadow: var(--dropdown-box-shadow);
 }
 
 .btn-group .dropdown-menu joomla-toolbar-button {
@@ -14817,11 +14807,7 @@ label.valid {
   position: absolute;
 }
 
-.filter-search-bar__description {
-  bottom: 100%;
-}
-
-.container-popup .filter-search-bar__description {
+.filter-search-bar__description, .container-popup .filter-search-bar__description {
   top: 100%;
   bottom: auto;
 }
@@ -14927,10 +14913,10 @@ div.subform-repeatable-group > .btn-toolbar .btn.group-move-down {
 }
 
 .tbody-icon .icon-checkedout, .tbody-icon .icon-lock, .tbody-icon .fa-lock {
-  color: var(--icon-checkedout-color);
-  border: 0;
   width: auto;
   height: auto;
+  color: var(--icon-checkedout-color);
+  border: 0;
   font-size: 1.2rem;
   line-height: 1rem;
 }
@@ -14967,19 +14953,19 @@ iframe {
 }
 
 .options-form {
+  width: 100%;
   color: var(--options-form-color);
   background: var(--options-form-bg);
   border: var(--options-form-border);
-  width: 100%;
   margin-bottom: 1rem;
   padding: 1vw 2vw;
 }
 
 .options-form > legend {
   float: none;
+  width: auto;
   color: var(--options-form-legend-color);
   background-color: var(--options-form-legend-bg);
-  width: auto;
   padding: 0 1rem;
   font-weight: 700;
 }
@@ -15004,12 +14990,12 @@ iframe {
 }
 
 .view-login .login, .task-logout .login {
+  width: 100%;
+  max-width: 25rem;
   color: var(--template-text-dark);
   background: var(--body-bg);
   box-shadow: var(--login-box-shadow);
   border-radius: 10px;
-  width: 100%;
-  max-width: 25rem;
   margin: 1rem;
   padding: 30px;
 }
@@ -15062,16 +15048,16 @@ iframe {
 }
 
 .view-login .form-group .form-control-feedback, .task-logout .form-group .form-control-feedback {
-  text-align: end;
   inset-inline-end: 0;
+  text-align: end;
   font-size: .75rem;
   position: absolute;
   bottom: -1.5rem;
 }
 
 .view-login .form-group .form-control-hint, .task-logout .form-group .form-control-hint {
-  text-align: end;
   top: .1rem;
+  text-align: end;
   font-size: .75rem;
   position: absolute;
   inset-inline-end: 0;
@@ -15129,34 +15115,34 @@ iframe {
   font-size: .875rem;
 }
 
-.view-login .sidebar-wrapper .card-header, .view-login .sidebar-wrapper .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .view-login .sidebar-wrapper .com-users-methods-list-method-header, .view-login .sidebar-wrapper .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .view-login .sidebar-wrapper .com-users-methods-list-method-header, .task-logout .sidebar-wrapper .card-header, .task-logout .sidebar-wrapper .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .task-logout .sidebar-wrapper .com-users-methods-list-method-header, .task-logout .sidebar-wrapper .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .task-logout .sidebar-wrapper .com-users-methods-list-method-header {
+.view-login .sidebar-wrapper .card-header, .view-login .sidebar-wrapper .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .view-login .sidebar-wrapper .com-users-methods-list-method-header, .view-login .sidebar-wrapper .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .view-login .sidebar-wrapper .com-users-methods-list-method-header, .view-login .sidebar-wrapper .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .view-login .sidebar-wrapper .com-users-methods-list-method-header, .task-logout .sidebar-wrapper .card-header, .task-logout .sidebar-wrapper .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .task-logout .sidebar-wrapper .com-users-methods-list-method-header, .task-logout .sidebar-wrapper .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .task-logout .sidebar-wrapper .com-users-methods-list-method-header, .task-logout .sidebar-wrapper .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .task-logout .sidebar-wrapper .com-users-methods-list-method-header {
   color: #fff;
   font-size: 1.125rem;
 }
 
-.view-login .sidebar-wrapper [data-bs-theme="dark"] .card-header, .view-login .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .view-login .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header, .view-login .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .view-login .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header, .task-logout .sidebar-wrapper [data-bs-theme="dark"] .card-header, .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header, .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header {
+.view-login .sidebar-wrapper [data-bs-theme="dark"] .card-header, .view-login .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .view-login .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header, .view-login .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .view-login .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header, .view-login .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .view-login .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header, .task-logout .sidebar-wrapper [data-bs-theme="dark"] .card-header, .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header, .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header, .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .task-logout .sidebar-wrapper [data-bs-theme="dark"] .com-users-methods-list-method-header {
   background: none;
 }
 
 .view-login #sidebar, .task-logout #sidebar {
   --body-color: var(--template-text-light);
+  width: 100%;
   color: var(--template-text-light);
   text-align: center;
   align-self: flex-end;
-  width: 100%;
   font-size: .875rem;
 }
 
-.view-login #sidebar .card, .view-login #sidebar .com_users.view-user .com-users-methods-list-method, .com_users.view-user .view-login #sidebar .com-users-methods-list-method, .view-login #sidebar .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .view-login #sidebar .com-users-methods-list-method, .task-logout #sidebar .card, .task-logout #sidebar .com_users.view-user .com-users-methods-list-method, .com_users.view-user .task-logout #sidebar .com-users-methods-list-method, .task-logout #sidebar .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .task-logout #sidebar .com-users-methods-list-method {
+.view-login #sidebar .card, .view-login #sidebar .com_users.view-user .com-users-methods-list-method, .com_users.view-user .view-login #sidebar .com-users-methods-list-method, .view-login #sidebar .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .view-login #sidebar .com-users-methods-list-method, .view-login #sidebar .com_users.view-captive .com-users-methods-list-method, .com_users.view-captive .view-login #sidebar .com-users-methods-list-method, .task-logout #sidebar .card, .task-logout #sidebar .com_users.view-user .com-users-methods-list-method, .com_users.view-user .task-logout #sidebar .com-users-methods-list-method, .task-logout #sidebar .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .task-logout #sidebar .com-users-methods-list-method, .task-logout #sidebar .com_users.view-captive .com-users-methods-list-method, .com_users.view-captive .task-logout #sidebar .com-users-methods-list-method {
   box-shadow: none;
   background: #0000001a;
 }
 
-.view-login #sidebar .card .module-body, .view-login #sidebar .com_users.view-user .com-users-methods-list-method .module-body, .com_users.view-user .view-login #sidebar .com-users-methods-list-method .module-body, .view-login #sidebar .com_users.view-methods .com-users-methods-list-method .module-body, .com_users.view-methods .view-login #sidebar .com-users-methods-list-method .module-body, .task-logout #sidebar .card .module-body, .task-logout #sidebar .com_users.view-user .com-users-methods-list-method .module-body, .com_users.view-user .task-logout #sidebar .com-users-methods-list-method .module-body, .task-logout #sidebar .com_users.view-methods .com-users-methods-list-method .module-body, .com_users.view-methods .task-logout #sidebar .com-users-methods-list-method .module-body {
+.view-login #sidebar .card .module-body, .view-login #sidebar .com_users.view-user .com-users-methods-list-method .module-body, .com_users.view-user .view-login #sidebar .com-users-methods-list-method .module-body, .view-login #sidebar .com_users.view-methods .com-users-methods-list-method .module-body, .com_users.view-methods .view-login #sidebar .com-users-methods-list-method .module-body, .view-login #sidebar .com_users.view-captive .com-users-methods-list-method .module-body, .com_users.view-captive .view-login #sidebar .com-users-methods-list-method .module-body, .task-logout #sidebar .card .module-body, .task-logout #sidebar .com_users.view-user .com-users-methods-list-method .module-body, .com_users.view-user .task-logout #sidebar .com-users-methods-list-method .module-body, .task-logout #sidebar .com_users.view-methods .com-users-methods-list-method .module-body, .com_users.view-methods .task-logout #sidebar .com-users-methods-list-method .module-body, .task-logout #sidebar .com_users.view-captive .com-users-methods-list-method .module-body, .com_users.view-captive .task-logout #sidebar .com-users-methods-list-method .module-body {
   padding: .75rem 1.25rem;
 }
 
-.view-login #sidebar [data-bs-theme="dark"] .card, .view-login #sidebar [data-bs-theme="dark"] .com_users.view-user .com-users-methods-list-method, .com_users.view-user .view-login #sidebar [data-bs-theme="dark"] .com-users-methods-list-method, .view-login #sidebar [data-bs-theme="dark"] .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .view-login #sidebar [data-bs-theme="dark"] .com-users-methods-list-method, .task-logout #sidebar [data-bs-theme="dark"] .card, .task-logout #sidebar [data-bs-theme="dark"] .com_users.view-user .com-users-methods-list-method, .com_users.view-user .task-logout #sidebar [data-bs-theme="dark"] .com-users-methods-list-method, .task-logout #sidebar [data-bs-theme="dark"] .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .task-logout #sidebar [data-bs-theme="dark"] .com-users-methods-list-method {
+.view-login #sidebar [data-bs-theme="dark"] .card, .view-login #sidebar [data-bs-theme="dark"] .com_users.view-user .com-users-methods-list-method, .com_users.view-user .view-login #sidebar [data-bs-theme="dark"] .com-users-methods-list-method, .view-login #sidebar [data-bs-theme="dark"] .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .view-login #sidebar [data-bs-theme="dark"] .com-users-methods-list-method, .view-login #sidebar [data-bs-theme="dark"] .com_users.view-captive .com-users-methods-list-method, .com_users.view-captive .view-login #sidebar [data-bs-theme="dark"] .com-users-methods-list-method, .task-logout #sidebar [data-bs-theme="dark"] .card, .task-logout #sidebar [data-bs-theme="dark"] .com_users.view-user .com-users-methods-list-method, .com_users.view-user .task-logout #sidebar [data-bs-theme="dark"] .com-users-methods-list-method, .task-logout #sidebar [data-bs-theme="dark"] .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods .task-logout #sidebar [data-bs-theme="dark"] .com-users-methods-list-method, .task-logout #sidebar [data-bs-theme="dark"] .com_users.view-captive .com-users-methods-list-method, .com_users.view-captive .task-logout #sidebar [data-bs-theme="dark"] .com-users-methods-list-method {
   background: #0006;
 }
 
@@ -15222,7 +15208,7 @@ label {
 }
 
 @media (width <= 767.98px) {
-  .view-login #wrapper.d-flex, .view-login .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .view-login h3#wrapper, .view-login .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .view-login #wrapper.h3, .view-login .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .view-login h3#wrapper, .view-login .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .view-login #wrapper.h3, .view-login .com_users.view-user .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-user .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-title, .view-login .com_users.view-methods .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-title, .view-login .com_users.view-user .com-users-methods-list-method #wrapper.com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-header, .view-login .com_users.view-methods .com-users-methods-list-method #wrapper.com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-header {
+  .view-login #wrapper.d-flex, .view-login .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .view-login h3#wrapper, .view-login .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-title .view-login #wrapper.h3, .view-login .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .view-login h3#wrapper, .view-login .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-title .view-login #wrapper.h3, .view-login .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title h3#wrapper, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title .view-login h3#wrapper, .view-login .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title #wrapper.h3, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-title .view-login #wrapper.h3, .view-login .com_users.view-user .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-user .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-title, .view-login .com_users.view-methods .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-methods .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-title, .view-login .com_users.view-captive .com-users-methods-list-method #wrapper.com-users-methods-list-method-title, .com_users.view-captive .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-title, .view-login .com_users.view-user .com-users-methods-list-method #wrapper.com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-header, .view-login .com_users.view-methods .com-users-methods-list-method #wrapper.com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-header, .view-login .com_users.view-captive .com-users-methods-list-method #wrapper.com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .view-login #wrapper.com-users-methods-list-method-header {
     display: flex !important;
   }
 
@@ -15232,7 +15218,7 @@ label {
 }
 
 .view-login .invalid .form-control-feedback {
-  color: var(--danger);
+  color: var(--danger-text);
 }
 
 .login_message {
@@ -15380,11 +15366,11 @@ label {
 
 joomla-dialog dialog {
   border: 1px solid var(--border-color-translucent);
-  box-shadow: var(--modal-joomla-dialog-box-shadow);
-  border-radius: .3rem;
   width: 96vw;
   max-width: 1700px;
   height: 96vh;
+  box-shadow: var(--modal-joomla-dialog-box-shadow);
+  border-radius: .3rem;
   padding: 0;
 }
 
@@ -15668,8 +15654,8 @@ joomla-dialog.loaded .joomla-dialog-body {
 }
 
 .quick-icons .quickicon a .quickicon-icon {
-  color: var(--icon-color);
   margin-top: .5rem;
+  color: var(--icon-color);
   margin-inline-start: .2rem;
 }
 
@@ -15813,8 +15799,12 @@ joomla-dialog.loaded .joomla-dialog-body {
   color: var(--body-color) !important;
 }
 
+[data-bs-theme="dark"] .shepherd-element, [data-bs-theme="dark"] .shepherd-arrow:before {
+  background-color: #2f4156 !important;
+}
+
 [data-bs-theme="dark"] .shepherd-has-title .shepherd-content .shepherd-header, [data-bs-theme="dark"] .shepherd-element.shepherd-has-title[data-popper-placement^="bottom"] > .shepherd-arrow:before {
-  background-color: #000 !important;
+  background-color: #222f3e !important;
 }
 
 [data-bs-theme="dark"] .shepherd-has-title .shepherd-content .shepherd-cancel-icon {
@@ -15839,8 +15829,8 @@ joomla-dialog.loaded .joomla-dialog-body {
 .sidebar-wrapper {
   z-index: 1010;
   background-color: var(--sidebarwrapper-bg);
-  box-shadow: var(--atum-box-shadow);
   min-height: calc(100vh - 66px);
+  box-shadow: var(--atum-box-shadow);
   overflow: hidden;
 }
 
@@ -15962,7 +15952,7 @@ joomla-dialog.loaded .joomla-dialog-body {
 }
 
 .main-nav .has-arrow:after {
-  content: "";
+  content: "" ;
   justify-content: center;
   align-items: center;
   width: 2rem;
@@ -16132,7 +16122,7 @@ joomla-dialog.loaded .joomla-dialog-body {
 }
 
 .sidebar-nav li a:before {
-  content: "";
+  content: "" ;
   margin-inline-end: .5rem;
   font-family: "Font Awesome 6 Free";
   font-weight: 900;
@@ -16166,12 +16156,12 @@ joomla-dialog.loaded .joomla-dialog-body {
 
 .subhead {
   z-index: 1000;
+  width: auto;
+  min-height: 43px;
   color: var(--atum-subhead-color);
   background: var(--atum-subhead-bg);
   background-image: var(--atum-subhead-bg-img);
   box-shadow: var(--atum-box-shadow);
-  width: auto;
-  min-height: 43px;
   padding: 8px 1rem;
   position: sticky;
   top: 0;
@@ -16414,9 +16404,9 @@ joomla-dialog.loaded .joomla-dialog-body {
 }
 
 .treeselect li:before {
+  top: 14px;
   content: "";
   background-color: var(--treeselect-line-color);
-  top: 14px;
   width: 10px;
   height: 1px;
   margin: auto;
@@ -16425,10 +16415,10 @@ joomla-dialog.loaded .joomla-dialog-body {
 }
 
 .treeselect li:after {
-  content: "";
-  background-color: var(--treeselect-line-color);
   top: 0;
   bottom: 0;
+  content: "";
+  background-color: var(--treeselect-line-color);
   width: 1px;
   height: 100%;
   position: absolute;
@@ -16448,7 +16438,7 @@ joomla-dialog.loaded .joomla-dialog-body {
 }
 
 .treeselect .treeselect-toggle {
-  color: var(--atum-btn-bg);
+  color: var(--template-link-color);
   text-align: center;
   cursor: pointer;
   margin-right: .1rem;
@@ -16834,9 +16824,9 @@ joomla-editor-codemirror.fullscreen .cm-editor {
 }
 
 .com_content.layout-edit joomla-tab #attrib-basic[active] .form-group, .com_content.layout-edit joomla-tab #editor[active] .form-group {
+  max-width: 50%;
   box-shadow: none;
   flex: 0 0 50%;
-  max-width: 50%;
 }
 
 .com_content.layout-edit joomla-tab #attrib-basic[active] .form-group:first-child, .com_content.layout-edit joomla-tab #attrib-basic[active] .form-group:nth-child(19), .com_content.layout-edit joomla-tab #editor[active] .form-group:first-child, .com_content.layout-edit joomla-tab #editor[active] .form-group:nth-child(19), .com_content.layout-edit joomla-tab #attrib-basic[active] .field-spacer, .com_content.layout-edit joomla-tab #editor[active] .field-spacer {
@@ -16848,30 +16838,30 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   margin-top: 2rem;
 }
 
-.com_cpanel .card p:last-child, .com_cpanel .com_users.view-user .com-users-methods-list-method p:last-child, .com_users.view-user .com_cpanel .com-users-methods-list-method p:last-child, .com_cpanel .com_users.view-methods .com-users-methods-list-method p:last-child, .com_users.view-methods .com_cpanel .com-users-methods-list-method p:last-child {
+.com_cpanel .card p:last-child, .com_cpanel .com_users.view-user .com-users-methods-list-method p:last-child, .com_users.view-user .com_cpanel .com-users-methods-list-method p:last-child, .com_cpanel .com_users.view-methods .com-users-methods-list-method p:last-child, .com_users.view-methods .com_cpanel .com-users-methods-list-method p:last-child, .com_cpanel .com_users.view-captive .com-users-methods-list-method p:last-child, .com_users.view-captive .com_cpanel .com-users-methods-list-method p:last-child {
   margin-bottom: 0;
 }
 
-.com_cpanel .card .list-group, .com_cpanel .com_users.view-user .com-users-methods-list-method .list-group, .com_users.view-user .com_cpanel .com-users-methods-list-method .list-group, .com_cpanel .com_users.view-methods .com-users-methods-list-method .list-group, .com_users.view-methods .com_cpanel .com-users-methods-list-method .list-group, .com_cpanel .card .table, .com_cpanel .com_users.view-user .com-users-methods-list-method .table, .com_users.view-user .com_cpanel .com-users-methods-list-method .table, .com_cpanel .com_users.view-methods .com-users-methods-list-method .table, .com_users.view-methods .com_cpanel .com-users-methods-list-method .table {
+.com_cpanel .card .list-group, .com_cpanel .com_users.view-user .com-users-methods-list-method .list-group, .com_users.view-user .com_cpanel .com-users-methods-list-method .list-group, .com_cpanel .com_users.view-methods .com-users-methods-list-method .list-group, .com_users.view-methods .com_cpanel .com-users-methods-list-method .list-group, .com_cpanel .com_users.view-captive .com-users-methods-list-method .list-group, .com_users.view-captive .com_cpanel .com-users-methods-list-method .list-group, .com_cpanel .card .table, .com_cpanel .com_users.view-user .com-users-methods-list-method .table, .com_users.view-user .com_cpanel .com-users-methods-list-method .table, .com_cpanel .com_users.view-methods .com-users-methods-list-method .table, .com_users.view-methods .com_cpanel .com-users-methods-list-method .table, .com_cpanel .com_users.view-captive .com-users-methods-list-method .table, .com_users.view-captive .com_cpanel .com-users-methods-list-method .table {
   margin-bottom: unset;
   border-top: 1px solid var(--border-color);
   padding: 0;
 }
 
-.com_cpanel .card-header, .com_cpanel .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header, .com_cpanel .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header {
+.com_cpanel .card-header, .com_cpanel .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-user .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header, .com_cpanel .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header, .com_cpanel .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header {
   --card-bg: var(--card-bg);
 }
 
-.com_cpanel .card-header a, .com_cpanel .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-user .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header a, .com_cpanel .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-methods .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header a {
+.com_cpanel .card-header a, .com_cpanel .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-user .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header a, .com_cpanel .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-methods .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header a, .com_cpanel .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header a, .com_users.view-captive .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header a {
   font-weight: normal;
 }
 
-.com_cpanel .card-header .btn, .com_cpanel .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header .btn, .com_users.view-user .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header .btn, .com_cpanel .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header .btn, .com_users.view-methods .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header .btn {
+.com_cpanel .card-header .btn, .com_cpanel .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-header .btn, .com_users.view-user .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header .btn, .com_cpanel .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-header .btn, .com_users.view-methods .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header .btn, .com_cpanel .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-header .btn, .com_users.view-captive .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-header .btn {
   margin-top: .25em;
   margin-bottom: .25em;
 }
 
-.com_cpanel .card-body, .com_cpanel .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-records-container, .com_users.view-user .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-records-container, .com_cpanel .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-records-container, .com_users.view-methods .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-records-container {
+.com_cpanel .card-body, .com_cpanel .com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-records-container, .com_users.view-user .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-records-container, .com_cpanel .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-records-container, .com_users.view-methods .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-records-container, .com_cpanel .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-records-container, .com_users.view-captive .com-users-methods-list-method .com_cpanel .com-users-methods-list-method-records-container {
   background-color: var(--card-body-bg);
   border-bottom-right-radius: .25rem;
   border-bottom-left-radius: .25rem;
@@ -16890,6 +16880,8 @@ joomla-editor-codemirror.fullscreen .cm-editor {
 }
 
 .com_cpanel .cpanel-add-module {
+  width: 100%;
+  min-height: 130px;
   color: var(--template-quickicon-color);
   background-color: var(--body-bg);
   border: 1px solid var(--body-bg);
@@ -16897,8 +16889,6 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   flex-direction: column;
   justify-content: flex-end;
   align-items: flex-start;
-  width: 100%;
-  min-height: 130px;
   padding: 0 1rem;
   font-size: .875rem;
   font-weight: 700;
@@ -17011,17 +17001,17 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   padding-inline-start: 1rem;
 }
 
-[data-bs-theme="dark"] .com_cpanel .card, [data-bs-theme="dark"] .com_cpanel .com_users.view-user .com-users-methods-list-method, .com_users.view-user [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method, [data-bs-theme="dark"] .com_cpanel .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method {
+[data-bs-theme="dark"] .com_cpanel .card, [data-bs-theme="dark"] .com_cpanel .com_users.view-user .com-users-methods-list-method, .com_users.view-user [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method, [data-bs-theme="dark"] .com_cpanel .com_users.view-methods .com-users-methods-list-method, .com_users.view-methods [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method, [data-bs-theme="dark"] .com_cpanel .com_users.view-captive .com-users-methods-list-method, .com_users.view-captive [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method {
   border: 1px solid #ffffff1a;
   box-shadow: 1px 1px 2px #0000001a;
 }
 
-[data-bs-theme="dark"] .com_cpanel .card .list-group-item:last-child, [data-bs-theme="dark"] .com_cpanel .com_users.view-user .com-users-methods-list-method .list-group-item:last-child, .com_users.view-user [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:last-child, [data-bs-theme="dark"] .com_cpanel .com_users.view-methods .com-users-methods-list-method .list-group-item:last-child, .com_users.view-methods [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:last-child {
+[data-bs-theme="dark"] .com_cpanel .card .list-group-item:last-child, [data-bs-theme="dark"] .com_cpanel .com_users.view-user .com-users-methods-list-method .list-group-item:last-child, .com_users.view-user [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:last-child, [data-bs-theme="dark"] .com_cpanel .com_users.view-methods .com-users-methods-list-method .list-group-item:last-child, .com_users.view-methods [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:last-child, [data-bs-theme="dark"] .com_cpanel .com_users.view-captive .com-users-methods-list-method .list-group-item:last-child, .com_users.view-captive [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:last-child {
   border-bottom-right-radius: var(--border-radius);
   border-bottom-left-radius: var(--border-radius);
 }
 
-[data-bs-theme="dark"] .com_cpanel .card .list-group-item:hover, [data-bs-theme="dark"] .com_cpanel .com_users.view-user .com-users-methods-list-method .list-group-item:hover, .com_users.view-user [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:hover, [data-bs-theme="dark"] .com_cpanel .com_users.view-methods .com-users-methods-list-method .list-group-item:hover, .com_users.view-methods [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:hover {
+[data-bs-theme="dark"] .com_cpanel .card .list-group-item:hover, [data-bs-theme="dark"] .com_cpanel .com_users.view-user .com-users-methods-list-method .list-group-item:hover, .com_users.view-user [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:hover, [data-bs-theme="dark"] .com_cpanel .com_users.view-methods .com-users-methods-list-method .list-group-item:hover, .com_users.view-methods [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:hover, [data-bs-theme="dark"] .com_cpanel .com_users.view-captive .com-users-methods-list-method .list-group-item:hover, .com_users.view-captive [data-bs-theme="dark"] .com_cpanel .com-users-methods-list-method .list-group-item:hover {
   background: #0000001a;
 }
 
@@ -17401,15 +17391,15 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   max-width: 100%;
 }
 
-.com_users.view-user #com-users-methods-reset-container, .com_users.view-methods #com-users-methods-reset-container {
+.com_users.view-user #com-users-methods-reset-container, .com_users.view-methods #com-users-methods-reset-container, .com_users.view-captive #com-users-methods-reset-container {
   background-color: var(--users-methods-reset-cont-bg);
 }
 
-.com_users.view-user .com-users-methods-list-method:not(.com-users-methods-list-method-active) .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method:not(.com-users-methods-list-method-active) .com-users-methods-list-method-header {
+.com_users.view-user .com-users-methods-list-method:not(.com-users-methods-list-method-active) .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method:not(.com-users-methods-list-method-active) .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method:not(.com-users-methods-list-method-active) .com-users-methods-list-method-header {
   background-color: var(--users-method-header-inact-bg);
 }
 
-.com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image {
+.com_users.view-user .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-methods .com-users-methods-list-method .com-users-methods-list-method-image, .com_users.view-captive .com-users-methods-list-method .com-users-methods-list-method-image {
   background-color: var(--users-method-image);
 }
 
@@ -17417,7 +17407,11 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   margin-inline-start: 2rem;
 }
 
-[data-bs-theme="dark"] .com-apps-container .grid-container .card:hover, [data-bs-theme="dark"] .com-apps-container .grid-container .com_users.view-user .com-users-methods-list-method:hover, .com_users.view-user [data-bs-theme="dark"] .com-apps-container .grid-container .com-users-methods-list-method:hover, [data-bs-theme="dark"] .com-apps-container .grid-container .com_users.view-methods .com-users-methods-list-method:hover, .com_users.view-methods [data-bs-theme="dark"] .com-apps-container .grid-container .com-users-methods-list-method:hover, [data-bs-theme="dark"] .com-apps-container .list-container .list-group-item:hover {
+.com_users.view-user table thead th {
+  color: var(--bs-body-color);
+}
+
+[data-bs-theme="dark"] .com-apps-container .grid-container .card:hover, [data-bs-theme="dark"] .com-apps-container .grid-container .com_users.view-user .com-users-methods-list-method:hover, .com_users.view-user [data-bs-theme="dark"] .com-apps-container .grid-container .com-users-methods-list-method:hover, [data-bs-theme="dark"] .com-apps-container .grid-container .com_users.view-methods .com-users-methods-list-method:hover, .com_users.view-methods [data-bs-theme="dark"] .com-apps-container .grid-container .com-users-methods-list-method:hover, [data-bs-theme="dark"] .com-apps-container .grid-container .com_users.view-captive .com-users-methods-list-method:hover, .com_users.view-captive [data-bs-theme="dark"] .com-apps-container .grid-container .com-users-methods-list-method:hover, [data-bs-theme="dark"] .com-apps-container .list-container .list-group-item:hover {
   background-color: var(--gray-800);
 }
 
@@ -17737,8 +17731,8 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   --atum-calendar-disabled-color: #999;
   --atum-calendar-disabled-bg: #fff;
   --atum-calendar-select-bg: var(--template-bg-light);
-  --atum-calendar-select-bg-url: url("../../images/select-bg.svg?v=172471");
-  --atum-calendar-select-bg-url-rtl: url("../../images/select-bg-rtl.svg?v=172471");
+  --atum-calendar-select-bg-url: url("../../images/select-bg.svg?v=175120");
+  --atum-calendar-select-bg-url-rtl: url("../../images/select-bg-rtl.svg?v=175120");
   --permissions-sliders-oddCol-bg: var(--template-bg-light);
   --respTable-border-bottom: 1em solid var(--template-bg-dark-80);
   --treeselect-line-color: hsl(var(--hue), 40%, 93%);
@@ -18084,8 +18078,8 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   --atum-calendar-disabled-color: #4b4b4b;
   --atum-calendar-disabled-bg: #00000080;
   --atum-calendar-select-bg: #007db0;
-  --atum-calendar-select-bg-url: url("../../images/select-bg-dark.svg?v=172471");
-  --atum-calendar-select-bg-url-rtl: url("../../images/select-bg-dark-rtl.svg?v=172471");
+  --atum-calendar-select-bg-url: url("../../images/select-bg-dark.svg?v=175120");
+  --atum-calendar-select-bg-url-rtl: url("../../images/select-bg-dark-rtl.svg?v=175120");
   --permissions-sliders-oddCol-bg: var(--template-bg-dark);
   --respTable-border-bottom: 1em solid #007db0;
   --treeselect-line-color: #fff6;
@@ -18118,7 +18112,7 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   border-color: var(--primary) !important;
 }
 
-.border-secondary, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header {
+.border-secondary, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header {
   border-color: var(--secondary) !important;
 }
 
@@ -18186,7 +18180,7 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   color: var(--black) !important;
 }
 
-.text-white, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header {
+.text-white, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title h3, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-title .h3, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header {
   color: var(--white) !important;
 }
 
@@ -18198,7 +18192,7 @@ joomla-editor-codemirror.fullscreen .cm-editor {
   background-color: var(--primary) !important;
 }
 
-.bg-secondary, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header {
+.bg-secondary, .com_users.view-user .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-methods .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header, .com_users.view-captive .com-users-methods-list-method.com-users-methods-list-method-active .com-users-methods-list-method-header {
   background-color: var(--secondary) !important;
 }
 

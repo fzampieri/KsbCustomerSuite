@@ -6,6 +6,7 @@ import { keymap, createFromTextarea, EditorState } from 'codemirror';
  * @license    GNU General Public License version 2 or later; see LICENSE.txt
  */
 
+
 /**
  * Codemirror Decorator for JoomlaEditor
  */
@@ -104,9 +105,7 @@ class CodemirrorEditor extends HTMLElement {
 
       // Relocate BS modals, to resolve z-index issue in full screen
       this.bsModals = this.querySelectorAll('.joomla-modal.modal');
-      this.bsModals.forEach(modal => {
-        document.body.appendChild(modal);
-      });
+      this.bsModals.forEach(modal => document.body.appendChild(modal));
     }
 
     // Create and register the Editor
@@ -129,9 +128,7 @@ class CodemirrorEditor extends HTMLElement {
 
     // Restore modals
     if (this.bsModals && this.bsModals.length) {
-      this.bsModals.forEach(modal => {
-        this.appendChild(modal);
-      });
+      this.bsModals.forEach(modal => this.appendChild(modal));
     }
   }
 }

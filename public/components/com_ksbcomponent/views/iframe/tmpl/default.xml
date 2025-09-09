@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="IFrame">
+        <message>
+            Show an iframe to another KSB service
+        </message>
+    </layout>
+    <fields name="request">
+        <fieldset name="request">
+            <field
+                    name="url"
+                    type="text"
+                    label="URL"
+                    description="URL to iframe to"
+                    default="">
+            </field>
+        </fieldset>
+    </fields>
+
+</metadata>

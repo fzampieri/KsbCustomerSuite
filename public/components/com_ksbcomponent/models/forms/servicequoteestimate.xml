@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+
+<fieldset name="rates_update_info">
+    <!-- <field name="rate_type"
+        type = "text"
+        label = "Rate Type"
+        class="inputbox80"/> -->
+    
+    <field name="rate_reg"
+        type="number"
+        label="Regular Rate"
+        class="inputbox80"/>
+    
+    <field name="rate_ot"
+        type="number"
+        label="Overtime Rate"
+        class="inputbox80"/>
+    
+    <field name="rate_prem"
+        type="number"
+        label="Premium Rate"
+        class="inputbox80"/>
+
+    <field name="rate_holdover"
+        type="number"
+        label="Holdover Rate"
+        class="inputbox80"/>
+
+    <field name="rate_per_diem"
+        type="number"
+        label="Per Diem Rate"
+        class="inputbox80"/>
+
+    <field name="rate_travel_lodge"
+        type="number"
+        label="Travel and Lodge Rate"
+        class="inputbox80"/>
+
+    <field name = "rate_mileage"
+        type="number"
+        label="Mileage Rate"
+        class="inputbox80"/>
+
+    <field name = "rate_vib_equip"
+        type="number"
+        label="Vibration Equipment Rate Day One"
+        class="inputbox80"/>
+    
+    <field name="rate_las_equip"
+        type="number"
+        label="Laser Equipment Rate Day One"
+        class="inputbox80"/>
+
+    <field name = "rate_vib_equip_2"
+        type="number"
+        label="Vibration Equipment Rate Day Two+"
+        class="inputbox80"/>
+    
+    <field name="rate_las_equip_2"
+        type="number"
+        label="Laser Equipment Rate Day Two+"
+        class="inputbox80"/>
+
+    <field name="rate_report"
+        type="number"
+        label="Report Rate"
+        class="inputbox80"/>
+
+    <field name="is_use_rates_only"
+        type="list"
+        label="Is US Only Rate"
+        class="inputbox80">
+    <option value=""></option>
+    <option value="1">Yes</option>
+    <option value="0">No</option>
+    </field>
+</fieldset>
+
+<fieldset name="customer_info">
+
+    <field name = "poc"
+        type ="text"
+        label ="Contact Name"
+        class="inputbox"/>
+
+    <field name ="end_user"
+        type="text"
+        label = "Company Name"
+        class="inputbox"/>
+    
+    <field name ="state_province"
+        type="list"
+        label = "State"
+        class="inputbox80">
+       <option value=""></option>
+       <option value= "AL">AL </option>
+       <option value= "AK">AK </option>
+       <option value= "AZ">AZ </option>
+       <option value= "AR">AR </option>
+       <option value= "CA">CA </option>
+       <option value= "CO">CO </option>
+       <option value= "CT">CT </option>
+       <option value= "DE">DE </option>
+       <option value= "DC">DC </option>
+       <option value= "FL">FL </option>
+       <option value= "GA">GA </option>
+       <option value= "HI">HI </option>
+       <option value= "ID">ID</option>
+       <option value= "IL">IL</option>
+       <option value= "IN">IN</option>
+       <option value= "IA">IA</option>
+       <option value= "KS">KS</option>
+       <option value= "KY">KY</option>
+       <option value= "LA">LA</option>
+       <option value= "ME">ME</option>
+       <option value= "MD">MD</option>
+       <option value= "MA">MA</option>
+       <option value= "MI">MI</option>
+       <option value= "MN">MN</option>
+       <option value= "MS">MS</option>
+       <option value= "MO">MO</option>
+       <option value= "MT">MT</option>
+       <option value= "NE">NE</option>
+       <option value= "NV">NV</option>
+       <option value= "NH">NH </option>
+       <option value= "NJ">NJ</option>
+       <option value= "NM">NM</option>
+       <option value= "NY">NY </option>
+       <option value= "NC">NC</option>
+       <option value= "ND">ND </option>
+       <option value= "OH">OH </option>
+       <option value= "OK">OK</option>
+       <option value= "OR">OR </option>
+       <option value= "PA">PA</option>
+       <option value= "PR">PR</option>
+       <option value= "RI">RI</option>
+       <option value= "SC">SC</option>
+       <option value= "SD">SD </option>
+       <option value= "TN">TN</option>
+       <option value= "TX">TX </option>
+       <option value= "UT">UT</option>
+       <option value= "VT">VT</option>
+       <option value= "VA">VA</option>
+       <option value= "WA">WA </option>
+       <option value= "WV">WV</option>
+       <option value= "WI">WI</option>
+       <option value= "WY">WY</option>
+       <option value= "BAHAMAS">BAHAMAS</option>
+    </field>
+    
+    <field name = "location"
+        type="text"
+        label ="Location"
+        class="inputbox80"/>
+    
+    <field name="market"
+        type="text"
+        label="Market"
+        class="inputbox"/>
+    
+    <field name ="country"
+        type="list"
+        label = "Country"
+        class="inputbox80">
+       <option value=""></option>
+       <option value= "USA">USA </option>
+       <option value= "BAHAMAS">BAHAMAS </option>
+    </field>
+      
+</fieldset>
+
+<fieldset name="service_info">
+
+    <field name="team_loc"
+        type="text"
+        label="Team Location"
+        class="inputbox80"
+        readonly="true"/>
+
+    <field name="ksb_id"
+        type="text"
+        label="KSB ID"
+        class="inputbox80"/>
+    
+    <field name="estimate_num"
+        type="text"
+        label="FS Quote Estimate No"
+        class="inputbox80"/>
+    
+    <field name="date"
+        type="calendar"
+        label="Date"
+        class="inputbox80"/>
+    
+    <field name="ksb_entity"
+        type="text"
+        label="KSB Entity"
+        class="inputbox80"/>
+
+    <field name="product"
+        type="text"
+        label="Product"
+        class="inputbox"/>
+    
+    <field name="plant"
+        type="text"
+        label="Plant"
+        class="inputbox80"/>
+    
+    <field name="service"
+        type="text"
+        label = "Service"
+        class="inputbox"/>
+
+    <field name="won_status"
+        type="list"
+        label="Status"
+        class="inputbox80">
+    <option value=""></option>
+    <option value="1">Won</option>
+    <option value="0">Loss</option>
+    </field>
+    
+    <field name="cust_po"
+        type="text"
+        label="Cust PO #"
+        class="inputbox80"/>
+
+    <field name="rate_type"
+        type="list"
+        label="Rate Type"
+        class="inputbox80">
+       <option value=""></option>
+       <option value="international">International</option>
+       <option value="WWW">WWW</option>
+       <option value="tech_domestic">Technician Domestic</option>
+       <option value="domestic">Domestic</option>
+    </field>
+
+    <field name = "num_days_visiting"
+        type="number"
+        label=" Estimated # of days for service call"
+        class="inputbox80"/>
+    
+    <field name = "num_visits"
+        type="number"
+        label="Visit"
+        class="inputbox80"/>
+    
+    <field name = "days"
+        type="text"
+        label="Days"
+        class="inputbox80"/>
+    
+    <field name="hours"
+        type="number"
+        label="Hours"
+        default="0"
+        placeholder = "0"
+        class="inputbox80"/>
+
+    <field name="concept_1"
+        type="list"
+        label="Concept"
+        class="inputbox">
+        <option value ="travel_to_reg">Supervision Services @ Regular Rate (Travel To)</option>
+        <option value ="travel_to_ot">Supervision Services @ Overtime Rate (Travel To)</option>
+        <option value ="travel_to_prem">Supervision Services @ Premium Rate (Travel To) </option>
+        
+        <option value ="lbr_reg">Supervision Services @ Regular Rate (Labor)</option>
+        <option value ="lbr_ot">Supervision Services @ Overtime Rate (Labor)</option>
+        <option value ="lbr_prem">Supervision Services @ Premium Rate (Labor) </option>
+                
+        <option value ="travel_from_reg">Supervision Services @ Regular Rate (Travel From)</option>
+        <option value ="travel_from_ot">Supervision Services @ Overtime Rate (Travel From)</option>
+        <option value ="travel_from_prem">Supervision Services @ Premium Rate (Travel From) </option>
+
+        <option value ="rate_vib_equip">Vibration Equipment Day One</option>
+        <option value ="rate_vib_equip_2">Vibration Equipment Additional Days </option>
+        <option value ="rate_las_equip">Laser Alignment Equipment Day One </option>
+        <option value ="rate_las_equip_2">Laser Alignment Equipment Additional Days </option>
+    </field>
+
+    <field name="total_hrs"
+        type="number"
+        label="Total Hours"
+        class="inputbox80 total_hrs"
+        default="0"
+        readonly="true"/>
+
+    <field name="rate_1"
+        type="number"
+        label="Rate"
+        class="inputbox80"
+        default="0"
+        readonly="true"/>
+    
+    <field name ="total"
+        type="number" 
+        label = "Total"
+        class="inputbox80 total"
+        default="0"/>
+
+    <field name="expenses_num_visits"
+        type="number"
+        label="Expense Visits"
+        class="inputbox80"
+        default="0" />
+    
+    <field name="expenses_reason"
+        type="text"
+        label="Expenses"
+        class="inputbox80"/>
+    
+    <field name = "expenses"
+        type="number"
+        label = "Additional Expenses"
+        class="inputbox80"
+        default="0"/>
+
+    <field name ="price"
+        type="number"
+        label="Grand Total"
+        class="inputbox80"
+        default="0"/>
+    
+    <field name="reason_for_visit"
+        type="textarea"
+        rows="4"
+        label = "Reason For Visit"
+        class="inputbox"/>
+
+    
+</fieldset>
+</form>

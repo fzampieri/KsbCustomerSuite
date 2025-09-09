@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<DataExchange>
+	<Schema>
+		<DataItem ItemTag="Data">
+			<DataList ListRef="{AW}" ListItemRef="[]" ListTag="ArrayOfQuoteDetail"
+				  ListItemCondition="ISPRICE">
+				<DataItem ItemTag="quotedetail">
+					<DataValue ValueRef="{$Self.Name}" ValueTag="description"/>
+					<DataValue ValueRef="{$Self.Price}" ValueTag="priceperunit"/>
+					<DataValue ValueRef="{$Self.Quantity}" ValueTag="quantity"/>
+					<DataValue ValueRef="{$Self.Discount}" ValueTag="manualdiscountamount"/>
+					<DataValue ValueRef="{$Self.PosNo}" ValueTag="vsx_posno"/>
+				</DataItem>
+			</DataList>
+		</DataItem>
+	</Schema>
+	<Data>
+		<ApplicationRange>VSX.Wastewater.SewageLifting</ApplicationRange>
+		<ApplicationSeries>SLU</ApplicationSeries>
+		<ProductSelectionSeries>SLU</ProductSelectionSeries>
+		<ProductSelectionFrequency>50</ProductSelectionFrequency>
+		<ProductSelectionSuppl>VSX</ProductSelectionSuppl>
+	</Data>
+	<ProcessingParameter>
+		<id>{D34D44AD-36D0-DC11-AA32-0003FF33509E}</id>
+		<orglcid>1033</orglcid>
+		<orgname>MicrosoftCRM</orgname>
+		<type>1</type>
+		<typename>account</typename>
+		<userlcid>1031</userlcid>
+		<Startoption>S4P_DirectSelection</Startoption>
+		<CrmCancelUrl>http://192.168.0.240:5556/Spaix.aspx</CrmCancelUrl>
+		<CrmReDirUrl>http://192.168.0.240:5556/SpaixCrm.aspx?XML=</CrmReDirUrl>
+		<WRITECEF>1</WRITECEF>
+		<WRITEPDF>2</WRITEPDF>
+		<INCLUDEDS>1</INCLUDEDS>
+	</ProcessingParameter>
+</DataExchange>
+
+

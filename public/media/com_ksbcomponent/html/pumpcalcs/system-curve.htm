@@ -1,0 +1,907 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>TDHR</title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+<style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+<!-- Link script file to the HTML document in the header -->
+<script language=JavaScript src="calculator.js"></script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+<style>
+#example1 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+#example2 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+</style>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Ronnie T. Moore, Editor -->
+<!-- Web Site:  The JavaScript Source -->
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- Begin
+function showRemote() {
+self.name = "main"; // names current window as "main"
+var windowprops = "toolbar=1,location=1,directories=1,status=1, " +
+"menubar=1,scrollbars=1";
+OpenWindow = window.open("remote-control.html", "remote", windowprops); // opens remote control
+}
+//  End -->
+</script>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Donnie Brewer (brewsky@home.com) -->
+<!-- Web Site:  http://www.brewskynet.com/javatest/popup.html -->
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- Begin
+function ViewData(user,ValueShow) {
+var mousex = window.event.x;        // mouse location capture event
+var mousey = window.event.y;        // mouse location capture event
+user.style.visibility = ValueShow;  // show or hide respective Example
+user.style.left = mousex + 5;       // place popup at the mouse X (left) location
+user.style.top = mousey;            // place popup at the mouse Y (top) location
+}
+//  End -->
+</script>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+<!-- tdhpsi = Math.round(head / 2.31 * specgr * 10) / 10; -->
+<!-- Begin
+ function calculate()
+{
+flow = window.document.form1.flow.value;
+no_pumps = window.document.form1.no_pumps.value;
+statichead = window.document.form1.statichead.value;
+cmax = window.document.form1.cmax.value;
+cmin = window.document.form1.cmin.value;
+dsl = window.document.form1.dsl.value;
+dsl2 = window.document.form1.dsl2.value;
+lsl = window.document.form1.lsl.value;
+lsl2 = window.document.form1.lsl2.value;
+qtyother1 = window.document.form1.qtyother1.value;
+fother1 = window.document.form1.fother1.value;
+increaser = window.document.form1.increaser.value;
+fincreaser = window.document.form1.fincreaser.value;
+inletqty = window.document.form1.inletqty.value;
+cinlet = window.document.form1.cinlet.value;
+qtycv = window.document.form1.qtycv.value;
+cvsl = window.document.form1.cvsl.value;
+qtyvsl = window.document.form1.qtyvsl.value;
+valvesl = window.document.form1.vsl.value;
+qtyelbow = window.document.form1.qtyelbow.value;
+ellsl = window.document.form1.ellsl.value;
+qtyother = window.document.form1.qtyother.value;
+fother = window.document.form1.fother.value;
+qtybranch = window.document.form1.qtybranch.value;
+cbranch = window.document.form1.cbranch.value;
+dmf = window.document.form1.mfdiameter.value;
+mflen = window.document.form1.mflen.value;
+qtyvmf = window.document.form1.qtyvmf.value;
+cvmf = window.document.form1.cvmf.value;
+qtyelbowmf = window.document.form1.qtyelbowmf.value;
+ellmf = window.document.form1.ellmf.value;
+qtyothermf = window.document.form1.qtyothermf.value;
+fothermf = window.document.form1.fothermf.value;
+discharge = window.document.form1.discharge.value;
+cdisch = window.document.form1.cdisch.value;
+staticmin = window.document.form1.staticheadmin.value;
+
+		/** Station Losses **/
+pumpflow = flow / no_pumps;
+vsl = pumpflow / 15850.32 / (dsl * dsl * 3.141592654 / 4 * 0.0254 * 0.0254);     /** m/s **/
+vheadsl = Math.pow (vsl , 2) / ( 2 * 9.80665 );  /** m **/
+area = Math.round (100 *(dsl * dsl * 3.141592654 / 4 * 0.0254 * 0.0254) * 3.28083 * 3.28083 * 144) /100; /** sqinch **/
+vslshow = Math.round ( 1000 * vsl * 3.28083) /1000; /** f/s **/
+vheadslshow = Math.round ( 1000 * vheadsl * 3.28083) /1000;     /** ft **/
+if ( vslshow < 8.5) 
+{
+note = "Vertical Pipe? Velocity too low for Sewage. Recommended Velocity: v > 8.5 ft/s";
+}
+else 
+note = ""
+
+
+vsl2 = pumpflow / 15850.32 / (dsl2 * dsl2 * 3.141592654 / 4 * 0.0254 * 0.0254) * 3.28083;     /** ft/s **/
+vheadsl2 = Math.pow (vsl2 , 2) / ( 2 * 9.80665 );  /** m **/
+area = Math.round (100 *(dsl2 * dsl2 * 3.141592654 / 4 * 0.0254 * 0.0254) * 3.28083 * 3.28083 * 144) /100; /** sqinch **/
+
+
+
+
+
+
+/** Station Losses  - Inlet + Velocity Head**/
+inletloss = (inletqty * cinlet * vheadsl + vheadsl) * 3.28;
+/** Station Losses  - Pipe**/
+hdslmax = 0.002083 * lsl * Math.pow ( 100 / cmax , 1.85) * Math.pow ( pumpflow , 1.85) / Math.pow ( dsl , 4.8655);
+hdslmin = 0.002083 * lsl * Math.pow ( 100 / cmin , 1.85) * Math.pow ( pumpflow , 1.85) / Math.pow ( dsl , 4.8655);
+/** Station Losses  - Other1**/
+lossotherssl1 = qtyother1 * fother1 * vheadsl * 3.28083;
+/** Station Losses  - Increaser**/
+
+if ( dsl < dsl2) 
+{
+lossincreaser = increaser * fincreaser * vheadsl * 3.28083;
+}
+else 
+lossincreaser = 0;
+
+/** Pipe Losses 2**/
+hdslmax2 = 0.002083 * lsl2 * Math.pow ( 100 / cmax , 1.85) * Math.pow ( pumpflow , 1.85) / Math.pow ( dsl2 , 4.8655);
+hdslmin2 = 0.002083 * lsl2 * Math.pow ( 100 / cmin , 1.85) * Math.pow ( pumpflow , 1.85) / Math.pow ( dsl2 , 4.8655);
+/** Station Losses  - Check Valve**/
+losscvsl = qtycv * cvsl * vheadsl2 * 3.28083;
+/** Station Losses  - Valve**/
+lossvsl = qtyvsl * valvesl * vheadsl2  * 3.28083;
+/** Station Losses  - Elbow**/
+lossellsl = qtyelbow * ellsl * vheadsl2 * 3.28083;
+/** Station Losses  - Other**/
+lossotherssl = qtyother * fother * vheadsl2 * 3.28083;
+branchloss = qtybranch * cbranch * vheadsl2 * 3.28083;
+sltotalmax = inletloss + hdslmax + lossotherssl1 + lossincreaser + hdslmax2 + losscvsl + lossvsl + lossellsl + lossotherssl + branchloss;
+sltotalmin = inletloss + hdslmin + lossotherssl1 + lossincreaser + hdslmin2 + losscvsl + lossvsl + lossellsl + lossotherssl + branchloss;
+		/** Main Force Losses **/
+vmf = flow / 15850.32 / (dmf * dmf * 3.141592654 / 4 * 0.0254 * 0.0254); /** ft/s **/
+vheadmf = Math.pow (vmf , 2) / ( 2 * 9.80665 );
+areamf = Math.round (100 *(dmf * dmf * 3.141592654 / 4 * 0.0254 * 0.0254) * 3.28083 * 3.28083 * 144) /100;
+vmfshow = Math.round ( 1000 * vmf * 3.28083) /1000; /** f/s **/
+vheadmfshow = Math.round ( 1000 * vheadmf * 3.28083) /1000;     /** ft **/
+		/** MF Losses  - Valve **/
+lossvmf = qtyvmf * cvmf * vheadmf
+		/** MF Losses  - Elbow**/
+lossellmf = qtyelbowmf * ellmf * vheadmf
+		/** MF Losses  - Other**/
+lossothersmf = qtyothermf * fothermf * vheadmf
+		/** MF Losses  - Pipe**/
+hdmfmax = 0.002083 * mflen * Math.pow ( 100 / cmax , 1.85) * Math.pow ( flow , 1.85) / Math.pow ( dmf , 4.8655)
+hdmfmin = 0.002083 * mflen * Math.pow ( 100 / cmin , 1.85) * Math.pow ( flow , 1.85) / Math.pow ( dmf , 4.8655)
+		/** MF Losses  - Pipe Discharge**/
+dischloss = discharge * cdisch * vheadmf
+		/** MF Losses  - sum max and min**/
+mftotalmax = dischloss + lossvmf + lossellmf +  lossothersmf +  hdmfmax + dischloss
+mftotalmin = dischloss + lossvmf + lossellmf +  lossothersmf +  hdmfmin + dischloss
+		/** Total Losses**/
+totalmax = sltotalmax + mftotalmax;
+totalmin = sltotalmin + mftotalmin;
+tdhmax = totalmax + (1 * staticmin);
+tdhmin = totalmin + (1 * statichead);
+
+
+
+
+
+window.document.form1.vslshow.value = vslshow;
+window.document.form1.vsl2.value = Math.round ( 1000 * vsl2)/1000;
+window.document.form1.lossincreaser.value = Math.round ( 1000 * lossincreaser)/1000;
+window.document.form1.note.value = note;
+window.document.form1.inletloss.value = Math.round ( 100 *inletloss)/100;
+window.document.form1.losscvsl.value = Math.round ( 100 *losscvsl)/100;
+window.document.form1.lossvsl.value = Math.round ( 100 *lossvsl)/100;
+window.document.form1.lossellsl.value = Math.round ( 100 *lossellsl)/100;
+window.document.form1.lossotherssl1.value = Math.round ( 100 *lossotherssl1)/100;
+window.document.form1.lossotherssl.value = Math.round ( 100 *lossotherssl)/100;
+window.document.form1.hdslmax.value = Math.round ( 100 *hdslmax)/100;
+window.document.form1.hdslmax2.value = Math.round ( 100 *hdslmax2)/100;
+window.document.form1.hdslmin.value = Math.round ( 100 *hdslmin)/100;
+window.document.form1.hdslmin2.value = Math.round ( 100 *hdslmin2)/100;
+window.document.form1.branchloss.value = Math.round ( 100 *branchloss)/100;
+window.document.form1.sltotalmax.value = Math.round ( 1000 *sltotalmax)/1000;
+window.document.form1.sltotalmin.value = Math.round ( 1000 *sltotalmin)/1000;
+window.document.form1.vmf.value = Math.round ( 10 *vmf)/10;
+window.document.form1.lossvmf.value = Math.round ( 100 *lossvmf)/100;
+window.document.form1.lossellmf.value = Math.round ( 100 *lossellmf)/100;
+window.document.form1.lossothersmf.value = Math.round ( 100 *lossothersmf)/100;
+window.document.form1.hdmfmax.value = Math.round ( 1000 *hdmfmax)/1000;
+window.document.form1.hdmfmin.value = Math.round ( 100 *hdmfmin)/100;
+window.document.form1.dischloss.value = Math.round ( 100 *dischloss)/100;
+window.document.form1.mftotalmax.value = Math.round ( 1000 *mftotalmax)/1000;
+window.document.form1.mftotalmin.value = Math.round ( 1000 *mftotalmin)/1000;
+window.document.form1.totalmax.value = Math.round ( 100 *totalmax)/100;
+window.document.form1.totalmin.value = Math.round ( 100 *totalmin)/100;
+window.document.form1.pflow.value = Math.round ( 100 *pumpflow)/100;
+window.document.form1.tdhmax.value = Math.round ( 100 *tdhmax)/100;
+window.document.form1.tdhmin.value = Math.round ( 100 *tdhmin)/100;
+window.document.form1.vmf.value = Math.round ( 10 *vmf)/10;
+}
+//  End -->
+</script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+</head>
+<Body>
+<a href="remote-control.html"><b>Open Menu</b></a>
+<Center>
+<table width="545">
+    <td width="1074" valign="top" align="center">
+<p align="center"><b><font face="Arial" color="#000080" size="4">System Head (US Units)</font></b><BR>
+<font face="Arial" size="1" color="#000080">
+&copy; 2003 - Peter R. Stech</font><br>
+<font color="#000080" face="Arial" size="1">
+Enter Data and</font><font face="Arial" size="2"><font color="#000080" face="Arial" size="1">
+click on &quot;Calculate&quot; button.<br>
+</font>
+</font>
+<font face="Arial" size="1" color="#800000"><a href="systemmodel.htm" target="_blank">Click
+here for a brief outline of the model used as a basis for this Program</a></font><font face="Arial" size="2">
+<form name='form1'>
+</font>
+    </center>
+<table border="1" width="602" cellspacing="0">
+  <tr>
+    <td width="296" colspan="3" bgcolor="#FFFFCC">
+      <p align="center"><font face="Arial" size="3" color="#0000FF"><b>Data Input</b></font></td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+    <font face="Arial" size="3" color="#0000FF"><b>Result</b></font>
+
+      </td>
+  </tr>
+  <tr>
+    <td width="296" colspan="3" bgcolor="#FFFFCC">
+      <p align="right"><font face="Arial" size="2">Project:<font face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </font><input  size="28" name="project">
+      <br>
+      Prepared by:&nbsp; <input  size="28" name="project">
+      </p>
+      </td>
+    </font>
+<Center>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+    <font size="2">Date Prepared:</font>
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+Stamp = new Date();
+year = Stamp.getYear();
+if (year < 2000) year = 1900 + year;
+document.write('<font size="2" face="Arial">' + (Stamp.getMonth() + 1) +"/"+Stamp.getDate()+ "/"+Stamp.getYear() + '</font>&nbsp;-&nbsp;'); var Hours; var Mins; var Time; Hours = Stamp.getHours(); if (Hours >= 12) { Time = " P.M."; } else { Time = " A.M."; } if (Hours > 12) { Hours -= 12; } if (Hours == 0) { Hours = 12; } Mins = Stamp.getMinutes(); if (Mins < 10) { Mins = "0" + Mins;
+}	
+document.write('<font size="2" face="Arial">' + Hours + ":" + Mins + Time + '</font>'); // End --> </SCRIPT> 
+
+      </td>
+  </tr>
+<font face="Arial" size="2">
+  <tr>
+    <td width="296" colspan="3" bgcolor="#CCFFCC">			
+            <p align="center">			
+    		<!-- Add input box to the form -->Calculator Result <input type="Text"  size="24" name="calc1">
+			<!--
+				Put icon by the input control.
+				Make it the link calling calculator popup.
+				Specify input object reference as parameter to the function.
+			-->
+			<a href="javascript:TCR.TCRPopup(document.forms['form1'].elements['calc1'])"><img width="15" height="13" border="0" alt="Click here to see the calculator" src="calc.gif"></a>
+            &nbsp;</p>
+    </td>
+    <td width="288" colspan="3" bgcolor="#CCFFCC" align="center">
+      <font color="#800080">
+      Need a Calculator to determine input? Click on&nbsp;<br>
+      Calculator Icon in the Box to the left. Calculate the&nbsp;<br>
+      new Value, copy and paste into the desired cells!</font><br>
+    </td>
+  </tr>
+</font>
+  <tr>
+    <td width="280" bgcolor="#C0C0C0" colspan="3">
+      <p align="center"><b>Project Data Input</b></td>
+    <td width="280" bgcolor="#CCFFCC" colspan="3">
+      <p align="center"><b>Project Data Results</b></td>
+  </tr>
+  <tr>
+    <td width="85" bgcolor="#C0C0C0">
+      <p align="left"><font face="Arial">Total Flow&nbsp;</font></td>
+    <td width="100" align="right" bgcolor="#C0C0C0">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='flow' style="width: 88; height: 23" size="20" value="2000"> 
+      </font></td>
+    <td width="101" bgcolor="#C0C0C0">
+      <font face="Arial">gpm</font></td>
+    <td width="276" bgcolor="#CCFFCC" colspan="3">
+    <font face="Arial" size="2">
+      <p align="center">
+      <font size="1"><input type='button' value='Calculate' onClick='calculate();'></font>
+      </p>
+    </font>
+    </td>
+    <font face="Arial" size="2">
+    </font>
+  </tr>
+  <tr>
+    <td width="85" bgcolor="#C0C0C0">
+      No. Pumps</td>
+    <td width="100" align="right" bgcolor="#C0C0C0">
+      <p align="center"><font face="Arial" size="1">
+<input type='text' name='no_pumps' style="width: 88; height: 23" size="20" value="2"></font>
+    </td>
+    <td width="101" bgcolor="#C0C0C0">
+      Do not include installed spare</td>
+    <td width="101" bgcolor="#CCFFCC">
+      <font face="Arial">Pump Flow</font></td>
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <font face="Arial" size="1"> <input type='text' name='pflow' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="63" bgcolor="#CCFFCC">
+      gpm
+    </td>
+  </tr>
+    </center>
+  <tr>
+    <td width="85" bgcolor="#C0C0C0">
+      <p align="left">Max. Static Head</p>
+    </td>
+<Center>
+    <td width="100" align="right" bgcolor="#C0C0C0">
+      <p align="center"><font face="Arial" size="1"><input type='text' name='statichead' style="width: 88; height: 23" size="20" value="15"></font></p>
+    </td>
+    <td width="101" bgcolor="#C0C0C0">
+      ft</td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial">
+      Station Losses - ft&nbsp;&nbsp;&nbsp; ( includes Velocity Head)</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+      <font face="Arial" size="1"> Max.<input type='text' name='sltotalmin' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1">Min.<input type='text' name='sltotalmax' style="width: 90; height: 23" size="20"></font>
+    </td>
+  </tr>
+  		<form name="tc_test">
+    </center>
+  <tr>
+    <td width="104" align="center" bgcolor="#C0C0C0">
+<p align="left">Min.
+      Static Head
+    </td>
+    <td width="96" align="center" bgcolor="#C0C0C0">
+<font face="Arial" size="1"><input type='text' name='staticheadmin' style="width: 88; height: 23" size="20" value="12"></font>
+    </td>
+    <td width="101" bgcolor="#C0C0C0">
+      ft
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial"> Force Main Losses - ft</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+      <font face="Arial" size="1"> Max.<input type='text' name='mftotalmin' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1">Min.<input type='text' name='mftotalmax' style="width: 90; height: 23" size="20"></font>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#C0C0C0">
+<p align="left">C Factor max.
+    </td>
+<Center>
+    <td width="96" align="center" bgcolor="#C0C0C0">
+<font face="Arial" size="1"><input type='text' name='cmax' style="width: 88; height: 23" size="20" value="140"></font>
+    </td>
+    <td width="101" bgcolor="#C0C0C0" rowspan="2">
+      <p align="center">
+      Hazen and Williams Friction Factor&nbsp;<br>
+      <a href="fitting.htm" target="_blank"><b>(See Table)</b></a></p>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFFF">
+<p align="left"><font face="Arial"><b>Total Losses - ft</b></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFFF">
+      <font face="Arial" size="1"> Max.<input type='text' name='totalmin' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1">Min.<input type='text' name='totalmax' style="width: 90; height: 23" size="20"></font>
+    </td>
+  </tr>
+<Center>
+  <tr>
+    <td width="104" align="center" bgcolor="#C0C0C0">
+<p align="left"><font face="Arial">C Factor min.</font>
+    </td>
+    <td width="96" align="center" bgcolor="#C0C0C0">
+<font face="Arial" size="1"><input type='text' name='cmin' style="width: 88; height: 23" size="20" value="120"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#FFCCCC">
+<p align="left"><b>TDH required -ft</b>
+    </td>
+<Center>
+    <td width="98" align="center" bgcolor="#FFCCCC">
+      <font face="Arial" size="1"> Max.<input type='text' name='tdhmin' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#FFCCCC">
+<font face="Arial" size="1">Min.<input type='text' name='tdhmax' style="width: 90; height: 23" size="20"></font>
+    </td>
+  </tr>
+  <tr>
+    <td width="295" colspan="3" align="center" bgcolor="#FFFFCC">
+<b>Station Data Input </b>
+<a href="fitting.htm" target="_blank"><b>(See Table for Friction Factors)</b></a>
+    </td>
+    <td width="295" colspan="3" align="center" bgcolor="#CCFFCC">
+<b>Station Data Results</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Pump Pipe I.D&nbsp; d</font>
+    </td>
+<Center>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">
+<input type='text' name='dsl' style="width: 88; height: 23" size="20" value="6">  </font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Inches (decimal)</font>
+    </td>
+<Center>
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial">Fluid Velocity</font></td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='vslshow' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    </font>
+    <td width="63" bgcolor="#CCFFCC"><font size="1">ft/s</font></td>
+  </tr>
+    </center>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Pipe/Pump Inlet&nbsp;</font>
+    </td>
+<Center>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">
+QTY<input type='text' name='inletqty' style="width: 88; height: 23" size="20" value="0">  </font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">Loss Coefficient<input type='text' name='cinlet' style="width: 88; height: 23" size="20" value="0.25">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial">
+Inlet Loss + Velocity Head</font>
+    </td>
+<Center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='inletloss' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial" size="1">ft</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Straight Length</font>
+    </td>
+<Center>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">
+<input type='text' name='lsl' style="width: 88; height: 23" size="20" value="15">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<p align="left">ft
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Pipe</font>
+    </td>
+<Center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+      <font face="Arial" size="1"> Max.<input type='text' name='hdslmin' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1">Min.<input type='text' name='hdslmax' style="width: 90; height: 23" size="20"></font>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial" size="1">Others</font>
+    </td>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">QTY<input type='text' name='qtyother1' style="width: 88; height: 23" size="20" value="0">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">Friction Coefficient<input type='text' name='fother1' style="width: 88; height: 23" size="20" value="0">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Other</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='lossotherssl1' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial" size="1">ft</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="296" align="center" bgcolor="#FFFFCC" colspan="3">
+<b>Station Data Input from Expansion Fitting on</b>
+    </td>
+    <td width="294" align="center" bgcolor="#CCFFCC" colspan="3">
+<b>Station Data Results from Diffusor on</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left">
+<font face="Arial" size="1">Expansion Fitting<br>
+&nbsp; Diam. D</font></p>
+    </td>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1"><input type='text' name='dsl2' style="width: 88; height: 23" size="20" value="8">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Inches (decimal)</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Fluid Velocity</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='vsl2' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font size="1">ft/s</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial" size="1">Expansion Fitting&nbsp;<br>
+<a href="increaser.htm" target="_blank"><b>(Get Value)</b></a></font>
+    </td>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">QTY<input type='text' name='increaser' style="width: 88; height: 23" size="20" value="1">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">Loss Coefficient<input type='text' name='fincreaser' style="width: 88; height: 23" size="20" value="0.03">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Increaser</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='lossincreaser' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial" size="1">ft</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial" size="1">Straight Length</font>
+    </td>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1"><input type='text' name='lsl2' style="width: 88; height: 23" size="20" value="5">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<p align="left">ft
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Pipe</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"> Max.<input type='text' name='hdslmin2' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1">Min.<input type='text' name='hdslmax2' style="width: 90; height: 23" size="20"></font>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Check Valve</font>
+    </td>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">QTY<input type='text' name='qtycv' style="width: 88; height: 23" size="20" value="1">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">Friction Coefficient<input type='text' name='cvsl' style="width: 88; height: 23" size="20" value="1.5">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Check Valve</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='losscvsl' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial" size="1">ft</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Shut-off Valve</font>
+    </td>
+<Center>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">QTY<input type='text' name='qtyvsl' style="width: 88; height: 23" size="20" value="1">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">Friction Coefficient<input type='text' name='vsl' style="width: 88; height: 23" size="20" value="0.12">  </font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Shut-off Valve</font>
+    </td>
+<Center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='lossvsl' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial" size="1">ft</font>
+    </td>
+  </tr>
+<Center>
+    </center>
+<Center>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Elbow</font>
+    </td>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">QTY<input type='text' name='qtyelbow' style="width: 88; height: 23" size="20" value="1">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">Friction Coefficient<input type='text' name='ellsl' style="width: 88; height: 23" size="20" value="0.18">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Elbow</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='lossellsl' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial" size="1">ft</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Other</font>
+    </td>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">QTY<input type='text' name='qtyother' style="width: 88; height: 23" size="20" value="0">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">Friction Coefficient<input type='text' name='fother' style="width: 88; height: 23" size="20" value="0">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Other</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='lossotherssl' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial" size="1">ft</font>
+    </td>
+  </tr>
+    </center>
+  <tr>
+    <td width="104" align="center" bgcolor="#FFFFCC">
+<p align="left"><font face="Arial">Branch</font><font face="Arial" size="1"><a href="t-us.htm" target="_blank"><b><br>
+(Get Value)</b></a></font>
+    </td>
+<Center>
+    <td width="96" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">QTY<input type='text' name='qtybranch' style="width: 88; height: 23" size="20" value="1">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#FFFFCC">
+<font face="Arial" size="1">Branch Coefficient<input type='text' name='cbranch' style="width: 88; height: 23" size="20" value="1">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Branch Loss&nbsp;</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='branchloss' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial" size="1">ft</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="295" colspan="3" align="center" bgcolor="#CCFFFF">
+<b><font face="Arial">&nbsp;Force Main Data Input</font></b>
+    </td>
+    <td width="295" colspan="3" align="center" bgcolor="#CCFFCC">
+<b><font face="Arial">Force Main Data Results</font></b>
+    </td>
+  </tr>
+    </center>
+  <tr>
+    <td width="104" align="center" bgcolor="#CCFFFF">
+<p align="left"><font face="Arial">Force Main I.D</font>
+    </td>
+<Center>
+    <td width="96" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1"><input type='text' name='mfdiameter' style="width: 88; height: 23" size="20" value="10">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFFF">
+<p align="left"><font face="Arial">Inches (decimal)</font>
+    </td>
+    <td width="117" bgcolor="#CCFFCC"><font face="Arial">Fluid Velocity</font></td>
+    <font face="Arial" size="2">
+    <td width="96" align="right" bgcolor="#CCFFCC">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='vmf' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    </font>
+    <td width="63" bgcolor="#CCFFCC">ft/s</td>
+  </tr>
+    </center>
+  <tr>
+    <td width="104" align="center" bgcolor="#CCFFFF">
+<p align="left"><font face="Arial">Straight Length</font>
+    </td>
+<Center>
+    <td width="96" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1"><input type='text' name='mflen' style="width: 88; height: 23" size="20" value="1500">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFFF">
+<p align="left">ft
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Pipe</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+      <font face="Arial" size="1"> Max.<input type='text' name='hdmfmin' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1">Min.<input type='text' name='hdmfmax' style="width: 90; height: 23" size="20"></font>
+    </td>
+  </tr>
+  <tr>
+    <td width="104" align="center" bgcolor="#CCFFFF">
+<p align="left"><font face="Arial">Shut-off Valve</font>
+    </td>
+    <td width="96" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1">QTY<input type='text' name='qtyvmf' style="width: 88; height: 23" size="20" value="1">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1">Friction Coefficient<input type='text' name='cvmf' style="width: 88; height: 23" size="20" value="0.1">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Shut-off Valve</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='lossvmf' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left">ft
+    </td>
+  </tr>
+<Center>
+  <tr>
+    <td width="104" align="center" bgcolor="#CCFFFF">
+<p align="left"><font face="Arial">Elbow</font>
+    </td>
+    <td width="96" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1">QTY<input type='text' name='qtyelbowmf' style="width: 88; height: 23" size="20" value="2">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1">Friction Coefficient<input type='text' name='ellmf' style="width: 88; height: 23" size="20" value="0.17">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Elbow</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='lossellmf' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left">ft
+    </td>
+  </tr>
+<Center>
+  <tr>
+    <td width="104" align="center" bgcolor="#CCFFFF">
+<p align="left"><font face="Arial">Other</font>
+    </td>
+    <td width="96" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1">QTY<input type='text' name='qtyothermf' style="width: 88; height: 23" size="20" value="0">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1">Friction Coefficient<input type='text' name='fothermf' style="width: 88; height: 23" size="20" value="0">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Friction Loss - Other</font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='lossothersmf' style="width: 90; height: 23" size="20"></font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left">ft
+    </td>
+  </tr>
+    </center>
+  <tr>
+    <td width="104" align="center" bgcolor="#CCFFFF">
+<p align="left"><font face="Arial">Discharge</font>
+    </td>
+<Center>
+    <td width="96" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1">QTY<input type='text' name='discharge' style="width: 88; height: 23" size="20" value="1">  </font>
+    </td>
+    <td width="98" align="center" bgcolor="#CCFFFF">
+<font face="Arial" size="1">Loss&nbsp; Coefficient<input type='text' name='cdisch' style="width: 88; height: 23" size="20" value="1">  </font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left"><font face="Arial">Discharge Loss</font>
+    </td>
+<Center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<font face="Arial" size="1"><input type='text' name='dischloss' style="width: 90; height: 23" size="20"></font>
+    </td>
+    </center>
+    <td width="98" align="center" bgcolor="#CCFFCC">
+<p align="left">ft
+    </td>
+  </tr>
+<Center>
+  <tr>
+    <td width="590" colspan="6" align="center" bgcolor="#FFCC66">
+<font face="Arial" size="2"><b>Note: </b></font><font face="Arial" size="1"><input type='text' name='note' style="width: 543; height: 23" size="150"></font>
+    </td>
+  </tr>
+  <tr>
+    <td width="590" colspan="6" align="center" bgcolor="#FFCC66">
+<font face="Arial" size="2">&nbsp;<input type='button' value='   Reset   ' onClick='reset();'></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<font size="1"><input type='button' value='Calculate' onClick='calculate();'></font><font size="1" face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </font><font face="Arial" size="2"><a href="#top"><input type=button value="Close Window" onClick="javascript:window.close();">
+</a>
+</font>
+    </td>
+  </tr>
+</table>
+<div align="center" style="width: 539; height: 202">
+<BR><a href="remote-control.html"><b>Open Menu</b></a>
+<p>&nbsp;</p>
+<p align="right"><a href="#top">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</a>
+</div>
+    </center>
+</td>
+</table>
+<Center>
+    <p align="center">&nbsp;
+    <p align="center"><a href="#top">
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+    </center>
+</body>
+</html>
+

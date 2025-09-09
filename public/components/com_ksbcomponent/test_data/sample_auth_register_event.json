@@ -1,0 +1,91 @@
+{
+  "request": {
+    "ip": "13.33.86.47",
+    "language": "en",
+    "method": "POST",
+    "geoip": {
+      "cityName": "Bellevue",
+      "continentCode": "NA",
+      "countryCode3": "USA",
+      "countryCode": "US",
+      "countryName": "United States of America",
+      "latitude": 47.61793,
+      "longitude": -122.19584,
+      "subdivisionCode": "WA",
+      "subdivisionName": "Washington",
+      "timeZone": "America/Los_Angeles"
+    },
+    "hostname": "ksbx-dev.example.com",
+    "user_agent": "curl/7.64.1"
+  },
+  "connection": {
+    "id": "con_fpe5kj482KO1eOzQ",
+    "name": "Username-Password-Authentication",
+    "metadata": {},
+    "strategy": "auth0"
+  },
+  "tenant": {
+    "id": "ksbx-dev"
+  },
+  "transaction": {
+    "acr_values": [],
+    "id": "",
+    "locale": "",
+    "requested_scopes": [],
+    "ui_locales": [],
+    "protocol": "oauth2-access-token",
+    "redirect_uri": "http://someuri.com",
+    "prompt": [
+      "none"
+    ],
+    "login_hint": "test@test.com",
+    "response_mode": "form_post",
+    "response_type": [
+      "id_token"
+    ],
+    "state": "AABBccddEEFFGGTTasrs"
+  },
+  "user": {
+    "created_at": "2025-07-28T03:55:01.885Z",
+    "email": "grant.klich+test272@ckcm.com",
+    "email_verified": false,
+    "identities": [
+      {
+        "connection": "Username-Password-Authentication",
+        "provider": "auth0",
+        "user_id": "6886f49557ccca3bfc64d7d1",
+        "isSocial": false
+      }
+    ],
+    "name": "Grant Test",
+    "nickname": "grant.klich+test272",
+    "picture": "https://s.gravatar.com/avatar/81006d48ff8c90a606dee66ac98ee702?s=480&r=pg&d=https%3A%2F%2Fcdn.auth0.com%2Favatars%2Fgr.png",
+    "updated_at": "2025-07-28T03:58:28.912Z",
+    "user_id": "auth0|6886f49557ccca3bfc64d7d1",
+    "user_metadata": {
+      "region": "United States",
+      "first_name": "Grant",
+      "last_name": "Test",
+      "address": "123 Main",
+      "city": "Fayette",
+      "zip_code": "35244",
+      "state": "Alabama",
+      "county": "Fayette",
+      "telephone": "8048372731"
+    },
+    "app_metadata": {
+      "application_type": "Water & Wastewater Management",
+      "company_type": "Consultant"
+    },
+    "last_ip": "2601:152:200:2dbc:f43f:6c5a:a0bc:bda5",
+    "last_login": "2025-07-28T03:55:01.883Z",
+    "logins_count": 1,
+    "blocked_for": [],
+    "guardian_authenticators": [],
+    "passkeys": []
+  },
+  "security_context": {
+    "ja3": "c13a3e168d43e62e0ad96fae6347e2e4",
+    "ja4": "t13d1516h2_8daaf6152771_02713d6af862"
+  }
+}

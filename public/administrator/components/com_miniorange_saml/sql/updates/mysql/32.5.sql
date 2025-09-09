@@ -1,0 +1,1 @@
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `default_logout_redirect_url` VARCHAR(255);

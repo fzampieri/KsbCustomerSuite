@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <field name="date"
+           type="calendar"
+           label="Date"
+           required="true"/>
+    <field
+            name="company"
+            type="text"
+            label="Company"
+            size="50"
+            class="inputbox"
+            required="true"/>
+    <field
+            name="contact"
+            type="text"
+            label="Contact"
+            size="50"
+            class="inputbox"
+            required="true"/>
+    <field
+            name="email"
+            type="email"
+            label="Email"
+            size="50"
+            class="inputbox"
+            required="true"/>
+    <field name="phone"
+           type="tel"
+           label="Phone"
+           required="true"
+           size="40"
+           class="inputbox"
+           validate="tel"/>
+    <field
+            name="subject"
+            type="list"
+            label="Inquiry Subject"
+            class="inputbox"
+            required="true">
+        <option value="PUMPS">PUMPS</option>
+        <option value="PARTS">PARTS</option>
+        <option value="SERVICE">SERVICE</option>
+        <option value="MARKETING">MARKETING</option>
+        <option value="ORDER SUPPORT">ORDER SUPPORT</option>
+        <option value="GENERAL COMPLAINT">GENERAL COMPLAINT</option>
+        <option value="ACCOUNTING ISSUES">ACCOUNTING ISSUES</option>
+        <option value="WARRANTY">WARRANTY</option>
+    </field>
+    <field
+            name="ksb_group"
+            type="list"
+            label="Internal Group"
+            class="inputbox"
+            required="true">
+        <option value="SUPREME SERV">SUPREME SERV</option>
+        <option value="W/WW">W/WW</option>
+        <option value="ENERGY">ENERGY</option>
+        <option value="INDUSTRY">INDUSTRY</option>
+    </field>
+    <field
+            name="department"
+            type="list"
+            label="Department"
+            class="inputbox"
+            required="true">
+        <option value="ACCOUNTING">ACCOUNTING</option>
+        <option value="SHIP/REC">SHIP/REC</option>
+        <option value="MARKETING">MARKETING</option>
+        <option value="SHOP">SHOP</option>
+        <option value="ORDER MGR">ORDER MGR</option>.
+        <option value="SERVICE">SERVICE</option>
+        <option value="ENGINEERING">ENGINEERING</option>
+        <option value="PURCHASING">PURCHASING</option>
+        <option value="LOGISTICS">LOGISTICS</option>
+        <option value="IT">IT</option>
+        <option value="TECH SUPPORT">TECH SUPPORT</option>
+        <option value="SALES DEPT">SALES DEPT</option>
+        <option value="MANAGEMENT">MANAGEMENT</option>
+        <option value="ADMIN">ADMIN</option>
+        <option value="SUPPORT">SUPPORT</option>
+        <option value="OTHER">OTHER</option>
+    </field>
+    <field
+            name="notes"
+            type="textarea"
+            label="Notes"
+            rows="5"
+            class="inputbox"
+    />
+</form>

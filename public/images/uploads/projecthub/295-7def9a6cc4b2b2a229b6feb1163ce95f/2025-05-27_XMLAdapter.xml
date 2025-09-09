@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataExchange>
+	<Schema>
+		<DataItem ItemTag="Data">
+			<DataItem ItemTag="systemuser">
+				<DataValue ValueRef="{PKSP.FIRM}" ValueTag="usr_businessunit" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.PLZ}" ValueTag="usr_address1_postalcode" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.ORT}" ValueTag="usr_address1_city" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.COUNTRY}" ValueTag="usr_address1_country" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.REGION}" ValueTag="usr_address1_stateprovince" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.PKPRS.ANSPRORDERED}" ValueTag="usr_fullname" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.PKPRS.FIRSTNM}" ValueTag="usr_firstname" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.PKPRS.LASTNM}" ValueTag="usr_lastname" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.PKPRS.TITEL}" ValueTag="usr_jobtitle" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.PKPRS.MAILADR}" ValueTag="usr_emailaddress" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.PKPRS.TEL}" ValueTag="usr_phone" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKSP.PKPRS.MOBTEL}" ValueTag="usr_mobile" RootedValue="true" Direction="In"/>
+			</DataItem>
+			<DataItem ItemTag="quote">
+				<DataValue ValueRef="{PKTR.pckBusiPID}" ValueTag="quo_number" RootedValue="true" Direction="In/Out"/>
+				<!-- changed from quo_name to quo_number /-->
+				<DataValue ValueRef="{PKTR.PROJ}" ValueTag="quo_name" RootedValue="true" Direction="In/Out"/>
+				<!-- changed from quo_number to quo_name /-->
+				<DataValue ValueRef="{PKCODA.PRCREFDATE;YYYYMMDD}" ValueTag="quo_pricedate" RootedValue="true" Direction="In/Out"/>
+				<DataValue ValueRef="{PKCODA.WAEHR}" ValueTag="quo_currency" RootedValue="true" Direction="In/Out"/>
+			</DataItem>
+			<DataItem ItemTag="account">
+				<DataValue ValueRef="{PKBY.FIRM}" ValueTag="acc_name" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKBY.PLZ}" ValueTag="acc_address1_postalcode" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKBY.ORT}" ValueTag="acc_address1_city" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKBY.REGION}" ValueTag="acc_address1_stateprovince" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKBY.COUNTRY}" ValueTag="acc_address1_country" RootedValue="true" Direction="In"/>
+			</DataItem>
+			<DataItem ItemTag="contact">
+				<DataValue ValueRef="{PKBY.PKPRS.ANSPRORDERED}" ValueTag="con_fullname" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKBY.PKPRS.FIRSTNM}" ValueTag="con_firstname" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKBY.PKPRS.LASTNM}" ValueTag="con_lastname" RootedValue="true" Direction="In"/>
+				<DataValue ValueRef="{PKBY.PKPRS.TEL}" ValueTag="con_phone" RootedValue="true" Direction="In"/>
+			</DataItem>
+		</DataItem>
+		<!-- Pump and accessories selections -->
+		<DataList ListRef="{PKI}" ListItemRef="[AW],[AWAC]" ListTag="ArrayOfquotedetail" ListItemCondition="ISPRICEFLAT">
+			<DataItem ItemTag="quotedetail">
+				<!--Line Item allocation to Quotation Item Group -->
+				<DataValue ValueRef="{$self.XID}" ValueTag="SELF_XID" RootedValue="false" Direction="Out"/>
+				<DataValue ValueRef="{$self.LGGNAME}" ValueTag="SELF_NAME" RootedValue="false" Direction="Out"/>
+				<DataValue ValueRef="{AW.XID}" ValueTag="item_id" RootedValue="false" Direction="Out"/>
+				<DataValue ValueRef="{AWAC.XID}" ValueTag="Acc_quotation_item_id" RootedValue="false" Direction="Out"/>
+				<DataValue ValueRef="{AWAC.NAME}" ValueTag="Acc_quotation_item_" RootedValue="false" Direction="Out"/>
+				<DataValue ValueRef="{$Self.POSI}" ValueTag="PosNumber" RootedValue="false" Direction="Out"/>
+				<DataValue ValueRef="{$Self.ARTNR}" ValueTag="ItemNumber" RootedValue="false" Direction="Out"/>
+				<DataValue ValueRef="{$Self.ARTICLENAME}" ValueTag="productdescription" RootedValue="false" Direction="Out"/>
+				<DataValue ValueRef="{$Self.ANZA}" ValueTag="quantity" RootedValue="false" Direction="Out"/>
+			</DataItem>
+		</DataList>
+		<!-- Acccessories selections from inside pump aggregate selection -->
+		<DataList ListRef="{ZC}" ListItemRef="[ACT]" ListTag="Accessories">
+			<DataValue ValueTag="ACT_NAME" ValueRef="{ACT.NAME}"/>
+			<DataValue ValueRef="{$self.Name}" ValueTag="line_item_group_name" RootedValue="false" Direction="Out"/>
+			<DataValue ValueRef="{$self.LGGName}" ValueTag="line_item_group_LGGname" RootedValue="false" Direction="Out"/>
+			<DataList ListRef="{ACT}" ListItemRef="[Z]" ListTag="AccessoryList">
+				<DataValue ValueRef="{$Self.NAME}" ValueTag="accname"/>
+				<DataValue ValueRef="{$Self.LGGNAME}" ValueTag="accname_translated"/>
+				<DataValue ValueRef="{Z.ARTNR}" ValueTag="acccode"/>
+				<DataValue ValueRef="{Z.ANZA}" ValueTag="accquantity"/>
+			</DataList>
+		</DataList>
+		<!-- pump data line item -->
+		<DataList ListRef="{PKI}" ListItemRef="[AW]" ListTag="PumpData">
+				<DataList ListRef="{AW}" ListItemRef="[P]" ListTag="PumpItem">
+					<DataValue ValueRef="{$self.XID}" ValueTag="SELF_XID" RootedValue="false" Direction="Out"/>
+					<DataValue ValueRef="{$self.LGGNAME}" ValueTag="SELF_NAME" RootedValue="false" Direction="Out"/>
+					<DataValue ValueRef="{AW.XID}" ValueTag="item_id" RootedValue="false" Direction="Out"/>
+					<DataValue ValueRef="{$Self.POSI}" ValueTag="PosNumber" RootedValue="false" Direction="Out"/>
+					<DataValue ValueRef="{$Self.ARTNR}" ValueTag="ItemNumber" RootedValue="false" Direction="Out"/>
+					<DataValue ValueRef="{$Self.ARTICLENAME}" ValueTag="productdescription" RootedValue="false" Direction="Out"/>
+					<DataValue ValueRef="{$Self.ANZA}" ValueTag="quantity" RootedValue="false" Direction="Out"/>
+				</DataList>
+		</DataList>
+	</Schema>
+	<Data>
+		<Data>
+			<quote>
+				<quo_number>sample project 2025-05-06 test</quo_number>
+				<quo_name>-</quo_name>
+			</quote>
+		</Data>
+	</Data>
+	
+	<ProcessingParameter>
+		<!--
+	<CEFOUTPUT></CEFOUTPUT>
+	<CEFINPUT></CEFINPUT>
+	<XMLOUTPUT></XMLOUTPUT>
+	!-->
+		<WRITECEF>0</WRITECEF>
+		<WRITEPDF>0</WRITEPDF>
+		<FORCEOVERWRITE>1</FORCEOVERWRITE>
+		<Numbers DecimalSeparator="," ThousandSeparator=""/>
+	</ProcessingParameter>
+</DataExchange>

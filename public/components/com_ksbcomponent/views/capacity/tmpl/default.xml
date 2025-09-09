@@ -1,0 +1,32 @@
+<?xml version ="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="Capacity">
+        <message>View Shop Location's Schedule</message>
+    </layout>
+
+    <fields name="request">
+        <fieldset name="request">
+            <field 
+                name = "functype"
+                type = "list"
+                label = "Func Type"
+                default = "">
+            <option value="richmond">Richmond</option>
+            <option value="bake">Bakersfield</option>
+            <option value="richutytd">Richmond Field Service </option>
+            <option value="richutmtd">Richmond Field Service MTD Utilization </option>
+            <option value="utilizationcharts">Utilization Charts </option>
+            <option value="kpi">Utilization KPI </option>
+            <option value="www">Water WasteWater </option>
+            <option value="internal">Intercompany </option>
+            <option value="intcost">International </option>
+            <option value="dashboard"> Default Dashboard </option>
+            <option value="eny">Energy</option>
+            <option value="gin">Gin</option>
+            <option value="wat">WAT</option>
+            <option value="office">Office</option>
+            
+            </field>
+        </fieldset>
+    </fields>
+</metadata>

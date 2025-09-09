@@ -1,0 +1,9 @@
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `organization_name` VARCHAR(100) DEFAULT 'miniOrange';
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `organization_display_name` VARCHAR(100) DEFAULT 'miniOrange';
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `organization_url` VARCHAR(100) DEFAULT 'http://miniorange.com';
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `tech_per_name` VARCHAR(100) DEFAULT 'miniOrange';
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `tech_email_add` VARCHAR(100) DEFAULT 'joomlasupport@xecurify.com';
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `support_per_name` VARCHAR(100) DEFAULT 'miniOrange';
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `support_email_add` VARCHAR(100) DEFAULT 'joomlasupport@xecurify.com';
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `enable_manager_login` BOOLEAN DEFAULT FALSE;
+ALTER TABLE `#__miniorange_saml_config` ADD COLUMN `enable_admin_redirect` BOOLEAN DEFAULT FALSE;

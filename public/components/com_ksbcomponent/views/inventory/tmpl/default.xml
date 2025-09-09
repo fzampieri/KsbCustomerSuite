@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="COM_KSBCOMPONENT_INVENTORY">
+        <message>
+            <![CDATA[COM_KSBCOMPONENT_INVENTORY_DESC_MENU]]>
+        </message>
+    </layout>
+    <fields name="request">
+        <fieldset name="request">
+            <field
+                    name="stocktype"
+                    type="list"
+                    label="Item Type"
+                    description="Which inventory type to list stock of"
+                    default="KRT">
+                <option value="krt">KRT</option>
+                <option value="parts">Parts</option>
+                <option value="amarex">Amarex</option>
+                <option value="amamix">Amamix</option>
+                <option value="accessories">Accessories</option>
+                <option value="supremeserv_parts">Parts (SupremeServ)</option>
+                <option value="movi">MOVI</option>
+                <option value="ansichem">ANSICHEM</option>
+                <option value="etas">ETAs</option>
+            </field>
+        </fieldset>
+    </fields>
+</metadata>

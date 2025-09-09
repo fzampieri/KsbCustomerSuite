@@ -1,0 +1,364 @@
+<html>
+<!-- Creation date: 7/29/02 -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Pump Torque</title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="author" content="KSB Inc">
+<meta name="generator" content="Microsoft FrontPage 4.0">
+
+<style>
+	a, A:link, a:visited, a:active
+		{color: #0000aa; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	A:hover
+		{color: #ff0000; text-decoration: none; font-family: Tahoma, Verdana; font-size: 11px}
+	p, tr, td, ul, li
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px}
+	.header1, h1
+		{color: #ffffff; background: #4682B4; font-weight: bold; font-family: Tahoma, Verdana; font-size: 13px; margin: 0px; padding: 2px}
+	.header2, h2
+		{color: #000000; background: #DBEAF5; font-weight: bold; font-family: Tahoma, Verdana; font-size: 12px}
+	.intd
+		{color: #000000; font-family: Tahoma, Verdana; font-size: 11px; padding-left: 15px}
+</style>
+
+<!-- Link script file to the HTML document in the header -->
+<script language=JavaScript src="calculator.js"></script>
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+<style>
+#example1 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+#example2 {
+position:absolute;
+width:150px;
+height:100px;
+color:blue;
+background-color:#FDF5E6;
+text-align:center;
+visibility:hidden;
+z-index:10;
+}
+
+</style>
+
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Original:  Donnie Brewer (brewsky@home.com) -->
+<!-- Web Site:  http://www.brewskynet.com/javatest/popup.html -->
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+function ViewData(user,ValueShow) {
+var mousex = window.event.x;        // mouse location capture event
+var mousey = window.event.y;        // mouse location capture event
+user.style.visibility = ValueShow;  // show or hide respective Example
+user.style.left = mousex + 5;       // place popup at the mouse X (left) location
+user.style.top = mousey;            // place popup at the mouse Y (top) location
+}
+//  End -->
+</script>
+
+
+
+<SCRIPT LANGUAGE="JavaScript">
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+ function calculate()
+{
+hp = window.document.form1.hp.value;
+speed = window.document.form1.speed.value;
+torque100 = Math.round(hp *5250 / speed)
+torque90 = Math.round(torque100/100 * (6.93187988482151 + 0.000000000700163398694764 * Math.pow(90, 6) - 0.000000244183634993068 * Math.pow(90, 5) + 0.0000336342697336024 * Math.pow(90, 4)- 0.00231516137049583 * Math.pow(90, 3) + 0.0919625824992884 * Math.pow(90, 2)- 1.33079665432682 * Math.pow(90, 1)))
+torque80 = Math.round(torque100/100 * (6.93187988482151 + 0.000000000700163398694764 * Math.pow(80, 6) - 0.000000244183634993068 * Math.pow(80, 5) + 0.0000336342697336024 * Math.pow(80, 4)- 0.00231516137049583 * Math.pow(80, 3) + 0.0919625824992884 * Math.pow(80, 2)- 1.33079665432682 * Math.pow(80, 1)))
+torque70 = Math.round(torque100/100 * (6.93187988482151 + 0.000000000700163398694764 * Math.pow(70, 6) - 0.000000244183634993068 * Math.pow(70, 5) + 0.0000336342697336024 * Math.pow(70, 4)- 0.00231516137049583 * Math.pow(70, 3) + 0.0919625824992884 * Math.pow(70, 2)- 1.33079665432682 * Math.pow(70, 1)))
+torque60 = Math.round(torque100/100 * (6.93187988482151 + 0.000000000700163398694764 * Math.pow(60, 6) - 0.000000244183634993068 * Math.pow(60, 5) + 0.0000336342697336024 * Math.pow(60, 4)- 0.00231516137049583 * Math.pow(60, 3) + 0.0919625824992884 * Math.pow(60, 2)- 1.33079665432682 * Math.pow(60, 1)))
+torque50 = Math.round(torque100/100 * (6.93187988482151 + 0.000000000700163398694764 * Math.pow(50, 6) - 0.000000244183634993068 * Math.pow(50, 5) + 0.0000336342697336024 * Math.pow(50, 4)- 0.00231516137049583 * Math.pow(50, 3) + 0.0919625824992884 * Math.pow(50, 2)- 1.33079665432682 * Math.pow(50, 1)))
+torque40 = Math.round(torque100/100 * (6.93187988482151 + 0.000000000700163398694764 * Math.pow(40, 6) - 0.000000244183634993068 * Math.pow(40, 5) + 0.0000336342697336024 * Math.pow(40, 4)- 0.00231516137049583 * Math.pow(40, 3) + 0.0919625824992884 * Math.pow(40, 2)- 1.33079665432682 * Math.pow(40, 1)))
+torque30 = Math.round(torque100/100 * (6.93187988482151 + 0.000000000700163398694764 * Math.pow(30, 6) - 0.000000244183634993068 * Math.pow(30, 5) + 0.0000336342697336024 * Math.pow(30, 4)- 0.00231516137049583 * Math.pow(30, 3) + 0.0919625824992884 * Math.pow(30, 2)- 1.33079665432682 * Math.pow(30, 1)))
+torque20 = Math.round(torque100/100 * (6.93187988482151 + 0.000000000700163398694764 * Math.pow(20, 6) - 0.000000244183634993068 * Math.pow(20, 5) + 0.0000336342697336024 * Math.pow(20, 4)- 0.00231516137049583 * Math.pow(20, 3) + 0.0919625824992884 * Math.pow(20, 2)- 1.33079665432682 * Math.pow(20, 1)))
+torque10 = Math.round(torque100/100 * (6.93187988482151 + 0.000000000700163398694764 * Math.pow(10, 6) - 0.000000244183634993068 * Math.pow(10, 5) + 0.0000336342697336024 * Math.pow(10, 4)- 0.00231516137049583 * Math.pow(10, 3) + 0.0919625824992884 * Math.pow(10, 2)- 1.33079665432682 * Math.pow(10, 1)))
+torque0 = Math.round(torque100/100 * 6.93187988482151)
+window.document.form1.torque0.value = torque0;
+window.document.form1.torque10.value = torque10;
+window.document.form1.torque20.value = torque20;
+window.document.form1.torque30.value = torque30;
+window.document.form1.torque40.value = torque40;
+window.document.form1.torque50.value = torque50;
+window.document.form1.torque60.value = torque60;
+window.document.form1.torque70.value = torque70;
+window.document.form1.torque80.value = torque80;
+window.document.form1.torque90.value = torque90;
+window.document.form1.torque100.value = torque100;
+}
+//  End -->
+</script>
+
+<!-- Define the popup styles here.  You must -->
+<!-- have a style for each popup you define!! -->
+
+</head>
+
+<Body>
+
+
+<a href="remote-control.html"><b><font face="Arial" size="2">Open Menu
+</font></b></a>
+
+
+<Center>
+
+<table width="545">
+    <td width="1074" valign="top" align="center">
+<p align="center"><b><font face="Arial" size="5" color="#000080">Speed- Torque
+Data (HP)</font></b><BR>
+<font face="Arial" size="1" color="#000080">
+Copyright 2003 - Peter R. Stech</font><br>
+<font face="Arial" size="2"><u><font color="#0000FF"><a onmouseover="ViewData(example1,'visible')" onmouseout="ViewData(example1,'hidden')"> Move cursor
+over text to view Equation</a>.</font></u><font color="#800000"> </font><font color="Green"> <!-- All tables must have there own style sheet assigned to it -->
+<!-- Example1 Popup Data -->
+<div id="example1">
+<table border="yes" bordercolor="#FFA07A" width="148">
+<tr valign="middle">
+<td height="98" align="center"><font color=Blue>
+<img border="0" src="torque-hp.gif" width="258" height="89"></font>
+</td></tr></table>
+</div>
+
+
+
+</font><font color="#000080" face="Arial" size="1">
+Horsepower and Speed. Then click on &quot;Calculate&quot; button.</font><font face="Arial" size="1" color="#800000"><BR>
+ </font>
+<form name='form1'>
+<table border="1" width="99%" height="365" cellspacing="0">
+  <tr>
+    <td width="7%" colspan="3" bgcolor="#FFFFCC" height="19">
+      <p align="center"><font face="Arial" size="3" color="#0000FF"><b>Data Input</b></font></td>
+    <td width="93%" colspan="3" bgcolor="#CCFFCC" align="center" height="19">
+      <font face="Arial" size="3" color="#0000FF"><b>&nbsp;Result</b></font></td>
+  </tr>
+    </center>
+  <tr>
+    <td width="7%" colspan="3" bgcolor="#FFFFCC" height="52">			
+       <p align="right"><font face="Arial" size="2">Project:<font face="Arial">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <input  size="28" name="project">
+      <br>
+      Prepared by:&nbsp; <input  size="28" name="project"></font>
+      </p>
+       </font>
+    </td>
+
+
+<Center>
+
+    <td width="93%" colspan="3" bgcolor="#CCFFCC" align="center" height="52">
+    <font size="2">Date Prepared:</font>
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- This script and many more are available free online at -->
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+<!-- Begin
+Stamp = new Date();
+year = Stamp.getYear();
+if (year < 2000) year = 1900 + year;
+document.write('<font size="2" face="Arial">' + (Stamp.getMonth() + 1) +"/"+Stamp.getDate()+ "/"+Stamp.getYear() + '</font>&nbsp;-&nbsp;'); var Hours; var Mins; var Time; Hours = Stamp.getHours(); if (Hours >= 12) { Time = " P.M."; } else { Time = " A.M."; } if (Hours > 12) { Hours -= 12; } if (Hours == 0) { Hours = 12; } Mins = Stamp.getMinutes(); if (Mins < 10) { Mins = "0" + Mins;
+}	
+document.write('<font size="2" face="Arial">' + Hours + ":" + Mins + Time + '</font>'); // End --> </SCRIPT> 
+    </td>
+  </tr>
+  <tr>
+    <td width="7%" colspan="3" bgcolor="#FFFFCC" height="52">			
+            <p align="center">			
+    		<!-- Add input box to the form -->
+			<input type="Text"  size="24" name="calc1">
+			<!--
+				Put icon by the input control.
+				Make it the link calling calculator popup.
+				Specify input object reference as parameter to the function.
+			-->
+			<a href="javascript:TCR.TCRPopup(document.forms['form1'].elements['calc1'])"><img width="15" height="13" border="0" alt="Click here to see the calculator" src="calc.gif"></a>
+
+            &nbsp;</p>
+    </td>
+    </center>
+    <td width="93%" colspan="3" bgcolor="#CCFFCC" align="center" height="52">
+      <p align="left">
+      <font color="#800080">
+      Need a Calculator to determine input? Click on&nbsp;<br>
+      Calculator Icon in the Box to the left. Calculate the&nbsp;new Value, copy and paste into the desired cells!</font><br>
+      </p>
+    </td>
+  </tr>
+</font>
+
+<Center>
+
+  <tr>
+    <td width="6%" bgcolor="#FFFFCC" height="28">
+      <p align="left"><font size="2"><font face="Arial">Horsepower:</font></font><font face="Arial" size="2"><font face="Arial" size="1">&nbsp;</font></font></td>
+    <td width="27%" align="right" bgcolor="#FFFFCC" height="28">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='hp' style="width: 88; height: 23" size="20"> 
+      </font></td>
+    <td width="13%" bgcolor="#FFFFCC" height="28">
+      <font face="Arial" size="1">HP</font></td>
+    <td width="114%" bgcolor="#CCFFCC" height="28"><font face="Arial" size="1">Torque
+      at 100% Speed</font></td>
+    <font face="Arial" size="2">
+    <td width="18%" align="right" bgcolor="#CCFFCC" height="28" valign="middle">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='torque100' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="44%" bgcolor="#CCFFCC" height="28"><font face="Arial" size="1">lbs-ft</font></td>
+  </tr>
+</font>
+  <tr>
+    <td width="30%" bgcolor="#FFFFCC" height="40">
+      <p align="left">
+    <font face="Arial" size="2">
+    <font face="Arial">Speed:&nbsp;&nbsp;</font></font></td>
+    <font face="Arial" size="2">
+    <td width="27%" align="right" bgcolor="#FFFFCC" height="40">
+      <p align="center"><font face="Arial" size="1">
+
+		<input type='text' name='speed' style="width: 88; height: 23" size="20">  </font></td>
+    		<td width="13%" bgcolor="#FFFFCC" height="40">
+      			<font face="Arial" size="1">&nbsp;</font></font><font face="Arial" size="1">rpm</font></td>
+
+    <font face="Arial" size="2">
+    <td width="114%" bgcolor="#CCFFCC" height="40"><font face="Arial" size="1">Torque at 90% Speed</font></td>
+    <td width="18%" align="right" bgcolor="#CCFFCC" height="40" valign="middle">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='torque90' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="44%" bgcolor="#CCFFCC" height="40"><font face="Arial" size="1">lbs-ft</font></td>
+  </tr>
+  <tr>
+    <td width="70%" bgcolor="#FFFFCC" colspan="3" rowspan="2" height="10">
+      The data is based on typical torque curves for centrifugal pumps. Actual
+      break-away torque may vary.</td>
+    <td width="114%" bgcolor="#CCFFCC" height="3"><font face="Arial" size="1">Torque at 80% Speed</font></td>
+    <td width="18%" align="right" bgcolor="#CCFFCC" height="3" valign="middle">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='torque80' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="44%" bgcolor="#CCFFCC" height="3"><font face="Arial" size="1">lbs-ft</font></td>
+  </tr>
+  <tr>
+    <td width="114%" bgcolor="#CCFFCC" height="8"><font face="Arial" size="1">Torque at 70% Speed</font></td>
+    <td width="18%" align="right" bgcolor="#CCFFCC" height="8">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='torque70' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="44%" bgcolor="#CCFFCC" height="8"><font face="Arial" size="1">lbs-ft</font></td>
+  </tr>
+  <tr>
+    <td width="64%" colspan="3" align="center" bgcolor="#FFFFFF" height="222" rowspan="7">
+    </font>
+    <img border="0" src="speed-1.gif" width="247" height="287">
+</td>
+    <font face="Arial" size="2">
+    <td width="114%" bgcolor="#CCFFCC" height="28"><font face="Arial" size="1">Torque at 60% Speed</font></td>
+    <td width="18%" align="right" bgcolor="#CCFFCC" height="28" valign="middle">
+      <p align="center"><font face="Arial" size="1"> <input type='text' name='torque60' style="width: 90; height: 23" size="20"></font></p>
+    </td>
+    <td width="44%" bgcolor="#CCFFCC" height="28"><font face="Arial" size="1">lbs-ft</font></td>
+  </tr>
+  <tr>
+      <td width="50%" bgcolor="#CCFFCC" valign="middle" height="30"><font face="Arial" size="1">Torque at 50% Speed</font></td>
+      <td width="46%" bgcolor="#CCFFCC" valign="middle" height="30"> <p align="center"><font face="Arial" size="1"> <input type='text' name='torque50' style="width: 90; height: 23" size="20"></font>  </td>
+      <td width="53%" bgcolor="#CCFFCC" valign="top" height="30"><font face="Arial" size="1">lbs-ft</font></td>
+  </tr>
+  		<form name="tc_test">
+
+    </center>
+
+  <tr>
+    <td width="41%" align="center" bgcolor="#CCFFCC" height="28">
+<p align="left"><font face="Arial" size="1">Torque at 40% Speed</font>
+      <td width="46%" bgcolor="#CCFFCC" valign="middle" height="30"> <p align="center"><font face="Arial" size="1"> <input type='text' name='torque40' style="width: 90; height: 23" size="20"></font>  </td>
+    </font>
+
+    <td width="44%" align="center" bgcolor="#CCFFCC" height="28">
+<p align="left"><font face="Arial" size="1">lbs-ft</font><font face="Arial" size="2"></p>
+</td>
+  </tr>
+
+<Center>
+
+  <tr>
+    <td width="42%" bgcolor="#CCFFCC" height="28">
+      <font face="Arial" size="1">Torque at 30% Speed</font>
+      <td width="46%" bgcolor="#CCFFCC" valign="middle" height="30"> <p align="center"><font face="Arial" size="1"> <input type='text' name='torque30' style="width: 90; height: 23" size="20"></font>  </td>
+    <td width="46%" bgcolor="#CCFFCC" height="28">
+      <font face="Arial" size="1">lbs-ft</font></td>
+  </tr>
+  <tr>
+    <td width="42%" bgcolor="#CCFFCC" height="28">
+      <font face="Arial" size="1">Torque at 20% Speed</font>
+      <td width="46%" bgcolor="#CCFFCC" valign="middle" height="30"> <p align="center"><font face="Arial" size="1"> <input type='text' name='torque20' style="width: 90; height: 23" size="20"></font>  </td>
+    <td width="46%" bgcolor="#CCFFCC" height="28">
+      <font face="Arial" size="1">lbs-ft</font></td>
+  </tr>
+  <tr>
+    <td width="42%" bgcolor="#CCFFCC" height="28">
+      <font face="Arial" size="1">Torque at 10% Speed</font>
+            <td width="46%" bgcolor="#CCFFCC" valign="middle" height="30"> <p align="center"><font face="Arial" size="1"> <input type='text' name='torque10' style="width: 90; height: 23" size="20"></font>  </td>
+
+    <td width="46%" bgcolor="#CCFFCC" height="28">
+      <font face="Arial" size="1">lbs-ft</font></td>
+  </tr>
+  <tr>
+    <td width="42%" bgcolor="#CCFFCC" height="28">
+      <font face="Arial" size="1">Torque at 0%&nbsp;Speed</font>
+    </td>      <td width="46%" bgcolor="#CCFFCC" valign="middle" height="30"> <p align="center"><font face="Arial" size="1"> <input type='text' name='torque0' style="width: 90; height: 23" size="20"></font>  </td>
+
+    <td width="45%" bgcolor="#CCFFCC" height="28">
+      <font face="Arial" size="1">lbs-ft</font>
+    </td>
+  </tr>
+  <tr>
+    <td width="253%" colspan="6" bgcolor="#FFCC66" height="25">
+      <p align="center">
+<input type='button' value='   Reset   ' onClick='reset();'><font size="1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input type='button' value='Calculate' onClick='calculate();'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><a href="#top"><input type=button value="Close Window" onClick="javascript:window.close();">
+</a>
+      </p>
+    </td>
+  </tr>
+</table>
+<div align="center" style="width: 539; height: 202">
+<font face="Arial" size="2"><a href="torque-kw.htm"><b>For Calculations in
+Metric Units click Here!</b></a></font><BR>
+
+<a href="remote-control.html"><b><font face="Arial" size="2">Open Menu
+</font></b></a>
+
+<p align="right"><a href="#top">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</a>
+</div>
+    </center>
+</td>
+</table>
+<Center>
+    <p align="center">&nbsp;
+    <p align="center"><a href="#top">
+<!-- The JavaScript Source!! http://javascript.internet.com -->
+
+
+    </center>
+</body>
+</html>
+
