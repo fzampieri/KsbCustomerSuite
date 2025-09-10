@@ -168,6 +168,7 @@ if (str_starts_with($layout, 'horizontal')) :
 
                         <?php if ($layout != 'horizontal-center-logo') : ?>
                             <jdoc:include type="modules" name="logo-mobile" />
+                            <h1>Logo Mobile</h1>
                         <?php endif ?>
 
                         <?php if (preg_match('/^horizontal-(left|justify|center-logo)/', $layout)) : ?>

@@ -5,3 +5,6 @@
 
 #Fields: date	time	priority	message
 2025-09-08	20:19:19	INFO	Successfully finished task#01 in 0.00 (net 0.00) seconds.
+2025-09-09	20:20:11	INFO	Running task#02 'Session GC'.
+2025-09-09	20:20:11	INFO	Task> SessionGC end
+2025-09-09	20:20:11	INFO	Successfully finished task#02 in 0.00 (net 0.00) seconds.

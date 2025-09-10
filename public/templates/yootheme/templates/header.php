@@ -225,6 +225,7 @@ if (str_starts_with($layout, 'horizontal')) :
                         <?php endif ?>
 
                     </div>
+                    <h1>Logo</h1>
                     <?php endif ?>
 
                     <?php if (($layout == 'horizontal-center-logo' && $this->countModules('logo')) || ($layout == 'horizontal-center' && $this->countModules('navbar'))) : ?>
